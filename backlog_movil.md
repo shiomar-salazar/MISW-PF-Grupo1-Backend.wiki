@@ -1,4 +1,4 @@
-# Detalle de Backlog
+# Detalle de Backlog de la parte movil
 
 ### HU01
 | ID          | HU01 |
