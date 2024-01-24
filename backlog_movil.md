@@ -13,3 +13,17 @@
 | |  |
 | |  |
 | |  |
+
+#### Revisión
+| Criterio | Revisión |
+|----------|----------|
+| Independiente |  |
+| Negociable |  |
+| Valiosa |  |
+| Estimable |  |
+| Pequeña |  |
+| Verificable |  |
+
+***
+
+
