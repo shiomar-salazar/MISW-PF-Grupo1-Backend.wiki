@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <td colspan="2"><b>Definición del Problema</b></td>
+        <td colspan="2"><h4>Definición del Problema</h4></td>
     </tr>
     <tr>
         <td colspan="2">Describa brevemente en sus propias palabras el problema que debe resolverse </td>
@@ -9,7 +9,7 @@
         <td colspan="2"> La Empresa ABC </td>
     </tr>
     <tr>
-        <td colspan="2"><b>Definición del los objetivos</b></td>
+        <td colspan="2"><h4>Definición del los objetivos</h4></td>
     </tr>
     <tr>
         <td>Objetivos</td>
@@ -20,7 +20,7 @@
         <td>Completarlo en 16 semanas</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Alcance</b></td>
+        <td colspan="2"><h4>Alcance</h4></td>
     </tr>
     <tr>
         <td>Dentro del alcance</td>
@@ -31,7 +31,7 @@
         <td>Texto de Prueba</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Suposiciones</b></td>
+        <td colspan="2"><h4>Suposiciones</h4></td>
     </tr>
     <tr>
         <td colspan="2">Lista de cualquier supuesto que deba ser resaltado</td>
@@ -40,7 +40,7 @@
         <td colspan="2">Texto de Prueba</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Restricciones</b></td>
+        <td colspan="2"><h4>Restricciones</h4></td>
     </tr>
     <tr>
         <td colspan="2">Lista de restricciones más importantes como fechas de hitos, fechas de finalización del proyecto, disponibilidad de recursos, disponibilidad de habilidades de los recursos, presupuesto. </td>
@@ -49,7 +49,7 @@
         <td colspan="2">Texto de Prueba</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Factores generales de riesgo</b></td>
+        <td colspan="2"><h4>Factores generales de riesgo</h4></td>
     </tr>
     <tr>
         <td colspan="2">Lista de los 5 o 10 factores de riesgo más importantes que puedan afectar el proyecto. Incluir las consecuencias de su impacto y los dueños de los planes de respuesta al riesgo </td>
@@ -58,7 +58,7 @@
         <td colspan="2">Texto de Prueba</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Hitos principales</b></td>
+        <td colspan="2"><h4>Hitos principales</h4></td>
     </tr>
     <tr>
         <td colspan="2">Fechas más importantes del proyecto </td>
