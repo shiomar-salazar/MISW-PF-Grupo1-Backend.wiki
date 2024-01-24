@@ -1,5 +1,5 @@
 MISW4501-2024-11-Grupo 1
-### [Equipo]
+### [Equipo](Home)
 -------------
 ### [Acta de Contitucion]()
 -------------
