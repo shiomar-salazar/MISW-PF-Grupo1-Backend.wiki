@@ -11,3 +11,6 @@ https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Features_Web
 
 ### Listado de Features para la Platadorma Movil
 https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Features_Movil
+
+### Listado de Epicas creadas
+https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/labels
