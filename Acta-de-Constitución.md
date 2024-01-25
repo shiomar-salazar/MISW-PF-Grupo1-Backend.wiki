@@ -42,9 +42,6 @@
     <tr align="center">
         <td colspan="2"><h4>Restricciones</h4></td>
     </tr>
-    <tr align="center">
-        <td colspan="2">Lista de restricciones más importantes como fechas de hitos, fechas de finalización del proyecto, disponibilidad de recursos, disponibilidad de habilidades de los recursos, presupuesto.</td>
-    </tr>
     <tr align="left">
         <td colspan="2">• Tiempo límite de 8 semanas para el diseño de la arquitectura del sistema, incluidas pruebas de concepto y experimentos de arquitectura.</td>
     </tr>
@@ -62,9 +59,6 @@
     </tr>
     <tr align="center">
         <td colspan="2"><h4>Factores generales de riesgo</h4></td>
-    </tr>
-    <tr align="center">
-        <td colspan="2">Lista de los 5 o 10 factores de riesgo más importantes que puedan afectar el proyecto. Incluir las consecuencias de su impacto y los dueños de los planes de respuesta al riesgo</td>
     </tr>
     <tr align="left">
         <td colspan="2">• Posibles dificultades para favorecer todos los requisitos de calidad (escalabilidad, disponibilidad, confidencialidad, integridad y flexibilidad) de manera que cumplan las medidas de respuesta pedidas.</td>
