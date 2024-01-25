@@ -27,8 +27,28 @@
         <td><h5>Fuera del alcance</h5></td>
     </tr>
     <tr align="center">
-        <td>Texto de Prueba</td>
-        <td>Texto de Prueba</td>
+        <td>• Se desarrollará la arquitectura del sistema propuesto incluyendo pruebas de concepto y experimentos de arquitectura.</td>
+        <td>• Implementación total de las funcionalidades para los perfiles de pago intermedio y premium.</td>
+    </tr>
+    <tr align="center">
+        <td>• Se desarrollará la primera versión de la aplicación con limitadas funcionalidades.</td>
+        <td>• Documentación de usuario.</td>
+    </tr>
+    <tr align="center">
+        <td>• La primera versión se desarrollará tanto en plataforma Web y móvil.</td>
+        <td>• El diseño de Interfaz de usuario no será reflejo del producto final a ser lanzado.</td>
+    </tr>
+        <tr align="center">
+        <td>• Implementación total de las características de los usuarios gratuitos.</td>
+        <td>• Se utilizarán imagen libre de derecho de autor.</td>
+    </tr>
+    <tr align="center">
+        <td>• Se realizarán despliegues en nube con funcionalidades de persistencia de datos.</td>
+        <td>• No se incluirán funcionalidades de administrador de sistema.</td>
+    </tr>
+    <tr align="center">
+        <td>• Cumplir en la medida de las posibilidades todos los atributos de calidad solicitados.</td>
+        <td>&nbsp;</td>
     </tr>
     <tr align="center">
         <td colspan="2"><h4>Suposiciones</h4></td>
