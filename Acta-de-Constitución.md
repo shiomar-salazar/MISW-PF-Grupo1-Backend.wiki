@@ -48,7 +48,7 @@
     </tr>
     <tr align="center">
         <td>• Cumplir en la medida de las posibilidades todos los atributos de calidad solicitados.</td>
-        <td>&nbsp;</td>
+        <td>• Otros perfiles deportivos diferentes a Ciclismo y Atletismo.</td>
     </tr>
     <tr align="center">
         <td colspan="2"><h3>Suposiciones</h3></td>
