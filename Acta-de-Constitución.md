@@ -26,38 +26,50 @@
         <td><h5>Dentro del alcance</h5></td>
         <td><h5>Fuera del alcance</h5></td>
     </tr>
-    <tr align="center">
+    <tr>
         <td>• Se desarrollará la arquitectura del sistema propuesto incluyendo pruebas de concepto y experimentos de arquitectura.</td>
         <td>• Implementación total de las funcionalidades para los perfiles de pago intermedio y premium.</td>
     </tr>
-    <tr align="center">
+    <tr>
         <td>• Se desarrollará la primera versión de la aplicación con limitadas funcionalidades.</td>
         <td>• Documentación de usuario.</td>
     </tr>
-    <tr align="center">
+    <tr>
         <td>• La primera versión se desarrollará tanto en plataforma Web y móvil.</td>
         <td>• El diseño de Interfaz de usuario no será reflejo del producto final a ser lanzado.</td>
     </tr>
-        <tr align="center">
+        <tr>
         <td>• Implementación total de las características de los usuarios gratuitos.</td>
         <td>• Se utilizarán imagen libre de derecho de autor.</td>
     </tr>
-    <tr align="center">
+    <tr>
         <td>• Se realizarán despliegues en nube con funcionalidades de persistencia de datos.</td>
         <td>• No se incluirán funcionalidades de administrador de sistema.</td>
     </tr>
-    <tr align="center">
+    <tr>
         <td>• Cumplir en la medida de las posibilidades todos los atributos de calidad solicitados.</td>
         <td>• Otros perfiles deportivos diferentes a Ciclismo y Atletismo.</td>
     </tr>
     <tr align="center">
         <td colspan="2"><h3>Suposiciones</h3></td>
     </tr>
-    <tr align="center">
-        <td colspan="2">Lista de cualquier supuesto que deba ser resaltado</td>
+    <tr>
+        <td colspan="2">• La lógica de negocio deberá ser proveída por los coordinadores del proyecto (cálculos de FTP y VO2 max).</td>
     </tr>
-    <tr align="center">
-        <td colspan="2">Texto de Prueba</td>
+    <tr>
+        <td colspan="2">• Se utilizarán servicios de GCP para el despliegue en Nube.</td>
+    </tr>
+    <tr>
+        <td colspan="2">• El desarrollo móvil será en Kotlin para la plataforma Android.</td>
+    </tr>
+    <tr>
+        <td colspan="2">• La documentación y administración del proyecto será llevada en la plataforma GitHub.</td>
+    </tr>
+    <tr>
+        <td colspan="2">• Se espera que los clientes usuarios finales de la aplicación tienen los conocimientos suficientes en el manejo de la aplicación que les permita usarla sin ningún inconveniente.</td>
+    </tr>
+    <tr>
+        <td colspan="2">• Se espera que la compañía cuente con el personal capacitado para continuar con el proyecto en caso de ser aprobado.</td>
     </tr>
     <tr align="center">
         <td colspan="2"><h3>Restricciones</h3></td>
