@@ -1,6 +1,6 @@
 <table>
     <tr align="center">
-        <td colspan="2"><h4>Definición del Problema</h4></td>
+        <td colspan="2"><h3>Definición del Problema</h3></td>
     </tr>
     <tr align="center">
         <td colspan="2">Describa brevemente en sus propias palabras el problema que debe resolverse</td>
@@ -9,7 +9,7 @@
         <td colspan="2"> La Empresa ABC</td>
     </tr>
     <tr align="center">
-        <td colspan="2"><h4>Definición del los objetivos</h4></td>
+        <td colspan="2"><h3>Definición del los objetivos</h3></td>
     </tr>
     <tr align="center">
         <td><h5>Objetivos</h5></td>
@@ -20,7 +20,7 @@
         <td>Completarlo en 16 semanas</td>
     </tr>
     <tr align="center">
-        <td colspan="2"><h4>Alcance</h4></td>
+        <td colspan="2"><h3>Alcance</h3></td>
     </tr>
     <tr align="center">
         <td><h5>Dentro del alcance</h5></td>
@@ -51,7 +51,7 @@
         <td>&nbsp;</td>
     </tr>
     <tr align="center">
-        <td colspan="2"><h4>Suposiciones</h4></td>
+        <td colspan="2"><h3>Suposiciones</h3></td>
     </tr>
     <tr align="center">
         <td colspan="2">Lista de cualquier supuesto que deba ser resaltado</td>
@@ -60,7 +60,7 @@
         <td colspan="2">Texto de Prueba</td>
     </tr>
     <tr align="center">
-        <td colspan="2"><h4>Restricciones</h4></td>
+        <td colspan="2"><h3>Restricciones</h3></td>
     </tr>
     <tr align="left">
         <td colspan="2">• Tiempo límite de 8 semanas para el diseño de la arquitectura del sistema, incluidas pruebas de concepto y experimentos de arquitectura.</td>
@@ -78,7 +78,7 @@
        <td colspan="2">• El equipo de desarrollo debe ser competente en el lenguaje de programación Python y Kotlin, así como en el desarrollo de aplicaciones en la nube.</td>
     </tr>
     <tr align="center">
-        <td colspan="2"><h4>Factores generales de riesgo</h4></td>
+        <td colspan="2"><h3>Factores generales de riesgo</h3></td>
     </tr>
     <tr align="left">
         <td colspan="2">• Posibles dificultades para favorecer todos los requisitos de calidad (escalabilidad, disponibilidad, confidencialidad, integridad y flexibilidad) de manera que cumplan las medidas de respuesta pedidas.</td>
@@ -99,7 +99,7 @@
         <td colspan="2">• Posibles dificultades técnicas en la integración del sistema con servicios externos (deportologo, entrenador, transporte, etc).</td>
     </tr>
     <tr align="center">
-        <td colspan="2"><h4>Hitos principales</h4></td>
+        <td colspan="2"><h3>Hitos principales</h3></td>
     </tr>
     <tr align="center">
         <td colspan="2">Fechas más importantes del proyecto</td>
