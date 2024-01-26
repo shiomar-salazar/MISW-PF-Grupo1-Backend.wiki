@@ -111,9 +111,6 @@
         <td colspan="2">• Posibles dificultades técnicas en la integración del sistema con servicios externos (deportologo, entrenador, transporte, etc).</td>
     </tr>
     <tr align="center">
-        <td colspan="2"><h3>Hitos principales</h3></td>
-    </tr>
-    <tr align="center">
         <td colspan="2">Fechas más importantes del proyecto</td>
     </tr>
     <tr align="left">
