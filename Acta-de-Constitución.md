@@ -116,7 +116,47 @@
     <tr align="center">
         <td colspan="2">Fechas más importantes del proyecto</td>
     </tr>
-    <tr align="center">
-        <td colspan="2">Texto de Prueba</td>
+    <tr align="left">
+    <tr align="left">
+        <td colspan="2">• Acta de constitución del proyecto 28/01/2024</td>
     </tr>
+    <tr align="left">
+        <td colspan="2">• Alcance del proyecto, EDT 04/02/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Estrategia de Pruebas 04/02/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Documento de Vision de Arquitectura 04/02/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Cronograma Análisis y Diseño 11/02/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Definición de tecnologías y frameworks 11/02/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Modelos de Arquitectura 18/02/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Diseño de Experimentos 25/02/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Experimentos y pruebas de concepto parte 1 03/03/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Prototipos 10/03/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Cronograma Implementación. 10/03/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Documento de Arquitectura 17/03/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Demostración Prototipos 17/03/2024</td>
+    </tr>
+ </tr>
+ </td>
+ 
 </table>
