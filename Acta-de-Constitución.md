@@ -113,9 +113,6 @@
     <tr align="center">
         <td colspan="2"><h3>Hitos principales</h3></td>
     </tr>
-    <tr align="center">
-        <td colspan="2">Fechas más importantes del proyecto</td>
-    </tr>
     <tr align="left">
     <tr align="left">
         <td colspan="2">• Acta de constitución del proyecto 28/01/2024</td>
