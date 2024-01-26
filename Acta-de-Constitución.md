@@ -6,7 +6,17 @@
         <td colspan="2">Describa brevemente en sus propias palabras el problema que debe resolverse</td>
     </tr>
     <tr align="center">
-        <td colspan="2"> La Empresa ABC</td>
+        <td colspan="2">
+<strong>Revisar que definición es mejor</strong>
+<br/>
+<strong>Definición del problema:</strong>
+<br/>
+Actualmente en el mercado existen aplicaciones que de forma estándar permiten realizar la gestión, seguimiento y análisis de diferentes actividades deportivas realizadas por los usuarios, sin embargo, dichas aplicaciones no están diseñadas para un público latinoamericano, el cual, dadas sus características geográficas, culturales, fisiológicas y alimenticias se diferencian de usuarios de otras partes del mundo. Por lo tanto, hace falta una solución tecnológica que se adapte a las necesidades de un público latinoamericano y que brinde adicional a esto características focalizadas en el bienestar y el acompañamiento del usuario durante todo el proceso del desarrollo de sus actividades deportivas.
+<br/>
+<strong>Definición del problema resumido:</strong>
+<br/>
+Actualmente en el mercado no existe una solución tecnológica que se adapte a las necesidades de un público latinoamericano, orientadas a la gestión, análisis, seguimiento y acompañamiento a los usuarios durante todo el proceso del desarrollo de sus actividades deportivas. 
+</td>
     </tr>
     <tr align="center">
         <td colspan="2"><h3>Definición del los objetivos</h3></td>
@@ -16,8 +26,45 @@
         <td><h5>Criterios de evaluación de los objetivos</h5></td>
     </tr>
     <tr align="center">
-        <td>Crear un Prototipo</td>
-        <td>Completarlo en 16 semanas</td>
+        <td>Desarrollar perfiles personalizados de usuarios latinoamericanos considerando características demográficas, condiciones físicas y preferencias alimenticias.</td>
+        <td>El 90% de los usuarios indican que su perfil representa precisamente sus características demográficas, condiciones físicas y preferencias. 
+        </td>
+    </tr>
+    <tr align="center">
+        <td>Generar planes de entrenamiento adaptados a las capacidades físicas, lesiones/molestias, objetivos y contexto de cada usuario.</td>
+        <td>El 85% de los usuarios se encuentran satisfechos con la adaptación de su plan de entrenamiento con base a sus capacidades y objetivos.</td>
+    </tr>
+    <tr align="center">
+        <td>Recomendar opciones de alimentación saludable acordes a los hábitos y disponibilidad de alimentos en la región de cada usuario.</td>
+        <td>El 85% de los usuarios califican como útiles las recomendaciones de alimentación acorde a su disponibilidad regional de alimentos.</td>
+    </tr>
+    <tr align="center">
+        <td>Realizar monitoreo en tiempo real de signos vitales y rendimiento durante las sesiones deportivas.</td>
+        <td>Los signos vitales y rendimiento son analizados en menos de 3 segundos desde su medición durante las sesiones deportivas.</td>
+    </tr>
+    <tr align="center">
+        <td>Proveer motivación y acompañamiento a los usuarios durante la realización de actividades físicas.</td>
+        <td>El 90% de los usuarios consideran útiles las estrategias de motivación y acompañamiento durante sus actividades.</td>
+    </tr>
+    <tr align="center">
+        <td>Permitir la comunicación con entrenadores y especialistas antes, durante y después de las sesiones de ejercicio.</td>
+        <td>El 85% de las consultas son atendidas por un especialista en menos de 2 minutos desde su solicitud.</td>
+    </tr>
+    <tr align="center">
+        <td>Integrar con proveedores de servicios relevantes como entrenadores, deportólogos, entrega de alimentos, etc.</td>
+        <td>Se consumen exitosamente los servicios de al menos 5 proveedores externos diferentes.</td>
+    </tr>
+    <tr align="center">
+        <td>Entregar un prototipo totalmente funcional de la aplicación web y móvil según el alcance establecido.</td>
+        <td>El prototipo cumple con el 100% de las funcionalidades priorizadas según el alcance establecido y la plataforma correspondiente.</td>
+    </tr>
+    <tr align="center">
+        <td>Garantizar la escalabilidad, disponibilidad, confidencialidad, integridad y flexibilidad del sistema.</td>
+        <td>Implementar un set de pruebas que permita evidenciar que el sistema cumple con cada uno atributos de calidad establecidos.</td>
+    </tr>
+    <tr align="center">
+        <td>Fecha de la realización del proyecto.</td>
+        <td>El proyecto debe culminar según su alcance en un tiempo inferior o igual a 16 semanas.</td>
     </tr>
     <tr align="center">
         <td colspan="2"><h3>Alcance</h3></td>
