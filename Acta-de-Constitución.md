@@ -7,16 +7,9 @@
     </tr>
     <tr align="center">
         <td colspan="2">
-<strong>¡¡¡¡¡Compañeros podemos hacer una revisión el domingo, para ver que información dejamos de todas estas ideas!!!!!</strong>
+En la actualidad existen aplicaciones orientadas a la gestión, análisis y seguimiento de diversas actividades físicas realizadas por los usuarios, como los son el ciclismo y atletismo; sin embargo, dichas aplicaciones se focalizan en suministrar un conjunto de funcionalidades específicas y que tienen como objetivo cubrir las necesidades de un público extranjero. 
 <br/>
-<br/>
-<strong>Definición del problema larga:</strong>
-<br/>
-Actualmente en el mercado existen aplicaciones que de forma estándar permiten realizar la gestión, seguimiento y análisis de diferentes actividades deportivas realizadas por los usuarios, sin embargo, dichas aplicaciones no están diseñadas para un público latinoamericano, el cual, dadas sus características geográficas, culturales, fisiológicas y alimenticias se diferencian de usuarios de otras partes del mundo. Por lo tanto, hace falta una solución tecnológica que se adapte a las necesidades de un público latinoamericano y que brinde adicional a esto características focalizadas en el bienestar y el acompañamiento del usuario durante todo el proceso del desarrollo de sus actividades deportivas.
-<br/>
-<strong>Definición del problema resumido:</strong>
-<br/>
-Actualmente en el mercado no existe una solución tecnológica que se adapte a las necesidades de un público latinoamericano, orientadas a la gestión, análisis, seguimiento y acompañamiento a los usuarios durante todo el proceso del desarrollo de sus actividades deportivas. 
+Bajo este contexto SportApp desea incursionar en el mercado con una solución tecnológica dirigida hacia el público latinoamericano, con la cual pueda según sus características geográficas, culturales, fisiológicas y alimenticias, generar diferentes estrategias que se adapten y satisfagan las necesidades reales de los usuarios, enfocadas en el bienestar y la salud de cada uno. Por lo tanto, SportApp no solo quiere brindar funcionalidades que hagan lo mismo que las plataformas existentes, sino que quiere expandir su alcance y brindar una experiencia mucho más personalizada a los usuarios, que incluye el suministro de todos aquellos servicios complementarios (transporte, alimentación, acompañamiento médico, sesiones con los entrenadores, rutinas de entrenamiento personalizadas, entre otros) necesarios para la realización de sus actividades deportivas.
 </td>
     </tr>
     <tr align="center">
