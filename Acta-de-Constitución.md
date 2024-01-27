@@ -200,6 +200,12 @@ Actualmente en el mercado no existe una solución tecnológica que se adapte a l
     <tr align="left">
         <td colspan="2">• Demostración Prototipos 17/03/2024</td>
     </tr>
+    <tr align="left">
+        <td colspan="2">• Entrega del MVP 26/05/2024</td>
+    </tr>
+    <tr align="left">
+        <td colspan="2">• Cierre del proyecto 26/05/2024</td>
+    </tr>
  </tr>
  </td>
  
