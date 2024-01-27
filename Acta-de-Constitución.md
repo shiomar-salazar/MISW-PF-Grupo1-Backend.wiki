@@ -207,6 +207,14 @@ Actualmente en el mercado no existe una solución tecnológica que se adapte a l
     <tr align="left">
         <td colspan="2">• Cierre del proyecto 26/05/2024</td>
     </tr>
+<tr align="left">
+<td colspan="2">
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/db8c0c25-61d6-4f8a-88de-2f96393dc38e)
+
+</td>
+    </tr>
+
  </tr>
  </td>
  
