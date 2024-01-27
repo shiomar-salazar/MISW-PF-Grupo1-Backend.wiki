@@ -7,11 +7,7 @@
     </tr>
     <tr align="center">
         <td colspan="2">
-<div style="text-align: justify;">
-En la actualidad existen aplicaciones orientadas a la gestión, análisis y seguimiento de diversas actividades físicas realizadas por los usuarios, como los son el ciclismo y atletismo; sin embargo, dichas aplicaciones se focalizan en suministrar un conjunto de funcionalidades específicas y que tienen como objetivo cubrir las necesidades de un público extranjero. 
-<br/>
-Bajo este contexto SportApp desea incursionar en el mercado con una solución tecnológica dirigida hacia el público latinoamericano, con la cual pueda según sus características geográficas, culturales, fisiológicas y alimenticias, generar diferentes estrategias que se adapten y satisfagan las necesidades reales de los usuarios, enfocadas en el bienestar y la salud de cada uno. Por lo tanto, SportApp no solo quiere brindar funcionalidades que hagan lo mismo que las plataformas existentes, sino que quiere expandir su alcance y brindar una experiencia mucho más personalizada a los usuarios, que incluye el suministro de todos aquellos servicios complementarios (transporte, alimentación, acompañamiento médico, sesiones con los entrenadores, rutinas de entrenamiento personalizadas, entre otros) necesarios para la realización de sus actividades deportivas.
-</div>
+SportApp desea incursionar en el mercado con una solución tecnológica dirigida hacia el público latinoamericano, con la cual pueda según sus características geográficas, culturales, fisiológicas y alimenticias, generar diferentes estrategias que se adapten y satisfagan las necesidades reales de los usuarios, enfocadas en el bienestar y la salud de cada uno. Por lo tanto, SportApp no solo quiere brindar funcionalidades que hagan lo mismo que las plataformas existentes, sino que quiere expandir su alcance y brindar una experiencia mucho más personalizada a los usuarios, que incluye el suministro de todos aquellos servicios complementarios (transporte, alimentación, acompañamiento médico, sesiones con los entrenadores, rutinas de entrenamiento personalizadas, entre otros) necesarios para la realización de sus actividades deportivas.
 </td>
     </tr>
     <tr align="center">
