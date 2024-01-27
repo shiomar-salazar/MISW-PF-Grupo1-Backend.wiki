@@ -7,9 +7,10 @@
     </tr>
     <tr align="center">
         <td colspan="2">
-<strong>Revisar que definición es mejor</strong>
+<strong>¡¡¡¡¡Compañeros podemos hacer una revisión el domingo, para ver que información dejamos de todas estas ideas!!!!!</strong>
 <br/>
-<strong>Definición del problema:</strong>
+<br/>
+<strong>Definición del problema larga:</strong>
 <br/>
 Actualmente en el mercado existen aplicaciones que de forma estándar permiten realizar la gestión, seguimiento y análisis de diferentes actividades deportivas realizadas por los usuarios, sin embargo, dichas aplicaciones no están diseñadas para un público latinoamericano, el cual, dadas sus características geográficas, culturales, fisiológicas y alimenticias se diferencian de usuarios de otras partes del mundo. Por lo tanto, hace falta una solución tecnológica que se adapte a las necesidades de un público latinoamericano y que brinde adicional a esto características focalizadas en el bienestar y el acompañamiento del usuario durante todo el proceso del desarrollo de sus actividades deportivas.
 <br/>
