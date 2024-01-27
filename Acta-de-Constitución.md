@@ -52,7 +52,7 @@ Actualmente en el mercado no existe una solución tecnológica que se adapte a l
     </tr>
     <tr align="center">
         <td>Integrar con proveedores de servicios relevantes como entrenadores, deportólogos, entrega de alimentos, etc.</td>
-        <td>Se consumen exitosamente los servicios de al menos 5 proveedores externos diferentes.</td>
+        <td>El registro de proveedores nuevos debe tardar en realizarse en menos de 5 minutos.</td>
     </tr>
     <tr align="center">
         <td>Entregar un prototipo totalmente funcional de la aplicación web y móvil según el alcance establecido.</td>
