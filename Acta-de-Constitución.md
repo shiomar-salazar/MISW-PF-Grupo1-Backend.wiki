@@ -19,16 +19,18 @@ SportApp desea incursionar en el mercado con una solución tecnológica dirigida
     </tr>
     <tr align="justify">
         <td>• Desarrollar perfiles personalizados de usuarios latinoamericanos considerando características demográficas, condiciones físicas y preferencias alimenticias.</td>
-        <td>• El 95% de los usuarios indican que su perfil representa precisamente sus características demográficas, condiciones físicas y preferencias. 
+        <td>• El 95% de los usuarios indican que su perfil representa precisamente sus características demográficas, condiciones físicas y preferencias.<br/>• La creación de los perfiles personalizados se llevará a cabo en un tiempo igual o inferior a 5 minutos. 
         </td>
     </tr>
     <tr align="justify">
         <td>• Generar planes de entrenamiento adaptados a las capacidades físicas, lesiones/molestias, objetivos y contexto de cada usuario.</td>
-        <td>• El 95% de los usuarios se encuentran satisfechos con la adaptación de su plan de entrenamiento con base a sus capacidades y objetivos.</td>
+        <td>• El 95% de los usuarios se encuentran satisfechos con la adaptación de su plan de entrenamiento con base a sus capacidades y objetivos.<br/>• La generación del plan de entrenamiento se realizará de forma automática con base a la información ingresada, en un tiempo igual o inferior a 5 segundos.
+</td>
     </tr>
     <tr align="justify">
         <td>• Recomendar opciones de alimentación saludable acordes a los hábitos y disponibilidad de alimentos en la región de cada usuario.</td>
-        <td>• El 95% de los usuarios califican como útiles las recomendaciones de alimentación acorde a su disponibilidad regional de alimentos.</td>
+        <td>• El 95% de los usuarios califican como útiles las recomendaciones de alimentación acorde a su disponibilidad regional de alimentos.<br/> • Se genera una recomendación alimenticia con base a la información ingresada en un tiempo igual o inferior a 3 segundos.
+</td>
     </tr>
     <tr align="justify">
         <td>• Realizar monitoreo en tiempo real de signos vitales y rendimiento durante las sesiones deportivas.</td>
@@ -36,7 +38,9 @@ SportApp desea incursionar en el mercado con una solución tecnológica dirigida
     </tr>
     <tr align="justify">
         <td>• Proveer motivación y acompañamiento a los usuarios durante la realización de actividades físicas.</td>
-        <td>• El 95% de los usuarios consideran útiles las estrategias de motivación y acompañamiento durante sus actividades.</td>
+        <td>• El 95% de los usuarios consideran útiles las estrategias de motivación y acompañamiento durante sus actividades.<br/>
+• Realizar el análisis del comportamiento del usuario y lanzar una alerta en un tiempo igual o inferior a 5 minutos, siempre que identifique que el usuario está bajando el ritmo o paro las actividades físicas antes de terminar el entrenamiento.
+</td>
     </tr>
     <tr align="justify">
         <td>• Permitir la comunicación con entrenadores y especialistas antes, durante y después de las sesiones de ejercicio.</td>
