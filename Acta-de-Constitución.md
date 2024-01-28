@@ -199,7 +199,7 @@ SportApp desea incursionar en el mercado con una solución tecnológica dirigida
         <td colspan="2">• Cierre del proyecto 26/05/2024</td>
     </tr>
     <tr align="left">
-        <td colspan="2">[Link Timeline](https://miro.com/app/board/uXjVN02LI0M=/?share_link_id=913010001600)</td>
+        <td colspan="2"> [Link Timeline](https://miro.com/app/board/uXjVN02LI0M=/?share_link_id=913010001600) </td>
     </tr>
 <tr align="left">
 <td colspan="2">
