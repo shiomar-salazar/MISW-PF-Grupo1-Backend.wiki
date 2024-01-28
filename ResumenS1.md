@@ -16,3 +16,4 @@ https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Features_Movil
 https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/labels
 
 ### Enlace al VoiceThread 
+https://uniandes.voicethread.com/share/26104933/
