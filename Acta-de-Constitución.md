@@ -19,16 +19,16 @@ SportApp desea incursionar en el mercado con una solución tecnológica dirigida
     </tr>
     <tr align="center">
         <td>Desarrollar perfiles personalizados de usuarios latinoamericanos considerando características demográficas, condiciones físicas y preferencias alimenticias.</td>
-        <td>El 90% de los usuarios indican que su perfil representa precisamente sus características demográficas, condiciones físicas y preferencias. 
+        <td>El 95% de los usuarios indican que su perfil representa precisamente sus características demográficas, condiciones físicas y preferencias. 
         </td>
     </tr>
     <tr align="center">
         <td>Generar planes de entrenamiento adaptados a las capacidades físicas, lesiones/molestias, objetivos y contexto de cada usuario.</td>
-        <td>El 85% de los usuarios se encuentran satisfechos con la adaptación de su plan de entrenamiento con base a sus capacidades y objetivos.</td>
+        <td>El 95% de los usuarios se encuentran satisfechos con la adaptación de su plan de entrenamiento con base a sus capacidades y objetivos.</td>
     </tr>
     <tr align="center">
         <td>Recomendar opciones de alimentación saludable acordes a los hábitos y disponibilidad de alimentos en la región de cada usuario.</td>
-        <td>El 85% de los usuarios califican como útiles las recomendaciones de alimentación acorde a su disponibilidad regional de alimentos.</td>
+        <td>El 95% de los usuarios califican como útiles las recomendaciones de alimentación acorde a su disponibilidad regional de alimentos.</td>
     </tr>
     <tr align="center">
         <td>Realizar monitoreo en tiempo real de signos vitales y rendimiento durante las sesiones deportivas.</td>
@@ -36,15 +36,15 @@ SportApp desea incursionar en el mercado con una solución tecnológica dirigida
     </tr>
     <tr align="center">
         <td>Proveer motivación y acompañamiento a los usuarios durante la realización de actividades físicas.</td>
-        <td>El 90% de los usuarios consideran útiles las estrategias de motivación y acompañamiento durante sus actividades.</td>
+        <td>El 95% de los usuarios consideran útiles las estrategias de motivación y acompañamiento durante sus actividades.</td>
     </tr>
     <tr align="center">
         <td>Permitir la comunicación con entrenadores y especialistas antes, durante y después de las sesiones de ejercicio.</td>
-        <td>El 85% de las consultas son atendidas por un especialista en menos de 2 minutos desde su solicitud.</td>
+        <td>El 90% de las consultas son atendidas por un especialista en menos de 2 minutos desde su solicitud.</td>
     </tr>
     <tr align="center">
         <td>Integrar con proveedores de servicios relevantes como entrenadores, deportólogos, entrega de alimentos, etc.</td>
-        <td>El registro de proveedores nuevos debe tardar en realizarse en menos de 5 minutos.</td>
+        <td>El registro de proveedores nuevos debe tardar en realizarse menos de 5 minutos.</td>
     </tr>
     <tr align="center">
         <td>Entregar un prototipo totalmente funcional de la aplicación web y móvil según el alcance establecido.</td>
@@ -52,7 +52,7 @@ SportApp desea incursionar en el mercado con una solución tecnológica dirigida
     </tr>
     <tr align="center">
         <td>Garantizar la escalabilidad, disponibilidad, confidencialidad, integridad y flexibilidad del sistema.</td>
-        <td>Implementar un set de pruebas que permita evidenciar que el sistema cumple con cada uno atributos de calidad establecidos.</td>
+        <td>Implementar un set de pruebas que permita evidenciar que el sistema cumple con cada uno atributos de calidad establecidos y que tenga una satisfacción de por lo menos un 90%.</td>
     </tr>
     <tr align="center">
         <td>Fecha de la realización del proyecto.</td>
