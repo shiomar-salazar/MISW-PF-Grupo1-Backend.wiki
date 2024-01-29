@@ -6,7 +6,7 @@ MISW4501-2024-11-Grupo 1
 * ### [Listado de Features - Plataforma Web](Features_Web)
 -------------
 ## [Resumen de Semana 2](ResumenS2)
-
+* ### [Estructura del Desgloce del Trabajo](EDT)
 
 -------------
 
