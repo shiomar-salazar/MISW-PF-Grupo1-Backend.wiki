@@ -41,7 +41,7 @@
    1. Servicios de Pago Intermedio
       1. Servicio de Seguimiento en Tiempo Real
       1. Alerta de riesgo medico
-      1. Recalculo de Objetivos según parametros
+      1. Recalculo de Objetivos según parámetros
    1. Servicios de Pago Premium
       1. Servicio de Sesión Personalizada
       1. Planes de Entrenamiento Personalizado
