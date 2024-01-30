@@ -2,7 +2,7 @@
 
 ### Formato Arbol
 
-
+![EDT](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/710be947-bb45-45b1-b7b4-ccfdeb62c979)
 
 ### Formato Tabular
 
