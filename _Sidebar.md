@@ -7,7 +7,7 @@ MISW4501-2024-11-Grupo 1
 -------------
 ## Entregables de la Semana 2
 * ### [Estructura del Desgloce del Trabajo](EDT)
-* ### []
+* ### [Objetivos, restricciones y requisitos de calidad](Objetivos-Restric-ReqCalidad)
 * ### [Estrategia de Pruebas](Pruebas)
 * ### [Vision de Arquitectura](VisionArq)
 * ### [Video Evidencia](VideoS2)
