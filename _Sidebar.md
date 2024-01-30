@@ -5,12 +5,33 @@ MISW4501-2024-11-Grupo 1
 * ### [Listado de Features - Plataforma Móvil](Features_Movil)
 * ### [Listado de Features - Plataforma Web](Features_Web)
 -------------
-## Resumen de Semana 2
+## Entregables de la Semana 2
 * ### [Estructura del Desgloce del Trabajo](EDT)
+* ### []
+* ### [Estrategia de Pruebas](Pruebas)
+* ### [Vision de Arquitectura](VisionArq)
+* ### [Video Evidencia](VideoS2)
+-------------
+## Entregables de la Semana 3
 
+* ### [Video Evidencia](VideoS3)
 -------------
+## Entregables de la Semana 4
 
+* ### [Video Evidencia](VideoS4)
 -------------
-### [Backlog de HU para App Móvil](backlog_móvil)
-### [Backlog de HU para App Web](backlog_web)
+## Entregables de la Semana 5
+
+* ### [Video Evidencia](VideoS5)
 -------------
+## Entregables de la Semana 6
+
+* ### [Video Evidencia](VideoS6)
+-------------
+## Entregables de la Semana 7
+
+* ### [Video Evidencia](VideoS7)
+-------------
+## Entregables de la Semana 8
+
+* ### [Video Evidencia](VideoS8)
