@@ -1,9 +1,44 @@
 # Estrategia de pruebas
 
+### Objetivo de la Estrategia de pruebas
+
+Con esta estrategia de pruebas se esperan cubrir diferentes objetivos en dos grandes frentes de este proyecto:
+1. **Aspectos Técnico del Proyecto**: Aqui nos enfocaremos en el aseguramiento de la calidad de la apliacion tanto para web como para móvil. Por eso se espera completar lo siguiente:
+   1. Pruebas Unitarias para plataforma Web
+   2. Pruebas Unitarias para plataforma Móvil
+   3. Pruebas Exploratorias para la plataforma Web
+   4. 5 escenarios de Pruebas de Extremo a Extremo para la plataforma Web
+   5. 5 escenarios de Pruebas de Extremo a Extremo para la plataforma Móvil
+   6. 5 escenarios de Pruebas de Extremo a Extremo de validacion de Datos para la plataforma Móvil
+   7. 5 escenarios de Pruebas de Extremo a Extremo de validacion de Datos para la plataforma Web
+   8. Pruebas Manuales de Internacionalizacion para la plataforma Web
+   9. Pruebas Manuales de Internacionalizacion para la plataforma Móvil
+   10. Pruebas de Carga a la Configuracion de Nube del Proyecto
+
+2. Aspectos Administrativos del Proyecto: En este frente acataremos posibles dificultados que se tengan futuras iterciones del proyecto fuera del alcance antes propuesto. Para esto nos hemos propuesto lo siguiente:
+   1. Obtener Diagramas del Modelo de Gui para cada sprint y poder mostrar la evolucion del proyecto.
+   2. Obtener un inventario de pruebas para la plataforma Web
+   3. Obtener un inventario de pruebas para la plataforma Móvil
+
 ### Componentes a Probar
 
+Para esta estrategia se pretenten probar los siguientes Componentes, a los cuales se aplicaran el tipo de pruebas que se explicaran mas adelante:
+
+* Componente de Entrenamiento
+* Componente de Usuario
+* Componente de Servicios
+* Componente de Eventos
+* Componente de LogIn y Autenticacion
+* Componente de Resultados
 
 ### Alcance de las Pruebas
 
+El alcance que se planea tener para esta estrategia se puede resumir en la siguiente tabla:
+
+| Nivel de Prueba | Componente | Objetivo |
+|-----------------|------------|----------|
+| Unitarias       | Todos a nivel de API | La intencion de estas pruebas es que sirvan de punto de partida para la verificaciones de regresion funcional de cada nueva Hisotria de Usuario Implementada, ya que queremos verificar que los nuevos microservicios o las nuevas llamadas desde la Interfaz de Usuario no modifiquen o causen afectaciones a otros componentes. |
+| Modulos         | Todos a Nivel Funcional y de Usabilidad | |
+| Integrales (E2E)| Todos a Nivel de Flujos de Trabajo | |
 
 ### Tipos de Pruebas
