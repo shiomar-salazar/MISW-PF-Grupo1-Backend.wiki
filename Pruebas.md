@@ -37,8 +37,13 @@ El alcance que se planea tener para esta estrategia se puede resumir en la sigui
 
 | Nivel de Prueba | Componente | Objetivo |
 |-----------------|------------|----------|
+| Manuales        | Interfaz Grafica y de Internacionalizacion |  |
+| Exploratorias   | Interfaz Grafica y Navegacion |  |
 | Unitarias       | Todos a nivel de API | La intencion de estas pruebas es que sirvan de punto de partida para la verificaciones de regresion funcional de cada nueva Hisotria de Usuario Implementada, ya que queremos verificar que los nuevos microservicios o las nuevas llamadas desde la Interfaz de Usuario no modifiquen o causen afectaciones a otros componentes. |
-| Modulos         | Todos a Nivel Funcional y de Usabilidad | |
-| Integrales (E2E)| Todos a Nivel de Flujos de Trabajo | |
+| Modulos         | Todos a Nivel Funcional y de Usabilidad | Con estas pruebas esperamos poder validar elementos de Funcionalidad y Usabilidad (entre ellos tambien la navegacion y validacion de Campos) de los diferentes modulos que componen la aplicación tanto web como Móvi, con la intencion de validar que la usabilidad este presente en cada release the desarrollo entregado a los usuarios. |
+| Integrales (E2E)| Todos a Nivel de Flujos de Trabajo | Este nivel de pruebas pretende validad flujos completos de trabajos, es decir en donde interactuen tanto la capa de microservicios que atiende peticiones como su interaccion con la interfaz grafica, esto incluyendo la persistencia de datos y la navegabilidad general de los entregables, con esto esperamos corroborar que los caso de uso mas generales que los usuarios utilizarian segun el release que se libere. |
 
 ### Tipos de Pruebas
+
+
+### Diagramas de Distribución de Esfuerzos para Pruebas
