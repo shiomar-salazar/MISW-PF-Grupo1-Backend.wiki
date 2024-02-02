@@ -12,8 +12,11 @@ https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Features_Web
 ### Listado de Features para la Platadorma Movil
 https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Features_Movil
 
-### Listado de Epicas creadas
-https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/labels
+### Listado de Epicas creadas para la Platadorma Movil
+https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Epicas_Movil
+
+### Listado de Epicas creadas para la Platadorma Web
+https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Epicas_Web
 
 ### Enlace al VoiceThread 
 https://uniandes.voicethread.com/share/26104933/
