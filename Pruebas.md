@@ -15,7 +15,7 @@ Con esta estrategia de pruebas se esperan cubrir diferentes objetivos en dos gra
    9. Pruebas Manuales de Internacionalizacion para la plataforma Móvil
    10. Pruebas de Carga a la Configuracion de Nube del Proyecto
 
-2. Aspectos Administrativos del Proyecto: En este frente acataremos posibles dificultados que se tengan futuras iterciones del proyecto fuera del alcance antes propuesto. Para esto nos hemos propuesto lo siguiente:
+2. **Aspectos Administrativos del Proyecto**: En este frente nos prepararemos para las posibles dificultados que se tengan futuras iterciones del proyecto fuera del alcance antes propuesto. Para esto nos hemos propuesto lo siguiente:
    1. Obtener Diagramas del Modelo de Gui para cada sprint y poder mostrar la evolucion del proyecto.
    2. Obtener un inventario de pruebas para la plataforma Web
    3. Obtener un inventario de pruebas para la plataforma Móvil
