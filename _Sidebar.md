@@ -2,6 +2,8 @@ MISW4501-2024-11-Grupo 1
 ## [Homepage](Home)
 ## [Resumen de Semana 1](ResumenS1)
 * ### [Acta de Constitución](Acta-de-Constitución)
+* ### [Listado de Épicas- Plataforma Móvil](Epicas_Movil)
+* ### [Listado de Épicas - Plataforma Web](Epicas_Web)
 * ### [Listado de Features - Plataforma Móvil](Features_Movil)
 * ### [Listado de Features - Plataforma Web](Features_Web)
 -------------
