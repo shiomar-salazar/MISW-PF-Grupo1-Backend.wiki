@@ -1,14 +1,13 @@
 # Listado de Features para la plataforma Movil
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/790b4991-4286-49a4-bdea-0e51fce45edb)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/bac7787d-c171-4baa-830d-1b3e35371695)
+
 
 1. Gestion de Acceso
-2. Gestion de Usuarios
-3. Gestion de Servicio
-4. Panel de Control
-5. Calendario
-6. Tablero de Resultados
-7. Alerta de Emergencia
-8. Sugerencias
-9. Reserva de Servicio
-10. Reserva de Citas
+2. Panel de Control
+3. Calendario
+4. Tablero de Resultados
+5. Alerta de Emergencia
+6. Sugerencias
+7. Reserva de Servicio
+88. Reserva de Citas
