@@ -1,7 +1,6 @@
 # Listado de Features para la plataforma Movil
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/bac7787d-c171-4baa-830d-1b3e35371695)
-
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/efd4d653-39ec-4512-a966-d6c8fbddaf2d)
 
 1. Gestion de Acceso
 2. Panel de Control
