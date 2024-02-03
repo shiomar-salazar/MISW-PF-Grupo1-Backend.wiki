@@ -2,7 +2,7 @@
 
 ### Formato Arbol
 
-![EDT](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/710be947-bb45-45b1-b7b4-ccfdeb62c979)
+![EDT](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/7d3772a0-25c9-4184-9a12-9bc42a516bd1)
 
 [Enlace para ver el EDT en arbol](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EbA7URrrRGpBrnCRulJr-2QBs1J4KNdqFnW-wzoAlm5H2g?email=s.salazarc%40uniandes.edu.co&e=IV465K)
 
