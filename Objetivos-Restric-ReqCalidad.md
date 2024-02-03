@@ -38,9 +38,9 @@
 14. **Google Cloud Platform:** conjunto de servicios de computación en la nube que proporciona una serie de servicios modulares en la nube, tales como cloud source, cloud build, container registry, cloud deploy, compute engine, cloud run, cloud functions, cloud pub/sub, cloud load balancing, cloud SQL, entre otros. 
 
 ### Requisitos de Calidad
-| | |
-|-|-|
+
 |**Atributo de Calidad**|**En qué situación es importante este atributo de calidad**|
+|-|-|
 |Latencia|SportApp, como líder que desea ser en el segmento de las aplicaciones de apoyo y gestión a deportistas no profesionales, debe garantizar a sus clientes unos márgenes de tiempo ante situaciones críticas como: alertas cuando se detecte una situación de riesgo para el usuario (< 2 segundos), modificación de las sesiones de entrenamientos cuando se detectan cambios de parámetros (< 4 segundos), notificación de indicadores de salud cuando se finaliza una sesión de entrenamiento (< 3 segundos), notificación cuando se agenda una sesión con un entrenador o deportólogo (< 2 segundos).|
 |Escalabilidad|SportApp tiene como meta posicionarse como la aplicación líder en el mercado latinoamericano en los próximos 12 meses, por lo que la escalabilidad es crucial para lograr este objetivo. Se debe garantizar que el sistema pueda ser capaz de soportar hasta 1000 registros simultáneos cuando hayan eventos masivos como competencias o salidas deportivas. También es un requerimiento que el sistema pueda soportar hasta 1000 usuarios simultáneos cuando hayan eventos masivos como travesías de ciclo montañismo o maratones, de forma que se puedan notificar alertas y cambios a los participantes en tiempo real.|
 |Flexibilidad|SportApp desea ampliar su portafolio con el pasar del tiempo, por lo que es indispensable que el sistema permita modificaciones para agregar nuevos deportes de forma fácil y eficiente, por lo cual se debe garantizar que un cambio o modificación en la aplicación se haga en menos de 20 hora
