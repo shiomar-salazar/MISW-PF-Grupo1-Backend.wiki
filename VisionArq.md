@@ -58,7 +58,7 @@ Se tienen 3 grupos identificados que encapsulan los componentes con base a su af
 
 <img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/32e77ad3-6f3e-4cfe-a6a9-37eef5b2db8a"  width="90%" height="90%">
 
-**Nota:** Se comparte url del Sharepoint de Uniandes para una mejor visualización: [DeploymentDiagram_SportApp.jpg](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EXRKDkxmmxBHs5Ae_TTYQYcBk8ghNY2Rq8A33557-iwUbA?e=FrFL1G)
+**Nota:** Se comparte url del Sharepoint de Uniandes para una mejor visualización: [ComponentsDiagram_SportApp.jpg](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EfCz62pAq8lFnoJMs65PIl8BPwPVnmVnNCgebwAzV4mCpQ?e=iHgLso)
 
 ### Modelo de despliegue
 
