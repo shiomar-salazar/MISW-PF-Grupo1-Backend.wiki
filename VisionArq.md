@@ -71,6 +71,15 @@ SportApp es una empresa desea incursionar en el mercado con una solución tecnol
 
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/d480be9c-6871-4d04-9dc5-a73305e80a32)
 
+#### Entidades
+* Usuario: Corresponde a los usuarios "deportistas" que usaran la aplicacion.
+* Prestadores: Corresponde a los diferentes prestadores de servicios profesionales como Entrenadores, Nutricionistas, Deportologos entre otros.
+* Servicios: son los servicios que puede ofrecer cualquier prestador y que son escogidos por los los usuarios "Deportistas".
+* Plan: son los tipos de planes de alimentacion, entrenamiento.
+* Pagos: pagos que un usuario realiza por los servicios seleccionados y por el tipo de licencia que tenga en la aplicacion.
+* Calendario: calendarios personalizados para cada usuario con las indicaciones de los ejercicios a realizar y la dieta recomendada.
+* Ejercicio: Rutina de entrenamiento que debe realizar una persona segun el dia del calendario.
+* Eventos: Eventos deportivos ofrecidos por algun prestados como Carreras, convenciones entre otros.
 
 ### Modelo de componentes
 
