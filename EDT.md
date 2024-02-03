@@ -19,8 +19,6 @@
       1. Registro de Servicio
       1. Perfil de Usuario
       1. Perfil de Servicio
-      1. Cálculos de FTP según resultados
-      1. Cálculos de VOMax según resultados
    1. Servicios Gratuitos
       1. Registro de sesión deportiva – Web
       1. Registro de sesión deportiva – Móvil
@@ -39,7 +37,7 @@
       1. Tablero de Resultados – Web
       1. Tablero de Resultados 1. Móvil
       1. Calendario – Móvil
-      1. Calendario 1. Web
+      1. Calendario – Web
    1. Servicios de Pago Intermedio
       1. Servicio de Seguimiento en Tiempo Real
       1. Alerta de riesgo medico
