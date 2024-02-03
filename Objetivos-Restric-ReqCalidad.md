@@ -9,12 +9,16 @@
     tengan en cuenta las características de los latinos y los alimentos disponibles en sus lugares de residencia.\
    **Tiempo de cumplimiento:** 4 meses
 
-
-
-
-
 ### Restricciones de Negocio
-
+* **Descripción de la restricción:** Se requiere completar la arquitectura del sistema incluidas pruebas de concepto y experimentos de arquitectura en
+    8 semanas.\
+  **Usuario que expresa esta restricción:** SportApp
+* **Descripción de la restricción:** El desarrollo de la primera versión de la aplicación, tanto a nivel del portal web como de la aplicación móvil, debe 
+  completarse en 8 semanas.\
+  **Usuario que expresa esta restricción:** SportApp
+* **Descripción de la restricción:** El presupuesto está limitado para un equipo de arquitectura de 4 personas por 8 semanas y un equipo de desarrollo de 
+    4 personas por 8 semanas.\
+  **Usuario que expresa esta restricción:** SportApp
 
 ### Restricciones de Tecnologia
 
