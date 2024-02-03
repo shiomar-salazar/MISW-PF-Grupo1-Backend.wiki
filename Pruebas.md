@@ -24,12 +24,25 @@ Con esta estrategia de pruebas se esperan cubrir diferentes objetivos en dos gra
 
 Para esta estrategia se pretenten probar los siguientes Componentes, a los cuales se aplicaran el tipo de pruebas que se explicaran mas adelante:
 
-* Componente de Entrenamiento
-* Componente de Usuario
-* Componente de Servicios
-* Componente de Eventos
-* Componente de LogIn y Autenticacion
-* Componente de Resultados
+* Gestor de Autenticacion
+* Gestor de Usuarios
+* Gestor de Proveedores
+* Gestor de Especialistas
+* Gestor de Productos/Servicios
+* Gestor de Eventos Deportivos
+* Gestor Logistico
+* Gestor de Notificaciones
+* Gestor de Entrenamientos
+* Gestor de Ventas
+* Gestor de Plan Nutricional
+* Gestor de Monitoreo
+* Integrador de Aplicaciones Externas
+* Gestor de Consultas
+* Gestor de Reportes
+* Intefaz Grafica de Plataforma Movil
+* Intefaz Grafica de Plataforma Web
+
+Un vistazo mas de los componentes del sistema se puede apreciar en la seccion: https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/VisionArq#modelo-de-componentes
 
 ### Alcance de las Pruebas
 
