@@ -46,9 +46,8 @@
 |Flexibilidad|SportApp desea ampliar su portafolio con el pasar del tiempo, por lo que es indispensable que el sistema permita modificaciones para agregar nuevos deportes de forma fácil y eficiente, por lo cual se debe garantizar que un cambio o modificación en la aplicación se haga en menos de 20 hora
 
 ### Backlog de Arquitectura
-| | | |
-|-|-|-|
 |**ASR**|**ALCANCE**|**ATRIBUTO DE CALIDAD ASOCIADO**|
+|-|-|-|
 |**Como** usuario, **cuando** me encuentre en una sesión de entrenamiento o ejercicio **dado que** el sistema opera normalmente y se genera un cambio importante en los datos míos, **quiero** recibir recordatorios de ingesta de líquido y comida **para** asegurar que me encuentro hidratado en todo momento. **Esto debe suceder** en menos de 3 segundos.|App Móvil|Latencia|
 |**Como** usuario, **cuando** me encuentre en una sesión de entrenamiento o ejercicio **dado que** el sistema opera normalmente, **quiero** recibir información de los diferentes parámetros de salud **para** asegurar que me encuentro dentro de los límites. **Esto debe suceder** cada 5 segundos durante la sesión de entrenamiento o ejercicio.|App Móvil|Latencia|
 |**Como** usuario, **cuando** me encuentre en una sesión de entrenamiento o ejercicio **dado que** el sistema opera normalmente y detecte una situación de riesgo para mí, **quiero** recibir una alerta **para** detenerme inmediatamente. **Esto debe suceder** en menos de 2 segundos.|App Móvil|Latencia|
