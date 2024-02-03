@@ -52,13 +52,13 @@ SportApp es una empresa desea incursionar en el mercado con una solución tecnol
 #### Equipo de Arquitectura:​
 
 * 4 Arquitectos, 8 horas productivas por semana por arquitecto durante 8 semanas.​
-  Total de 256 horas/hombre.​
+  <br>```Total de 256 horas/hombre.​```</br>
 
 
 #### Equipo de Desarrollo:​
 
 * 4 Desarrolladores  8 horas productivas por semana por arquitecto durante 8 semanas​
-  Total de 256 horas/hombre.
+  <br>```Total de 256 horas/hombre.```</br>
 
 
 
