@@ -2,17 +2,64 @@
 
 ### Problema de negocio
 
+SportApp es una empresa desea incursionar en el mercado con una solución tecnológica dirigida hacia el público latinoamericano, con la cual pueda según sus características geográficas, culturales, fisiológicas y alimenticias, generar diferentes estrategias que se adapten y satisfagan las necesidades reales de los usuarios, enfocadas en el bienestar y la salud de cada uno. Por lo tanto, SportApp no solo quiere brindar funcionalidades que hagan lo mismo que las plataformas existentes, sino que quiere brindar una experiencia mucho más personalizada a los usuarios latinoamericanos, ya que las necesidades de entrenamiento/alimentación  son diferentes según el lugar geográfico. Adicionalmente se incluye el suministro de todos aquellos servicios complementarios (transporte, alimentación, acompañamiento médico, sesiones con los entrenadores, rutinas de entrenamiento personalizadas, entre otros) necesarios para la realización de sus actividades deportivas.
+
 
 ### Objetivos de los stakeholder
 
+* Permitir la asociación con terceros que facilite ampliar la oferta de servicios que se pueden ofrecer a los deportistas.​
+* Personalizar la experiencia de los entrenamientos y servicios para los deportistas Latinoamericanos.​
+* Mantener un monitoreo constante a las actividades de los deportistas, lo que permitiría generar alertas, reducir los riesgos durante la rutina y motivar a los deportistas.​
+* Posicionarse como una de las principales aplicaciones del segmento de salud y bienestar basados en el ejercicio y la buena alimentación de los deportistas latinoamericanos.​
+
+​
 
 ### Riesgos
+
+* Cumplimiento de normativas legales y regulaciones en cada país latinoamericano donde se desee iniciar operaciones.​
+* Integraciones con otros sistemas externos.​
+* Firmas de contratos con prestadores de servicios profesionales para los deportistas.​
+* Escalabilidad y rendimiento de la aplicación cuando se experimente un crecimiento rápido en el número de usuarios o altos picos de uso.​
+* Retrasos en el cronograma del proyecto por temas externos o mala planeación.
 
 
 ### Restricciones de negocio y tecnología
 
+#### Restricciones de Negocio
+
+* El equipo de arquitectura pueden ser 4 integrantes, el cual va a ser contratado por 8 semanas por temas de presupuesto.​
+* El equipo de desarrollo solo pueden ser 4 integrantes, el cual va a ser contratado por 8 semanas por temas de presupuesto.​
+* El diseño de la arquitectura del sistema se debe elaborar en un tiempo máximo de 8 semanas, incluyendo pruebas de concepto y experimentos de arquitectura.​
+* La implementación de las funcionalidades priorizadas según el alcance establecido se llevará a cabo en un tiempo máximo de 8 semanas.​
+* Se deben cumplir con las regulaciones y normativas asocias a la privacidad de los datos personales y médicos.
+
+
+#### Restricciones de Tecnología
+
+* El lenguaje de programación para la implementación de los servicios será Python.​
+* Para la persistencia de datos se hará uso de PostgreSQL como base de datos relacional.​
+* Todos los servicios que hacen parte del Backend se implementaran a través de contendores en GKE o Cloud Functions.​
+* Todos los servicios deberán tener un set de pruebas unitarias implementado con Pytest.​
+* Se deberá implementar un flujo de CI/CD con Cloud Build y Cloud Code.​
+* Se hará uso de GCP como proveedor en la nube.​
+* La aplicación web se implementará en Angular.​
+* La aplicación móvil se implementará en Kotlin.
+
 
 ### Estimación de Esfuerzo
+
+
+#### Equipo de Arquitectura:​
+
+* 4 Arquitectos, 8 horas productivas por semana por arquitecto durante 8 semanas.​
+  Total de 256 horas/hombre.​
+
+
+#### Equipo de Desarrollo:​
+
+* 4 Desarrolladores  8 horas productivas por semana por arquitecto durante 8 semanas​
+  Total de 256 horas/hombre.
+
 
 
 ### Modelo de contexto
