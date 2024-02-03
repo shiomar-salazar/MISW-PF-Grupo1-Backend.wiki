@@ -19,7 +19,7 @@
       1. Registro de Servicio
       1. Perfil de Usuario
       1. Perfil de Servicio
-   1. Servicios Gratuitos
+   1. Servicios de Plan Gratuito
       1. Registro de sesión deportiva – Web
       1. Registro de sesión deportiva – Móvil
       1. Monitoreo de Salud – Web
@@ -35,14 +35,14 @@
       1. Planes de Recuperación Básico
       1. Sugerencia de Eventos y Servicios
       1. Tablero de Resultados – Web
-      1. Tablero de Resultados 1. Móvil
+      1. Tablero de Resultados – Móvil
       1. Calendario – Móvil
       1. Calendario – Web
-   1. Servicios de Pago Intermedio
+   1. Servicios de Plan Intermedio
       1. Servicio de Seguimiento en Tiempo Real
       1. Alerta de riesgo medico
       1. Recalculo de Objetivos según parámetros
-   1. Servicios de Pago Premium
+   1. Servicios de Plan Premium
       1. Servicio de Sesión Personalizada
       1. Planes de Entrenamiento Personalizado
       1. Planes de Alimentación Personalizado
