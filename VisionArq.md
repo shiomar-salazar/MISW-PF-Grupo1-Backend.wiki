@@ -81,6 +81,8 @@ SportApp es una empresa desea incursionar en el mercado con una solución tecnol
 * Ejercicio: Rutina de entrenamiento que debe realizar una persona segun el dia del calendario.
 * Eventos: Eventos deportivos ofrecidos por algun prestados como Carreras, convenciones entre otros.
 
+**Nota:** Se comparte url del Sharepoint de Uniandes para una mejor visualización: [Modelo de Dominio](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EZ50Sm1CZZ5Gs-szpjKfwy8BEQosYLd6E56wALcj6PTvwQ?e=373AHC)
+
 ### Modelo de componentes
 
 En este modelo se visualiza a muy alto nivel la forma en que se estructura y organizan los diferentes componentes que hacen parte de SportApp, adicional a esto permite observar las interfaces, el tipo de comunicación y la relaciones entre estos.
