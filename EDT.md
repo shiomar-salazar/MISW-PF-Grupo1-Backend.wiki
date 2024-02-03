@@ -13,7 +13,7 @@
       1. Identificación
       1. Token
       1. Recuperación de Contraseña
-      1. Resistencia a las modificaciones
+      1. Confimarcion de Modificaciones
    1. Registro de Perfiles
       1. Registro de Usuario
       1. Registro de Servicio
@@ -47,18 +47,19 @@
       1. Planes de Entrenamiento Personalizado
       1. Planes de Alimentación Personalizado
       1. Planes de Recuperación Personalizado
-   1. Integraciones
+   1. Integraciones con Servicios Externos
       1. Dispositivos Android
       1. Strava
       1. TrainingPeaks
       1. Otras aplicaciones
-   1. Despliegue
+   1. Configuracion para el Despliegue
       1. Persistencia de Datos
       1. Servicio de Alerta
       1. Configuración de Proveedor de Nube
       1. Configuración de Escalamiento
-      1. Configuración de Regiones de Servicio
-      1. Configuración de Seguridad
+      1. Configuración de Zonas de Servicio
+      1. Configuración de Redes y Subredes
+      1. Configuraciones de Integracion y Despliegue Continuo
    1. Gerencia de Proyecto
       1. Planeación
       1. Estimación y Presupuesto
