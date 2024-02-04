@@ -1,6 +1,6 @@
 Bienvenido a la wiki de MISW4501-2024-11
 
-# Integrantes:
+# Integrantes de Grupo 1:
 
 |   Nombre                         |   Correo                      | Codigo    | 
 |----------------------------------|-------------------------------|-----------|
