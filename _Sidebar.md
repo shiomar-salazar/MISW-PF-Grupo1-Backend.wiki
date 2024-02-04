@@ -16,6 +16,11 @@ MISW4501-2024-11-Grupo 1
 -------------
 ## Entregables de la Semana 3
 
+* ### [Escenarios de Calidad](EscenariosCalidad)
+* ### [Calculos de Velocidad y Capacidad](VelocidadCapacidad)
+* ### [Historias de Usuario Priorizadas](HUPriorizadas)
+* ### [Frameworks y Ambientes](FrameworkAmbientes)
+
 * ### [Video Evidencia](VideoS3)
 -------------
 ## Entregables de la Semana 4
