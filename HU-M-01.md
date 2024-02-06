@@ -21,11 +21,11 @@
 | | El menu de Inicio de sesion muestra un enlace para recuperar contraseña |
 ***
 #### Actividades
-- [ ] Creacion de la interfaz grafica de la plataforma Movil de Inicio de Sesion.
-- [ ] Creacion de Servicio Backend que exponga una API para autenticar el usuario y contraseña dado.
-- [ ] Creacion de pruebas unitarias del servicio backend de Autenticacion.
-- [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma movil.
-- [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
+- [ ] Creacion de la interfaz grafica de la plataforma Movil de Inicio de Sesion. (Horas: 3)
+- [ ] Creacion de Servicio Backend que exponga una API para autenticar el usuario y contraseña dado. (Horas: 3)
+- [ ] Creacion de pruebas unitarias del servicio backend de Autenticacion. (Horas: 2)
+- [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma movil. (Horas: 2)
+- [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo. (Horas: 2)
 ***
 
 #### Revisión
