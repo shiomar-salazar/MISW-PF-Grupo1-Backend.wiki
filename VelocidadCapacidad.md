@@ -13,7 +13,11 @@ Para poder estimar las historias de usuarios de la mejor manera se utilizara est
 | 8 | Avanzado  | entre 8 y 10 horas | Media | Medio |
 | 13 | Maximo | mas de 10 horas | Alta | Alto |
 
-### Historia de Usuario Base
+### Historia de Usuario Base.
+
+Para el ejercicio de calculo de Velocidad se realizo con la [HU-M-01](HU-M-01)
+
+
 
 
 ### Calculos de Velocidad por Semana para el Equipo
