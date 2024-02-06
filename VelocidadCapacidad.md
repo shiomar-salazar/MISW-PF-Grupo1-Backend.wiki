@@ -39,7 +39,7 @@ Velocidad Semanal = Total de Horas efectivas por semana / Horas de la HU Base / 
 
 ### Aproximacion de Puntos de Historia por Sprint de Desarrollo
 
-``El total de Puntos de Historia para el proyecto son 91 puntos repatidos de la siguiente forma.``
+``El total de Puntos de Historia para el proyecto son 91 puntos`` repatidos de la siguiente forma:
 
 #### Sprint 1
 - Duracion: 2 Semanas
