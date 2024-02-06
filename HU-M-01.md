@@ -25,7 +25,7 @@
 - [ ] Creacion de Servicio Backend que exponga una API para autenticar el usuario y contraseña dado. (Horas: 3)
 - [ ] Creacion de pruebas unitarias del servicio backend de Autenticacion. (Horas: 2)
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma movil. (Horas: 2)
-- [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo. (Horas: 2)
+- [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo. (Horas: 3)
 ***
 
 #### Revisión
