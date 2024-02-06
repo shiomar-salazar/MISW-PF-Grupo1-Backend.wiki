@@ -15,20 +15,34 @@ Para poder estimar las historias de usuarios de la mejor manera se utilizara est
 
 ### Historia de Usuario Base.
 
-Para el ejercicio de calculo de Velocidad se realizo con la [HU-M-01](HU-M-01)
+Para el ejercicio de calculo de Velocidad se realizo con la [HU-M-01](HU-M-01).
 
+HU-M-01 fue seleccionada de 5 puntos que equivalen a 10 horas de trabajo aproximadamente.
 
+#### Calculo de Velocidad Semanal
+| Numero de Horas por Semana | Numero de Desarrolladores |
+|----------------------------|---------------------------|
+| horas * eficiencia = horas reales de trabajo | Todos los miembros del equipo |
+| = 12 * 85% = 10 | 4 |
 
+**Actividades Transfersales**
+- Scrum Semanal = 2 horas
+- Refinamiento de Siguiente Sprint = 1 hora
 
-### Calculos de Velocidad por Semana para el Equipo
+Total de Horas efectivas por semana = Total de horas efectivas de la semana * Numero de desarrolladores - Horas de actividades transversales
 
+``Total de Horas efectivas por semana = (10 * 4) - 3 = 37``
+
+Velocidad Semanal = Total de Horas efectivas por semana / Horas de la HU Base / Puntos de la HU Base
+
+``Velocidad Semanal = 37 / ( 10 / 5 ) = 18.5``
 
 ### Aproximacion de Puntos de Historia por Sprint de Desarrollo
 
 #### Sprint 1 y 2
 - Duracion: 2 Semanas
-- Puntos de Historia a Realizar:
+- Puntos de Historia a Realizar: 37
 
 #### Sprint 3
 - Duracion: 3 Semanas
-- Puntos de Historia a Realizar:
+- Puntos de Historia a Realizar: 55.5
