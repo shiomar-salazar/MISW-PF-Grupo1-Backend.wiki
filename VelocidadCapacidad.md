@@ -35,20 +35,20 @@ Total de Horas efectivas por semana = Total de horas efectivas de la semana * Nu
 
 Velocidad Semanal = Total de Horas efectivas por semana / Horas de la HU Base / Puntos de la HU Base
 
-``Velocidad Semanal = 30 / ( 13 / 5 ) = 12``
+``Velocidad Semanal = 30 / ( 13 / 5 ) = 13``
 
 ### Aproximacion de Puntos de Historia por Sprint de Desarrollo
 
-``El total de Puntos de Historia para el proyecto son 84 puntos`` repatidos de la siguiente forma:
+``El total de Puntos de Historia para el proyecto son 91 puntos`` repatidos de la siguiente forma:
 
 #### Sprint 1
 - Duracion: 2 Semanas
-- Puntos de Historia a Realizar: 24
+- Puntos de Historia a Realizar: 26
 
 #### Sprint 2
 - Duracion: 2 Semanas
-- Puntos de Historia a Realizar: 24
+- Puntos de Historia a Realizar: 26
 
 #### Sprint 3
 - Duracion: 3 Semanas
-- Puntos de Historia a Realizar: 36
+- Puntos de Historia a Realizar: 39
