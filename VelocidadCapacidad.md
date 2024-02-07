@@ -41,17 +41,11 @@ Velocidad Semanal = Total de Horas efectivas por semana / Horas de la HU Base / 
 
 ``El total de Puntos de Historia para el proyecto son 84 puntos`` repatidos de la siguiente forma:
 
-#### Sprint 1
-- Duracion: 2 Semanas
-- Puntos de Historia a Realizar: 24
-
-#### Sprint 2
-- Duracion: 2 Semanas
-- Puntos de Historia a Realizar: 24
-
-#### Sprint 3
-- Duracion: 3 Semanas
-- Puntos de Historia a Realizar: 36
+| Sprint | Semanas | Puntos de HU a realizar |
+|--------|---------|-------------------------|
+| 1 | 2 | 24 |
+| 2 | 2 | 24 |
+| 3 | 3 | 36 |
 
 ### Capacidad del Proyecto Final
 
