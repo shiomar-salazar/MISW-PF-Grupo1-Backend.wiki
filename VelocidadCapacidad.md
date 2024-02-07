@@ -1,4 +1,4 @@
-# Calculos de Calidad y Velocidad del Equipo
+# Calculos de Capacidad y Velocidad del Equipo
 
 ### Tabla de Clasificacion
 
