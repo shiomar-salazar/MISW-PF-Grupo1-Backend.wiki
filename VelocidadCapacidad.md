@@ -17,7 +17,7 @@ Para poder estimar las historias de usuarios de la mejor manera se utilizara est
 
 Para el ejercicio de calculo de Velocidad se realizo con la [HU-M-01](HU-M-01).
 
-HU-M-01 fue seleccionada de 5 puntos que equivalen a 13 horas de trabajo aproximadamente.
+HU-M-01 fue seleccionada de 3 puntos que equivalen a 8 horas de trabajo aproximadamente.
 
 #### Calculo de Velocidad Semanal
 | Numero de Horas por Semana | Numero de Desarrolladores |
@@ -35,23 +35,23 @@ Total de Horas efectivas por semana = Total de horas efectivas de la semana * Nu
 
 Velocidad Semanal = Total de Horas efectivas por semana / Horas de la HU Base / Puntos de la HU Base
 
-``Velocidad Semanal = 30 / ( 13 / 5 ) = 13``
+``Velocidad Semanal = 30 / ( 8 / 3 ) = 12``
 
 ### Aproximacion de Puntos de Historia por Sprint de Desarrollo
 
-``El total de Puntos de Historia para el proyecto son 91 puntos`` repatidos de la siguiente forma:
+``El total de Puntos de Historia para el proyecto son 84 puntos`` repatidos de la siguiente forma:
 
 #### Sprint 1
 - Duracion: 2 Semanas
-- Puntos de Historia a Realizar: 26
+- Puntos de Historia a Realizar: 24
 
 #### Sprint 2
 - Duracion: 2 Semanas
-- Puntos de Historia a Realizar: 26
+- Puntos de Historia a Realizar: 24
 
 #### Sprint 3
 - Duracion: 3 Semanas
-- Puntos de Historia a Realizar: 39
+- Puntos de Historia a Realizar: 36
 
 ### Capacidad del Proyecto Final
 
