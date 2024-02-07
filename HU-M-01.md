@@ -3,7 +3,7 @@
 |-------------|------|
 | Nombre      | Inicio de Sesion de Usuario |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de iniciar sesion en mi cuenta **Para** poder hacer uso de las funcionalidades que me ofrece |
-| Puntos      | 5 |
+| Puntos      | 3 |
 |Criterios de aceptación | El menu de Inicio de sesion muestra un campo para escribir el usuario |
 | | El campo de usuario recibe un correo electronico |
 | | El campo de usuario valida la existencia del simbolo @ |
@@ -22,8 +22,6 @@
 ***
 #### Actividades
 - [ ] Creacion de la interfaz grafica de la plataforma Movil de Inicio de Sesion. (Horas: 3)
-- [ ] Creacion de Servicio Backend que exponga una API para autenticar el usuario y contraseña dado. (Horas: 3)
-- [ ] Creacion de pruebas unitarias del servicio backend de Autenticacion. (Horas: 2)
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma movil. (Horas: 2)
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo. (Horas: 3)
 ***
