@@ -28,15 +28,3 @@
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo. (Horas: 3)
 ***
 
-#### Revisión
-| Criterio | Revisión |
-|----------|----------|
-| Independiente |  |
-| Negociable |  |
-| Valiosa |  |
-| Estimable |  |
-| Pequeña |  |
-| Verificable |  |
-***
-
-
