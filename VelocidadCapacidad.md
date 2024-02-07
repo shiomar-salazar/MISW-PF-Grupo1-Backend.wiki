@@ -49,7 +49,7 @@ Velocidad Semanal = Total de Horas efectivas por semana / Horas de la HU Base / 
 
 ### Capacidad del Proyecto Final
 
-| Codigo      | Nombre de Hu | Puntos Asignados |
+| Codigo      | Nombre de HU | Puntos Asignados |
 |-------------|--------------|------------------|
 | [HU-M-01](HU-M-01) | Inicio de Sesion Movil              | 3 |
 | [HU-M-02](HU-M-02) | Crear Plan de Entrenamiento Movil   | 3 |
