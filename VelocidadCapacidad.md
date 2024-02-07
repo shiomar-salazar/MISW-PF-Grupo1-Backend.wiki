@@ -52,3 +52,19 @@ Velocidad Semanal = Total de Horas efectivas por semana / Horas de la HU Base / 
 #### Sprint 3
 - Duracion: 3 Semanas
 - Puntos de Historia a Realizar: 39
+
+### Capacidad del Proyecto Final
+
+| Codigo      | Nombre de Hu | Puntos Asignados |
+|-------------|--------------|------------------|
+| [HU-M-01]() | Inicio de Sesion Movil | 3 |
+| [HU-W-01]() | Inicio de Sesion Web| 3 |
+| [HU-B-01]() | Inicio de Sesion Backend | 2 |
+| [HU-W-02]() | Registro de Usuario Web | 3 |
+| [HU-B-02]() | Registro de Usuario Backend | 2 |
+| [HU-W-03]() | Registro de Servicio Web | 3 |
+| [HU-B-03]() | Registro de Servicio Backend | 2 |
+|  |  |  |
+| [HU-D-01]() | Pipeline de CI/CD Movil | 5 |
+| [HU-D-02]() | Pipeline de CI/CD Web | 5 |
+| | Total |  |
