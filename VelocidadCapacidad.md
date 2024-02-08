@@ -79,7 +79,7 @@ Velocidad Semanal = Total de Horas efectivas por semana / (Horas de la HU Base /
 | [HU-B-07](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9007) | Alerta Accidente Backend            | 3 |
 | [HU-B-08](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9008) | Resultados de Entrenamiento Backend | 2 |
 | [HU-B-09](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9009) | Listado de Sugerencias Backend      | 2 |
-| [HU-B-10](HU-B-10) | Crear Plan de Alimentacion Backend  | 2 |
+| [HU-B-10](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9010) | Crear Plan de Alimentacion Backend  | 2 |
 | [HU-D-01](HU-D-01) | Pipeline de CI/CD Movil             | 5 |
 | [HU-D-02](HU-D-02) | Pipeline de CI/CD Web               | 5 |
 | | **Total** | **88** |
