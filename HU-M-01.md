@@ -1,5 +1,5 @@
 ## HU-M-01
-| ID          | HU01 |
+| ID          | HU-M-01 |
 |-------------|------|
 | Nombre      | Inicio de Sesion de Usuario |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de iniciar sesion en mi cuenta **Para** poder hacer uso de las funcionalidades que me ofrece |
