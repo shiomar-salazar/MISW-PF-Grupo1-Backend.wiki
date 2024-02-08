@@ -1,9 +1,9 @@
 ## HU-B-06
 | ID          | HU-B-06 |
 |-------------|------|
-| Nombre      |  |
-| Descripción | **Como**  **quiero**  **Para**  |
-| Puntos      |  |
+| Nombre      | Agendar Servicio Backend |
+| Descripción | **Como** adminsitradir de SportApp **quiero** que la aplicacion tenga la capacidad de recibir solicitudes de citas para servicios y/o eventos **Para** que los usuarios puedan contratar a los especialistas que prestan sus servicios en la aplicaicon, y puedan apartar su lugar en los eventos que se ofrezcan cerca. |
+| Puntos      | 2 |
 |Criterios de aceptación | |
 | |  |
 | |  |
