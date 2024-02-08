@@ -20,8 +20,8 @@
 | |  |
 ***
 #### Actividades
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Creacion de la interfaz grafica de la plataforma Web de creacion de plan de alimentacion.
+- [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma web.
+- [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
 ***
 
