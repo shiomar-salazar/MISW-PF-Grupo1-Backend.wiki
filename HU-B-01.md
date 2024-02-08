@@ -20,8 +20,8 @@
 | |  |
 ***
 #### Actividades
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Creacion del serivicio de Inicio de Sesion.
+- [ ] Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
+- [ ] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
 ***
 
