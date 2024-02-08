@@ -1,5 +1,5 @@
 ## HU-B-02
-| ID          | HU-W-02 |
+| ID          | HU-B-02 |
 |-------------|------|
 | Nombre      |  |
 | Descripción | **Como**  **quiero**  **Para**  |
