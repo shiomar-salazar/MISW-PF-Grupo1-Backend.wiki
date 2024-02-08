@@ -68,8 +68,8 @@ Velocidad Semanal = Total de Horas efectivas por semana / (Horas de la HU Base /
 | [HU-W-06](HU-W-06) | Agendar Servicio Web                | 3 |
 | [HU-W-07](HU-W-07) | Alerta Accidente Web                | 3 |
 | [HU-W-08](HU-W-08) | Resultados de Entrenamiento Web     | 3 |
-| [HU-W-09](HU-M-09) | Listado de Sugerencias Web          | 2 |
-| [HU-W-10](HU-M-10) | Crear Plan de Alimentacion Web      | 3 |
+| [HU-W-09](HU-W-09) | Listado de Sugerencias Web          | 2 |
+| [HU-W-10](HU-W-10) | Crear Plan de Alimentacion Web      | 3 |
 | [HU-B-01](HU-B-01) | Inicio de Sesion Backend            | 2 |
 | [HU-B-02](HU-B-02) | Registro de Usuario Backend         | 2 |
 | [HU-B-03](HU-B-03) | Registro de Servicio Backend        | 2 |
