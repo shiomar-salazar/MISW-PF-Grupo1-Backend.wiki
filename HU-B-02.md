@@ -20,7 +20,7 @@
 | |  |
 ***
 #### Actividades
-- [ ] Creacion del serivicio de Rgeistro de Usario.
+- [ ] Creacion del serivicio de Registro de Usario.
 - [ ] Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
 - [ ] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
 ***
