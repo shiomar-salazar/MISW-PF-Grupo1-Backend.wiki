@@ -1,5 +1,5 @@
 ## HU-B-04
-| ID          | HU-W-04 |
+| ID          | HU-B-04 |
 |-------------|------|
 | Nombre      |  |
 | Descripción | **Como**  **quiero**  **Para**  |
