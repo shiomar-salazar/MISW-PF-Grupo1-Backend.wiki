@@ -15,10 +15,9 @@
 | | El campo de Contraseña valida que no existan espacios (" ") en el texto |
 | | El menu de Inicio de sesion muestra un boton de "Inicio"de sesion |
 | | Al hacer click en el boton de "Inicio", la pantalla navega a la pagina de Dashboard del Proyecto |
-| | Al hacer click en el boton de "Inicio" la aplicacion valida con el backend que el usuario existe y la contraseña es correcta |
-| | Al hacer click en el boton de "Inicio" el backend regresa un **Token** que permite navegar a la siguiente pantalla del flujo |
 | | Al hacer click en el boton de "Inicio" la aplicacion debe mostrar un pop-up de inicio correcto o fallido |
 | | El menu de Inicio de sesion muestra un enlace para recuperar contraseña |
+| | El menu de Inicio de sesion muestra un enlace para Registrarse como Usuario |
 ***
 #### Actividades
 - [ ] Creacion de la interfaz grafica de la plataforma Movil de Inicio de Sesion. (Horas: 3)
