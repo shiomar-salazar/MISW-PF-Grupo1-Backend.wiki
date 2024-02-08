@@ -7,11 +7,11 @@ Para poder estimar las historias de usuarios de la mejor manera se utilizara est
 | **Puntos de Historia** | **Esfuerzo** | **Tiempo** | **Complejidad** | **Riesgo** |
 |--------------------|----------|--------|-------------|--------|
 | 1 | Minimo  | menos de dos horas |Baja | Ninguno |
-| 2 | Poco   | entre 2 y 4 horas | Baja | Bajo |
-| 3 | Medio  | entre 4 y 6 horas | Media | Bajo |
-| 5 | Avanzado | entre 6 y 8 horas | Media | Medio |
-| 8 | Avanzado  | entre 8 y 10 horas | Media | Medio |
-| 13 | Maximo | mas de 10 horas | Alta | Alto |
+| 2 | Poco   | entre 2 y 5 horas | Baja | Bajo |
+| 3 | Medio  | entre 5 y 8 horas | Media | Bajo |
+| 5 | Avanzado | entre 8 y 10 horas | Media | Medio |
+| 8 | Avanzado  | entre 10 y 12 horas | Media | Medio |
+| 13 | Maximo | mas de 12 horas | Alta | Alto |
 
 ### Historia de Usuario Base.
 
@@ -23,7 +23,7 @@ HU-M-01 fue seleccionada de 3 puntos que equivalen a 8 horas de trabajo aproxima
 | Numero de Horas por Semana | Numero de Desarrolladores |
 |----------------------------|---------------------------|
 | horas * eficiencia = horas reales de trabajo | Todos los miembros del equipo |
-| = 10 * 80% = 8 | 4 |
+| = 10 * 85% = 8.5 | 4 |
 
 **Actividades Transfersales**
 - Scrum Semanal = 1 horas
@@ -31,11 +31,11 @@ HU-M-01 fue seleccionada de 3 puntos que equivalen a 8 horas de trabajo aproxima
 
 Total de Horas efectivas por semana = Total de horas efectivas de la semana * Numero de desarrolladores - Horas de actividades transversales
 
-``Total de Horas efectivas por semana = (8 * 4) - 2 = 30``
+``Total de Horas efectivas por semana = (8.5 * 4) - 2 = 32``
 
 Velocidad Semanal = Total de Horas efectivas por semana / (Horas de la HU Base / Puntos de la HU Base)
 
-``Velocidad Semanal = 30 / ( 8 / 3 ) = 12``
+``Velocidad Semanal = 32 / ( 8 / 3 ) = 12``
 
 ### Aproximacion de Puntos de Historia por Sprint de Desarrollo
 
