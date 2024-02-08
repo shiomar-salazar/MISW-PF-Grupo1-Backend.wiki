@@ -19,7 +19,7 @@ Para el ejercicio de calculo de Velocidad se realizo con la [HU-M-01](HU-M-01).
 
 HU-M-01 fue seleccionada de 3 puntos que equivalen a 8 horas de trabajo aproximadamente.
 
-#### Calculo de Velocidad Semanal
+## Calculo de Velocidad Semanal
 | Numero de Horas por Semana | Numero de Desarrolladores |
 |----------------------------|---------------------------|
 | horas * eficiencia = horas reales de trabajo | Todos los miembros del equipo |
@@ -47,7 +47,7 @@ Velocidad Semanal = Total de Horas efectivas por semana / Horas de la HU Base / 
 | 2 | 2 | 24 |
 | 3 | 3 | 36 |
 
-### Capacidad del Proyecto Final
+## Capacidad del Proyecto Final
 
 | Codigo      | Nombre de HU | Puntos Asignados |
 |-------------|--------------|------------------|
