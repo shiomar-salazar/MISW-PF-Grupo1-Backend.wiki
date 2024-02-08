@@ -1,9 +1,9 @@
 ## HU-B-05
 | ID          | HU-B-05 |
 |-------------|------|
-| Nombre      |  |
-| Descripción | **Como**  **quiero**  **Para**  |
-| Puntos      |  |
+| Nombre      | Registro de Sesion Deportiva Backend |
+| Descripción | **Como** adminsitrador de SportAPP **quiero** que la aplicacion tenga la capacidad de recibir la informacion de una sesion deportiva **Para** que esta sera registrada dentro de los resultados de un usuario y se vea su progreso en cumplimiento de su plan de entrenamiento. |
+| Puntos      | 2 |
 |Criterios de aceptación | |
 | |  |
 | |  |
