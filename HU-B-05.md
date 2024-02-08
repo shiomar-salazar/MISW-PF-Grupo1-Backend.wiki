@@ -1,5 +1,5 @@
 ## HU-B-05
-| ID          | HU-W-05 |
+| ID          | HU-B-05 |
 |-------------|------|
 | Nombre      |  |
 | Descripción | **Como**  **quiero**  **Para**  |
