@@ -12,8 +12,9 @@ Con esta estrategia de pruebas se esperan cubrir diferentes objetivos en dos gra
    6. 5 escenarios de Pruebas de Extremo a Extremo de validacion de Datos para la plataforma Móvil
    7. 5 escenarios de Pruebas de Extremo a Extremo de validacion de Datos para la plataforma Web
    8. Pruebas Manuales de Internacionalizacion para la plataforma Web
-   9. Pruebas Manuales de Internacionalizacion para la plataforma Móvil
-   10. Pruebas de Carga a la Configuracion de Nube del Proyecto
+   9. Pruebas Automatizadas de Internacionalizacion para la plataforma Móvil
+   10. Pruebas Manuales de Reconocimiento para la plataforma Móvil
+   11. Pruebas de Carga a la Configuracion de Nube del Proyecto
 
 2. **Aspectos Administrativos del Proyecto**: En este frente nos prepararemos para las posibles dificultados que se tengan futuras iterciones del proyecto fuera del alcance antes propuesto. Para esto nos hemos propuesto lo siguiente:
    1. Obtener Diagramas del Modelo de Gui para cada sprint y poder mostrar la evolucion del proyecto.
