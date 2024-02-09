@@ -27,3 +27,24 @@ Por ultimo utilizaremos `Firebase Test Lab`, el cual nos permitira realizar algu
 - Estadistica en general
 
 ### Ambiente cloud para backend, herramientas para test
+El backend del proyecto se desarrollará en Google Cloud Platform que ofrece un conjunto de servicios modulares en la nube tales como computo, almacenamiento de datos, análisis de datos, aprendizaje automático, entre otros, junto con un conjunto de herramientas de gestión.
+
+Los principales servicios que se van a utilizar para el desarrollo del backend son los siguientes:
+
+- **Computo:**
+1. Compute Engine: Infraestructura como servicio para ejecutar máquinas virtuales Microsoft Windows y Linux.
+1. Google Kubernetes Engine: entorno administrado para implementar aplicaciones con contenedores.
+1. Cloud Run: plataforma de procesamiento administrada que permite ejecutar contenedores.
+1. Cloud Functions: permite ejecutar código en respuesta a eventos sin tener que aprovisionar o administrar servidores.
+- **Redes:**
+1. VPC: nube privada virtual para gestionar la red de recursos de la nube definida por software.
+1. Cloud Load Balancing: servicio gestionado y definido por software para equilibrar la carga del tráfico.
+- **Almacenamiento y bases de datos:**
+1. Cloud SQL: Servicio de base de datos relacional totalmente gestionado.
+- **Analítica:**
+1. Pub/Sub: servicio de mensajería asíncrono y escalable que desacopla los servicios que producen mensajes de los servicios que los procesan.
+- **CI/CD:**
+1. Cloud Source:  control de versiones Git para respaldar el desarrollo colaborativo de cualquier aplicación o servicio.
+1. Cloud Build: plataforma de integración, entrega e implementación continua totalmente administrada que permite ejecutar compilaciones automatizadas rápidas, consistentes y confiables.
+1. Cloud Deploy: Servicio gestionado que automatiza la entrega de aplicaciones a una serie de entornos de destino en una secuencia de promoción definida.
+1. Container Registry: repositorio (o colección de repositorios) que se utiliza para almacenar y acceder a imágenes de contenedores.
