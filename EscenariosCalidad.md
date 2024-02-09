@@ -11,7 +11,7 @@
 | ID | ASR | HU ligado |
 |----|-----|-----------|
 | **_ASR 5_** | **Como** Usuario de SportApp, **cuando** exista un ingreso a la plataforma **dado que** el sistema opera normalmente, **quiero** que se garantice que el ingreso al sistema haya sido autorizado por mi mismo  **para** garantizar que si sea yo el que hace uso de mi perfil. **Esto debe suceder** 100% de las veces. |  |
-| **_ASR 6_** | | |
+| **_ASR 6_** | **Como** Prestador de SportApp, **cuando** este ofreciendo un evento deportivo dentro de la plataforma **dado que** el sistema opera normalmente, **quiero** que se garantice que solo yo puedo ver los datos privados del evento **para** proteger mi informacion confidencial de negocio. **Esto debe suceder** 100% de las veces. | |
 
 
 ### Integridad
