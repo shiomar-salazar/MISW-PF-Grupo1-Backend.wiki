@@ -28,6 +28,7 @@ Por ultimo utilizaremos `Firebase Test Lab`, el cual nos permitira realizar algu
 
 ### Ambiente cloud para backend, herramientas para test
 El backend del proyecto se desarrollará en Google Cloud Platform que ofrece un conjunto de servicios modulares en la nube tales como computo, almacenamiento de datos, análisis de datos, aprendizaje automático, entre otros, junto con un conjunto de herramientas de gestión.
+![GCP](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/886894dd-9767-4130-8b8f-2df6ad578c27)
 
 Los principales servicios que se van a utilizar para el desarrollo del backend son los siguientes:
 
