@@ -1,7 +1,5 @@
 # Escenarios de Calidad para los Atributos escogidos
 
-Para revisar los atributos de Calidad previamente seleccionados por favor revisar el siguiente [enlace](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Objetivos-Restric-ReqCalidad#requisitos-de-calidad)
-
 ### Escalabilidad 
 
 
@@ -10,6 +8,8 @@ Para revisar los atributos de Calidad previamente seleccionados por favor revisa
 
 ### Confidencialidad
 **_ASR 5_**
+**Como** Usuario de SportApp, **cuando** exista un ingreso a la plataforma **dado que** el sistema opera normalmente, **quiero** que se garantice que el ingreso al sistema haya sido autorizado por mi mismo  **para** garantizar que si sea yo el que hace uso de mi perfil.
+**Esto debe suceder** 100% de las veces.
 
 
 **_ASR 6_**
