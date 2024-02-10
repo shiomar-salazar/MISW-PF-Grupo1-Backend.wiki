@@ -2,6 +2,48 @@
 
 ### Framework para pruebas
 
+####WEB Cypress
+<img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/f16e6b3c-7d35-4411-a06c-9fb60303ed49" alt="Angular"  width="%25"/>
+
+Cypress es una herramienta de prueba front-end de próxima generación creada para la web moderna. Aborda los puntos clave que enfrentan los desarrolladores y los ingenieros de control de calidad al probar aplicaciones modernas.
+
+Hacemos posible:
+
+* Configurar pruebas
+* Escribir pruebas
+* Ejecutar pruebas
+* Pruebas de depuración
+Cypress se compara con mayor frecuencia con el selenio; sin embargo, Cypress es fundamental y arquitectónicamente diferente. Cypress no está sujeto a las mismas restricciones que Selenium.
+
+Esto permite escribir pruebas más rápidas , más fáciles y más confiables .
+
+####MOBILE Espresso
+
+<img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/0a5ab4a2-48c2-4405-9564-d125aa0ecdfb" alt="Espresso"  width="250"/>
+
+Las pruebas de Espresso exponen claramente las expectativas, las interacciones y las afirmaciones sin la distracción del contenido estándar, la infraestructura personalizada o los complicados detalles de implementación que se interponen en el camino.
+
+Las pruebas de Espresso se ejecutan con una rapidez óptima. Te permiten dejar atrás esperas, sincronizaciones, tiempos inactivos y sondeos, mientras manipulan y afirman en la IU cuándo están en reposo.
+
+####PERFORMANCE Jmeter
+
+La aplicación Apache JMeter™ es un software de código abierto, una aplicación Java 100% pura diseñada para probar el comportamiento funcional de carga y medir el rendimiento. Originalmente fue diseñado para probar aplicaciones web, pero desde entonces se ha expandido a otras funciones de prueba.
+Apache JMeter se puede utilizar para probar el rendimiento tanto en recursos estáticos como dinámicos, aplicaciones web dinámicas.
+Se puede utilizar para simular una carga pesada en un servidor, grupo de servidores, red u objeto para probar su resistencia o analizar el rendimiento general bajo diferentes tipos de carga.
+Las características de Apache JMeter incluyen:
+
+* Capacidad para cargar y probar el rendimiento de muchas aplicaciones/servidores/tipos de protocolos diferentes:
+* Web: HTTP, HTTPS (Java, NodeJS, PHP, ASP.NET,…)
+* Servicios web SOAP/REST
+* ftp
+* Base de datos vía JDBC
+* LDAP
+* Middleware orientado a mensajes (MOM) a través de JMS
+* Correo: SMTP(S), POP3(S) e IMAP(S)
+* Comandos nativos o scripts de shell
+* tcp
+* Objetos Java
+
 ### Framework para el componente web, alineado con test e internacionalización
 #### Angular
 
@@ -28,7 +70,7 @@ Si bien no es un framework como tal haremos uso de los paquetes de `AndroidJetPa
 
 Tambein aunque no es un Framworks, estaremos utilizando `Android Material Design`, que corresponde a la guia de sieño visual y componentes graficos oficial de Android.
 
-Para el Framework de Pruebas, estaremos haciendo uso de `Android Espresso`, el cual nos permire hacer peubas E2E y pruebas Unitarias ya que esta basado en el Framework de Automatizacion de Pruebas `JUnit` con el cual podres hacer tanto pruebas unitarias de las componentes movil, como pruebas de Navegacion
+Para el Framework de Pruebas, estaremos haciendo uso de ``, el cual nos permire hacer peubas E2E y pruebas Unitarias ya que esta basado en el Framework de Automatizacion de Pruebas `JUnit` con el cual podres hacer tanto pruebas unitarias de las componentes movil, como pruebas de Navegacion
 
 <img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/0a5ab4a2-48c2-4405-9564-d125aa0ecdfb" alt="Espresso"  width="250"/>
 
