@@ -183,7 +183,7 @@ Historias de Usuario asociadas: [HU-W-02](HU-W-02) [HU-B-02](HU-B-02)
     </thead>
     <tbody>
         <tr>
-            <td>Prestador de Servicios de SportApp (plan intermedio y premium)</td>
+            <td>Prestador de Servicios en SportApp</td>
             <td>Crear la oferta de un evento deportivo y/o servicio en la plataforma</td>
             <td>Sistema</td>
             <td>Operacion normal</td>            
