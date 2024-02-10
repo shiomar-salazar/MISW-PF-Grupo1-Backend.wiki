@@ -20,7 +20,7 @@
 | |  |
 ***
 #### Actividades
-- [ ]  Creacion de la interfaz grafica de la plataforma Web de listado de sugerencias.
+- [ ]  Creacion de la interfaz grafica de la plataforma Web para el inicio de sesion.
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma web.
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
 ***
