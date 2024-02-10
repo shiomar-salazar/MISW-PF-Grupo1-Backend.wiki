@@ -3,7 +3,7 @@
 |-------------|------|
 | Nombre      | Listado de Sugerencias Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz visualizar desde la aplicación móvil, un listado de sugerencias de eventos deportivos cercanos a mi ubicación geográfica **Para** poder participar en los eventos que se ajusten a mis intereses y a mi ubicación |
-| Puntos      | 5 |
+| Puntos      | 2 |
 |Criterios de aceptación | |
 | |  |
 | |  |
