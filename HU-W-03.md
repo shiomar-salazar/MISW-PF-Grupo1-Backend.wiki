@@ -2,7 +2,7 @@
 | ID          | HU-W-03 |
 |-------------|------|
 | Nombre      | Registro de Servicio |
-| Descripción | **Como** Usuario de SportApp **quiero** registrar un servicio profesional como prestador de servicios **Para** ofpermitir a otros usuario poder tener un seguimiento a sus entrenamientos, salud o alimentación. |
+| Descripción | **Como** Usuario de SportApp **quiero** registrar un servicio profesional como prestador de servicios **Para** permitir a otros usuario poder tener un seguimiento a sus entrenamientos, salud o alimentación. |
 | Puntos      | 3 |
 |Criterios de aceptación | |
 | |  |
