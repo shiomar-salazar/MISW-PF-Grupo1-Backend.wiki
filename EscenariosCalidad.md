@@ -35,7 +35,7 @@ Historias de Usuario asociadas: [HU-M-04](https://github.com/shiomar-salazar/MIS
 </table>
 
 #### Escenario # 2
-Historias de Usuario asociadas:
+Historias de Usuario asociadas: [HU-M-06](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU-M-06), [HU-B-07](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU-B-07)
 <table>
     <thead>
         <tr>
