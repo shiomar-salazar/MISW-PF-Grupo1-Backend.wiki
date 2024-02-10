@@ -1,6 +1,7 @@
 # Escenarios de Calidad para los Atributos escogidos
 
-### Escalabilidad
+## Escalabilidad
+#### Escenario # 1 
 Historias de Usuario asociadas: **HU-M-04**
 <table>
     <thead>
@@ -14,7 +15,7 @@ Historias de Usuario asociadas: **HU-M-04**
     <tbody>
         <tr>
             <td>usuario de SportApp</td>
-            <td>Seleccionar la opción para registrarse a un evento masivo <br> como competencias o salidas deportivas</td>
+            <td>Seleccionar la opción para registrarse a un evento masivo como competencias <br> o salidas deportivas</td>
             <td>Sistema</td>
             <td>Operacion normal</td>            
         </tr>
@@ -33,7 +34,40 @@ Historias de Usuario asociadas: **HU-M-04**
     </tbody>
 </table>
 
-### Disponibilidad 
+#### Escenario # 2
+Historias de Usuario asociadas:
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>administrador de SportApp</td>
+            <td>enviar alertas y cambios a deportistas que estén participando <br> en un evento masivo como travesías de ciclo montañismo o maratones</td>
+            <td>Sistema</td>
+            <td>Operacion normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>Registro exitoso de usuarios</td>
+            <td colspan=2>Hasta 1000 registros simultáneos</td>
+        </tr>
+    </tbody>
+</table>
+
+## Disponibilidad 
 Historias de Usuario asociadas: **HU-W-02** 
 <table>
     <thead>
