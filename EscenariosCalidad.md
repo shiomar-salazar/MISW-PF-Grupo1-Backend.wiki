@@ -205,71 +205,7 @@ Historias de Usuario asociadas: [HU-W-02](HU-W-02) [HU-B-02](HU-B-02)
 
 ## Integridad
 
-#### Escenario # 1 
-Historias de Usuario asociadas: [HU-B-06](HU-B-06)  [HU-W-06](HU-W-06)  [HU-M-05](HU-M-05)
-<table>
-    <thead>
-        <tr>
-            <th>Fuente</th>
-            <th>Estimulo</th>
-            <th>Artefacto</th>
-            <th>Ambiente</th>            
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>usuario de SportApp</td>
-            <td>Seleccionar la opción para registrarse en la aplicacion</td>
-            <td>Sistema</td>
-            <td>Operacion normal</td>            
-        </tr>
-    </tbody>
-    <thead>
-        <tr>
-            <th colspan=2>Respuesta</th>
-            <th colspan=2>Medida de la Respuesta</th>
-        </tr>
-    </thead>
-    <tbody> 
-        <tr>
-            <td colspan=2>Registro exitoso de un usuario nuevo</td>
-            <td colspan=2>100% de las veces.</td>
-        </tr>
-    </tbody>
-</table>
 
-#### Escenario # 2 
-Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)  |
-<table>
-    <thead>
-        <tr>
-            <th>Fuente</th>
-            <th>Estimulo</th>
-            <th>Artefacto</th>
-            <th>Ambiente</th>            
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>usuario de SportApp (plan intermedio y premium)</td>
-            <td>Realizar practica deportiva con los dispositivos de medicion conectados a la aplicacion movil</td>
-            <td>Sistema</td>
-            <td>Operacion normal</td>            
-        </tr>
-    </tbody>
-    <thead>
-        <tr>
-            <th colspan=2>Respuesta</th>
-            <th colspan=2>Medida de la Respuesta</th>
-        </tr>
-    </thead>
-    <tbody> 
-        <tr>
-            <td colspan=2>Sistema de monitoreo funcionando correctamente</td>
-            <td colspan=2>100% de las veces.</td>
-        </tr>
-    </tbody>
-</table>
 
 ## Flexibilidad
 
