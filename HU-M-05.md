@@ -1,7 +1,7 @@
 ## HU-M-05
 | ID          | HU-M-05 |
 |-------------|------|
-| Nombre      | Crear Plan de Entrenamiento Movil |
+| Nombre      | Agendar Servicio Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de agendar servicios complementarios (acompañamiento durante los entrenamientos, mantenimiento de implementos deportivos, transporte a eventos, suministro alimenticio, entre otros) desde la aplicación móvil **Para** mejorar mi experiencia deportiva y facilitar mi participación en eventos |
 | Puntos      | 3 |
 |Criterios de aceptación | |
