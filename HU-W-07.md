@@ -20,7 +20,7 @@
 | |  |
 ***
 #### Actividades
-- [ ]  Creacion de la interfaz grafica de la plataforma Web para el inicio de sesion.
+- [ ]  Creacion de la interfaz grafica de la plataforma Web para generar una alerta de accidente.
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma web.
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
 ***
