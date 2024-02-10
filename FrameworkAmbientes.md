@@ -2,8 +2,9 @@
 
 ### Framework para pruebas
 
-####WEB Cypress
-<img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/f16e6b3c-7d35-4411-a06c-9fb60303ed49" alt="Angular"  width="%25"/>
+#### WEB Cypress
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/83b03c83-3831-4051-abbd-8334736196f8)
+
 
 Cypress es una herramienta de prueba front-end de próxima generación creada para la web moderna. Aborda los puntos clave que enfrentan los desarrolladores y los ingenieros de control de calidad al probar aplicaciones modernas.
 
@@ -17,7 +18,7 @@ Cypress se compara con mayor frecuencia con el selenio; sin embargo, Cypress es 
 
 Esto permite escribir pruebas más rápidas , más fáciles y más confiables .
 
-####MOBILE Espresso
+#### MOBILE Espresso
 
 <img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/0a5ab4a2-48c2-4405-9564-d125aa0ecdfb" alt="Espresso"  width="250"/>
 
@@ -25,7 +26,9 @@ Las pruebas de Espresso exponen claramente las expectativas, las interacciones y
 
 Las pruebas de Espresso se ejecutan con una rapidez óptima. Te permiten dejar atrás esperas, sincronizaciones, tiempos inactivos y sondeos, mientras manipulan y afirman en la IU cuándo están en reposo.
 
-####PERFORMANCE Jmeter
+#### PERFORMANCE Jmeter
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/4dd8bd60-f0e3-4944-8d95-997332b40422)
 
 La aplicación Apache JMeter™ es un software de código abierto, una aplicación Java 100% pura diseñada para probar el comportamiento funcional de carga y medir el rendimiento. Originalmente fue diseñado para probar aplicaciones web, pero desde entonces se ha expandido a otras funciones de prueba.
 Apache JMeter se puede utilizar para probar el rendimiento tanto en recursos estáticos como dinámicos, aplicaciones web dinámicas.
