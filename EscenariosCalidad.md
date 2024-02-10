@@ -334,7 +334,7 @@ Historias de Usuario asociadas: [HU-M-02](HU-M-02) [HU-W-04](HU-W-04) [HU-B-04](
     </thead>
     <tbody> 
         <tr>
-            <td colspan=2>El sistema permite realizar la creación de un nuevo plan de entrenamiento de forma exitoso.</td>
+            <td colspan=2>El sistema permite realizar la creación de un nuevo plan de entrenamiento de forma exitosa.</td>
             <td colspan=2>En menos de 5 minutos/hombre.</td>
         </tr>
     </tbody>
