@@ -21,6 +21,7 @@
 | |  |
 ***
 #### Actividades
-- Diseno del pipeline
-- Configuracion del pipeline
+- Disenar el pipeline de CI/CD
+- Configurar el pipeline de CI/CD
+- Probar el pipeline de CI/CD
 *** 
