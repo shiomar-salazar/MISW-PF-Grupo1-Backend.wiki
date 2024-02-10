@@ -69,7 +69,7 @@ Historias de Usuario asociadas:
 
 ## Disponibilidad
 #### Escenario # 1 
-Historias de Usuario asociadas: [HU-W-02]() 
+Historias de Usuario asociadas: [HU-W-02](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU-W-02) 
 <table>
     <thead>
         <tr>
