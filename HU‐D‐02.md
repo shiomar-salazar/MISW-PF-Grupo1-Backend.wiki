@@ -21,7 +21,6 @@
 | |  |
 ***
 #### Actividades
-- 
-- 
-- 
+- Diseno del pipeline
+- Configuracion del pipeline
 *** 
