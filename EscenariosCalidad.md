@@ -150,8 +150,8 @@ Historias de Usuario asociadas: [HU-M-01](HU-M-01) [HU-W-01](HU-W-01)
     </thead>
     <tbody>
         <tr>
-            <td>usuario de SportApp</td>
-            <td>Seleccionar la opción para registrarse en la aplicacion</td>
+            <td>Usuario de SportApp</td>
+            <td>Ingresar a la aplicacion con mi usuario y contraseña</td>
             <td>Sistema</td>
             <td>Operacion normal</td>            
         </tr>
@@ -164,8 +164,8 @@ Historias de Usuario asociadas: [HU-M-01](HU-M-01) [HU-W-01](HU-W-01)
     </thead>
     <tbody> 
         <tr>
-            <td colspan=2>Registro exitoso de un usuario nuevo</td>
-            <td colspan=2>99.99% de las veces</td>
+            <td colspan=2></td>
+            <td colspan=2>100% de las veces.</td>
         </tr>
     </tbody>
 </table>
@@ -198,7 +198,7 @@ Historias de Usuario asociadas: [HU-W-02](HU-W-02) [HU-B-02](HU-B-02)
     <tbody> 
         <tr>
             <td colspan=2>Sistema de monitoreo funcionando correctamente</td>
-            <td colspan=2>99.99% de las veces</td>
+            <td colspan=2>100% de las veces.</td>
         </tr>
     </tbody>
 </table>
@@ -233,7 +233,7 @@ Historias de Usuario asociadas: [HU-B-06](HU-B-06)  [HU-W-06](HU-W-06)  [HU-M-05
     <tbody> 
         <tr>
             <td colspan=2>Registro exitoso de un usuario nuevo</td>
-            <td colspan=2>99.99% de las veces</td>
+            <td colspan=2>100% de las veces.</td>
         </tr>
     </tbody>
 </table>
@@ -266,7 +266,7 @@ Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)  |
     <tbody> 
         <tr>
             <td colspan=2>Sistema de monitoreo funcionando correctamente</td>
-            <td colspan=2>99.99% de las veces</td>
+            <td colspan=2>100% de las veces.</td>
         </tr>
     </tbody>
 </table>
