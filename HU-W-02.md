@@ -2,7 +2,7 @@
 | ID          | HU-W-02 |
 |-------------|------|
 | Nombre      | Registro de Usuario |
-| Descripción | **Como** Usuario de SportApp **quiero** ser capaz de registrarme en la plataforma **Para** poder hacer uso de las funcionalidades que son ofrecidas |
+| Descripción | **Como** Usuario de SportApp **quiero** ser capaz de registrarme en la plataforma **Para** poder hacer uso de las funcionalidades que son ofrecidas como deportista o prestador de servicios|
 | Puntos      | 3 |
 |Criterios de aceptación | |
 | |  |
