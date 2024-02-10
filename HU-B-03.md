@@ -2,7 +2,7 @@
 | ID          | HU-B-03 |
 |-------------|------|
 | Nombre      | Registro de Servicio Backend |
-| Descripción | **Como** adminsitrador de SportApp **quiero** que la aplicacion pueda recibir los datos validados para el registro de un prestador de servicios **Para** que el sistema puedo guardar su cuenta y quede como usuario registrado y poder ofrecer sus servicios a nuestros ususarios.  |
+| Descripción | **Como** adminsitrador de SportApp **quiero** que la aplicacionregistrar un servicio profesional como prestador de servicios **Para** permitir a otros usuario poder tener un seguimiento a sus entrenamientos, salud o alimentación.  |
 | Puntos      | 2 |
 |Criterios de aceptación | |
 | |  |
