@@ -23,4 +23,5 @@
 #### Actividades
 - Diseno del pipeline
 - Configuracion del pipeline
+- Realizar pruebas del pipeline
 *** 
