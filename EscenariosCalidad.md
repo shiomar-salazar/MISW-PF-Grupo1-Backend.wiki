@@ -2,7 +2,7 @@
 
 ## Escalabilidad
 #### Escenario # 1 
-Historias de Usuario asociadas: [HU-M-04]()
+Historias de Usuario asociadas: [HU-M-04](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU-M-04)
 <table>
     <thead>
         <tr>
@@ -14,8 +14,8 @@ Historias de Usuario asociadas: [HU-M-04]()
     </thead>
     <tbody>
         <tr>
-            <td>usuario de SportApp</td>
-            <td>Seleccionar la opción para registrarse a un evento masivo como competencias o salidas deportivas</td>
+            <td>administrador de SportApp</td>
+            <td>publicar en la aplicacion la programacion de un evento masivo como competencias o salidas deportivas</td>
             <td>Sistema</td>
             <td>Sobrecarga</td>            
         </tr>
