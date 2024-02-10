@@ -164,7 +164,7 @@ Historias de Usuario asociadas: [HU-M-01](HU-M-01) [HU-W-01](HU-W-01)
     </thead>
     <tbody> 
         <tr>
-            <td colspan=2></td>
+            <td colspan=2>Garantizar que mis credenciales son correctas antes de acceder a mi perfil</td>
             <td colspan=2>100% de las veces.</td>
         </tr>
     </tbody>
@@ -183,8 +183,8 @@ Historias de Usuario asociadas: [HU-W-02](HU-W-02) [HU-B-02](HU-B-02)
     </thead>
     <tbody>
         <tr>
-            <td>usuario de SportApp (plan intermedio y premium)</td>
-            <td>Realizar practica deportiva con los dispositivos de medicion conectados a la aplicacion movil</td>
+            <td>Prestador de Servicios de SportApp (plan intermedio y premium)</td>
+            <td>Crear la oferta de un evento deportivo y/o servicio en la plataforma</td>
             <td>Sistema</td>
             <td>Operacion normal</td>            
         </tr>
@@ -197,7 +197,7 @@ Historias de Usuario asociadas: [HU-W-02](HU-W-02) [HU-B-02](HU-B-02)
     </thead>
     <tbody> 
         <tr>
-            <td colspan=2>Sistema de monitoreo funcionando correctamente</td>
+            <td colspan=2>Solo el creador del servicio pueda ver los detalles internos del evento</td>
             <td colspan=2>100% de las veces.</td>
         </tr>
     </tbody>
