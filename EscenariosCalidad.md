@@ -69,7 +69,7 @@ Historias de Usuario asociadas:
 
 ## Disponibilidad
 #### Escenario # 1 
-Historias de Usuario asociadas: **HU-W-02** 
+Historias de Usuario asociadas: [HU-W-02]() 
 <table>
     <thead>
         <tr>
@@ -102,7 +102,7 @@ Historias de Usuario asociadas: **HU-W-02**
 </table>
 
 #### Escenario # 2 
-Historias de Usuario asociadas: **HU-W-07** 
+Historias de Usuario asociadas: [HU-W-07]() 
 <table>
     <thead>
         <tr>
