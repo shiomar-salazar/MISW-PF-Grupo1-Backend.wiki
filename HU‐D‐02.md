@@ -1,0 +1,27 @@
+## HU-D-02
+| ID          | HU-D-02 |
+|-------------|------|
+| Nombre      | Pipeline de CI/CD Web |
+| Descripción | **Como** ingeniero de calidad de SportApp **quiero** automatizar el proceso de integración de cambios del código fuente, ejecucion de pruebas y despliegue en el ambiente de produccion de la aplicacion web **Para** que los procesos de actualizacion del codigo fuente sean agiles y confiables.|
+| Puntos      | 5 |
+|Criterios de aceptación |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+***
+#### Actividades
+- 
+- 
+- 
+*** 
