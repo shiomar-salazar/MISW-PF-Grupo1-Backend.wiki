@@ -17,7 +17,7 @@ Historias de Usuario asociadas: [HU-M-04]()
             <td>usuario de SportApp</td>
             <td>Seleccionar la opción para registrarse a un evento masivo como competencias o salidas deportivas</td>
             <td>Sistema</td>
-            <td>Operacion normal</td>            
+            <td>Sobrecarga</td>            
         </tr>
     </tbody>
     <thead>
@@ -50,7 +50,7 @@ Historias de Usuario asociadas:
             <td>administrador de SportApp</td>
             <td>enviar alertas y cambios a deportistas que estén participando en un evento masivo como travesías de ciclomontañismo o maratones</td>
             <td>Sistema</td>
-            <td>Operacion normal</td>            
+            <td>Sobrecarga</td>            
         </tr>
     </tbody>
     <thead>
@@ -61,8 +61,8 @@ Historias de Usuario asociadas:
     </thead>
     <tbody> 
         <tr>
-            <td colspan=2>Envío exitoso de alertas y cambios a los deportistas en tiempo real</td>
-            <td colspan=2>Hasta 1000 usuarios simultáneos</td>
+            <td colspan=2>Envío exitoso de alertas y cambios a hasta 1000 deportistas en tiempo real</td>
+            <td colspan=2>95% de las veces</td>
         </tr>
     </tbody>
 </table>
