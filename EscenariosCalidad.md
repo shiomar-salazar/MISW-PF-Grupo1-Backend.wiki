@@ -204,7 +204,71 @@ Historias de Usuario asociadas: [HU-W-02](HU-W-02) [HU-B-02](HU-B-02)
 </table>
 
 ## Integridad
+#### Escenario # 1 
+Historias de Usuario asociadas: [HU-B-06](HU-B-06)  [HU-W-06](HU-W-06)  [HU-M-05](HU-M-05)
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>usuario de SportApp</td>
+            <td>Reservacion de una cita con un deportologo</td>
+            <td>Sistema</td>
+            <td>Operacion normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>Solo el usuario pueda modificar la reservacion</td>
+            <td colspan=2>100% de las veces.</td>
+        </tr>
+    </tbody>
+</table>
 
+#### Escenario # 2 
+Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)  |
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Prestador de Servicios en SportApp</td>
+            <td>Registre un evento de dentro de la plataforma</td>
+            <td>Sistema</td>
+            <td>Operacion normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>Solo el creador pueda modificar los detalles del evento ofrecido</td>
+            <td colspan=2>100% de las veces.</td>
+        </tr>
+    </tbody>
+</table>
 
 
 ## Flexibilidad
