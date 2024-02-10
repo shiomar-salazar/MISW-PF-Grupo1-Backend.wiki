@@ -375,3 +375,37 @@ Historias de Usuario asociadas: [HU-M-04](HU-M-04)  [HU-M-07](HU-M-07)  [HU-W-08
         </tr>
     </tbody>
 </table>
+
+
+#### Escenario # 2
+Historias de Usuario asociadas: [HU-B-02](HU-B-02)  [HU-W-03](HU-W-03) 
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Usuario de SportApp</td>
+            <td>Registro de Usuario</td>
+            <td>Sistema</td>
+            <td>Operación normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>El sistema debe generar una notificación indicando que la operación fue exitosa y también la clasificación en el grupo de riesgo y recomendación de los planes</td>
+            <td colspan=2>En menos de 3 segundos.</td>
+        </tr>
+    </tbody>
+</table>
