@@ -61,7 +61,7 @@ Historias de Usuario asociadas:
     </thead>
     <tbody> 
         <tr>
-            <td colspan=2>Envío exitoso de alertas y cambios para hasta 1000 usuarios simultáneos en tiempo real</td>
+            <td colspan=2>Envío exitoso de alertas y cambios en tiempo real para hasta 1000 usuarios simultáneos</td>
             <td colspan=2>95% de las veces</td>
         </tr>
     </tbody>
