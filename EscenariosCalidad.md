@@ -2,7 +2,7 @@
 
 ## Escalabilidad
 #### Escenario # 1 
-Historias de Usuario asociadas: [HU-M-04](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU-M-04)
+Historias de Usuario asociadas: [HU-M-04](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU-M-04), [HU-B-05](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU-B-05) 
 <table>
     <thead>
         <tr>
