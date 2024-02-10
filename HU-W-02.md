@@ -1,4 +1,4 @@
-## HU-W-01
+## HU-W-02
 | ID          | HU-W-02 |
 |-------------|------|
 | Nombre      | Registro de Usuario |
