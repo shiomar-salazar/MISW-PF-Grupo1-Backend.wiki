@@ -2,7 +2,7 @@
 
 ## Escalabilidad
 #### Escenario # 1 
-Historias de Usuario asociadas: **HU-M-04**
+Historias de Usuario asociadas: [HU-M-04]()
 <table>
     <thead>
         <tr>
