@@ -342,3 +342,36 @@ Historias de Usuario asociadas: [HU-M-02](HU-M-02) [HU-W-04](HU-W-04) [HU-B-04](
 
 ## Latencia
 
+
+#### Escenario # 1 
+Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Usuario de SportApp</td>
+            <td>Registro de sesion derpotiva o entrenamiento</td>
+            <td>Sistema</td>
+            <td>Operación normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>El sistema debe realizar los calculos de indicadores de salud como FTP y VO2 max.</td>
+            <td colspan=2>En menos de 3 segundos.</td>
+        </tr>
+    </tbody>
+</table>
