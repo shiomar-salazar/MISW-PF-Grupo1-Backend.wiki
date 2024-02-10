@@ -344,7 +344,7 @@ Historias de Usuario asociadas: [HU-M-02](HU-M-02) [HU-W-04](HU-W-04) [HU-B-04](
 
 
 #### Escenario # 1 
-Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)
+Historias de Usuario asociadas: [HU-M-04](HU-M-04)  [HU-M-07](HU-M-07)  [HU-W-08](HU-W-08)
 <table>
     <thead>
         <tr>
@@ -370,7 +370,7 @@ Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)
     </thead>
     <tbody> 
         <tr>
-            <td colspan=2>El sistema debe realizar los calculos de indicadores de salud como FTP y VO2 max.</td>
+            <td colspan=2>El sistema debe realizar los calculos de indicadores de salud como FTP y VO2 max de forma exitosa.</td>
             <td colspan=2>En menos de 3 segundos.</td>
         </tr>
     </tbody>
