@@ -2,7 +2,7 @@
 | ID          | HU-B-09 |
 |-------------|------|
 | Nombre      | Listado de Sugerencias |
-| Descripción | **Como** Usuario de SportApp **quiero** tener la capacidad de poder ver en la aplicacion sugerencias o recomendaciones de rutas o eventos programados **Para** conocer las opciones más apropiadas cuando quiera realizar mis entrenamientos a campo abierto |
+| Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad de enviar sugerencias o recomendaciones de rutas o eventos programados **Para** que los usuarios conozcan las opciones más apropiadas cuando quieran realizar sus entrenamientos a campo abierto |
 | Puntos      | 2 |
 |Criterios de aceptación |  |
 | |  |
