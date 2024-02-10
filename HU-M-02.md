@@ -1,5 +1,5 @@
 ## HU-M-02
-| ID          | HU-W-01 |
+| ID          | HU-M-02 |
 |-------------|------|
 | Nombre      | Crear Plan de Entrenamiento Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de crear un plan de entrenamiento personalizado desde la aplicación móvil **Para** poder llevar el control de mis actividades deportivas y alcanzar mis objetivos de forma efectiva |
