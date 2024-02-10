@@ -73,7 +73,7 @@ Las pruebas de carga se realizan para evaluar el comportamiento del sistema, baj
 \
 Las pruebas de estrés se realizan para determinar el comportamiento del sistema cuando se enfrenta a cargas extremas. Se realizan aumentando el número de usuarios concurrentes y el número de transacciones que ejecutan, sobrepasando la carga esperada. Permiten conocer cómo es el rendimiento del sistema, en caso de que la carga real supere la carga esperada, determinando cuales son los componentes y/o recursos que fallan primero y limitan el desempeño del sistema.
 #### JMeter
-JMeter es una herramienta de pruebas de rendimiento basada en Java de código abierto extremadamente popular para ejecutar pruebas de rendimiento basadas en protocolos en varios servicios web y de software, API (SOAP y REST), aplicaciones web y otros servicios web.
+JMeter es una herramienta de pruebas de rendimiento basada en Java de código abierto extremadamente popular para ejecutar pruebas de carga y estres basadas en protocolos en varios servicios web y de software, API (SOAP y REST), aplicaciones web y otros servicios web.
 * Flujo de trabajo
 
 ![jmeter](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/c09dc98d-9a3d-4c70-8a57-d83939355a4e)
