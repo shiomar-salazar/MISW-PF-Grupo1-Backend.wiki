@@ -1,0 +1,27 @@
+## HU-W-07
+| ID          | HU-W-07 |
+|-------------|------|
+| Nombre      | Alerta de Accidente |
+| Descripción | **Como** Usuario de SportApp **quiero** poder generar una alerta de accidente **Para** obtener una guia y ayuda especializada ante alguna calamidad generada en mi rutina de entrenamiento |
+| Puntos      | 3 |
+|Criterios de aceptación | |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+| |  |
+***
+#### Actividades
+- [ ]  Creacion de la interfaz grafica de la plataforma Web para el inicio de sesion.
+- [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma web.
+- [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
+***
+
