@@ -1,9 +1,70 @@
 # Escenarios de Calidad para los Atributos escogidos
 
-### Escalabilidad 
-
+### Escalabilidad
+Historias de Usuario asociadas: **HU-M-04**
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>usuario de SportApp</td>
+            <td>Seleccionar la opción para registrarse a un evento masivo <br> como competencias o salidas deportivas</td>
+            <td>Sistema</td>
+            <td>Operacion normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>Registro exitoso de usuarios</td>
+            <td colspan=2>99.99% de las veces</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Disponibilidad 
+Historias de Usuario asociadas: **HU-W-02** 
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>usuario de SportApp</td>
+            <td>Seleccionar la opción para registrarse en la aplicacion</td>
+            <td>Sistema</td>
+            <td>Operacion normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>Registro exitoso de un usuario nuevo</td>
+            <td colspan=2>99.99% de las veces</td>
+        </tr>
+    </tbody>
+</table>
 
 
 ### Confidencialidad
