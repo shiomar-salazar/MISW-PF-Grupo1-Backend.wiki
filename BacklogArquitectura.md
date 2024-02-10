@@ -1,3 +1,5 @@
+## Backlog de Hisotrias de Arquitectura
+
 |**ASR**|**ALCANCE**|**ATRIBUTO DE CALIDAD ASOCIADO**|
 |-|-|-|
 |**Como** usuario, **cuando** me encuentre en una sesión de entrenamiento o ejercicio **dado que** el sistema opera normalmente y se genera un cambio importante en los datos míos, **quiero** recibir recordatorios de ingesta de líquido y comida **para** asegurar que me encuentro hidratado en todo momento. **Esto debe suceder** en menos de 3 segundos.|App Móvil|Latencia|
