@@ -21,7 +21,7 @@
 | |  |
 ***
 #### Actividades
-- Creacion del servicio de alerta de accidente.
+- Creacion del servicio alerta de accidente.
 - Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
 - Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
 ***
