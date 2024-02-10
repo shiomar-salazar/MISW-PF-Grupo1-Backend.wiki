@@ -2,7 +2,7 @@
 | ID          | HU-B-07 |
 |-------------|------|
 | Nombre      | Alerta Accidente |
-| Descripción | **Como** Usuario de SportApp **quiero** recibir alertas cuando el sistema detecte una situacion de riesgo para mi salud cuando me encuentre en una sesión de entrenamiento o ejercicio **Para** detenerme inmediatamente |
+| Descripción | **Como** Administrador de SportApp **quiero** quiero que la aplicacion tenga la capacidad de enviar alertas cuando el sistema detecte una situacion de riesgo para un usuario que se encuentre en una sesión de entrenamiento o ejercicio **Para** que el usuario se detenga inmediatamente |
 | Puntos      | 3 |
 |Criterios de aceptación |  |
 | |  |
