@@ -28,7 +28,7 @@ Historias de Usuario asociadas: **HU-M-04**
     <tbody> 
         <tr>
             <td colspan=2>Registro exitoso de usuarios</td>
-            <td colspan=2>99.99% de las veces</td>
+            <td colspan=2>Hasta 1000 registros simultáneos</td>
         </tr>
     </tbody>
 </table>
