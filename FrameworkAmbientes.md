@@ -9,7 +9,7 @@ Para el proyecto final se realizará la implementación de la aplicación Web ti
 
 ***
 
-Por otra parte, como framework de pruebas para la interfaz de usuario (GUI) haremos uso de Cypress, el cual dadas sus características nos permitirá realizar la creación diferentes pruebas, como lo son las pruebas de extremo a extremo (E2E), en donde el objetivo será validar flujos completos dentro de la aplicación, y pruebas de internacionalización, que tienen como finalidad validar que nuestra aplicación soporte varios idiomas.
+Por otra parte, como framework de pruebas para la interfaz de usuario (GUI) haremos uso de Cypress, el cual dadas sus características nos permitirá realizar la creación diferentes pruebas, como lo son las pruebas de extremo a extremo (E2E), en donde el objetivo será validar flujos completos dentro de la aplicación, y pruebas de internacionalización (i18n), que tienen como finalidad validar que nuestra aplicación soporte varios idiomas.
 
 <img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/f16e6b3c-7d35-4411-a06c-9fb60303ed49" alt="Angular"  width="%25"/>
 
