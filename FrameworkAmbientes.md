@@ -63,3 +63,19 @@ Los principales servicios que se van a utilizar para el desarrollo del backend s
 1. Cloud Build: plataforma de integración, entrega e implementación continua totalmente administrada que permite ejecutar compilaciones automatizadas rápidas, consistentes y confiables.
 1. Cloud Deploy: Servicio gestionado que automatiza la entrega de aplicaciones a una serie de entornos de destino en una secuencia de promoción definida.
 1. Container Registry: repositorio (o colección de repositorios) que se utiliza para almacenar y acceder a imágenes de contenedores.
+
+#### Pruebas de carga y de estres
+Las pruebas de rendimiento permiten estudiar el desempeño de un sistema o de una aplicación cuando el mismo se enfrenta a escenarios de carga o escenarios de estrés, similares a los que pueden suceder en producción.
+Estas pruebas permiten conocer, la cantidad de usuarios simultáneos que soporta una aplicación, obtener datos para el dimensionamiento de la infraestructura requerida, así como brindar información para mejorar los tiempos de respuesta del sistema.
+Estas pruebas son la herramienta para minimizar los riesgos en producción, como por ejemplo tiempos de respuesta elevados, consumo inadecuado de recursos, o interrupciones en el servicio. \
+\
+Las pruebas de carga se realizan para evaluar el comportamiento del sistema, bajo una cantidad esperada de usuarios concurrentes, que realizan un número específico de transacciones durante un tiempo predefinido. \
+\
+Las pruebas de estrés se realizan para determinar el comportamiento del sistema cuando se enfrenta a cargas extremas. Se realizan aumentando el número de usuarios concurrentes y el número de transacciones que ejecutan, sobrepasando la carga esperada. Permiten conocer cómo es el rendimiento del sistema, en caso de que la carga real supere la carga esperada, determinando cuales son los componentes y/o recursos que fallan primero y limitan el desempeño del sistema. \
+#### JMeter
+JMeter es una herramienta de pruebas de rendimiento basada en Java de código abierto extremadamente popular para ejecutar pruebas de rendimiento basadas en protocolos en varios servicios web y de software, API (SOAP y REST), aplicaciones web y otros servicios web.
+* Flujo de trabajo
+
+![jmeter](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/c09dc98d-9a3d-4c70-8a57-d83939355a4e)
+
+
