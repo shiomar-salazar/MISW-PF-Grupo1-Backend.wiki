@@ -48,7 +48,7 @@ Historias de Usuario asociadas:
     <tbody>
         <tr>
             <td>administrador de SportApp</td>
-            <td>enviar alertas y cambios a deportistas que estén participando en un evento masivo como travesías de ciclo montañismo o maratones</td>
+            <td>enviar alertas y cambios a deportistas que estén participando en un evento masivo como travesías de ciclomontañismo o maratones</td>
             <td>Sistema</td>
             <td>Operacion normal</td>            
         </tr>
@@ -67,7 +67,8 @@ Historias de Usuario asociadas:
     </tbody>
 </table>
 
-## Disponibilidad 
+## Disponibilidad
+#### Escenario # 1 
 Historias de Usuario asociadas: **HU-W-02** 
 <table>
     <thead>
@@ -95,6 +96,39 @@ Historias de Usuario asociadas: **HU-W-02**
     <tbody> 
         <tr>
             <td colspan=2>Registro exitoso de un usuario nuevo</td>
+            <td colspan=2>99.99% de las veces</td>
+        </tr>
+    </tbody>
+</table>
+
+#### Escenario # 2 
+Historias de Usuario asociadas: **HU-W-07** 
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>usuario de SportApp (plan intermedio y premium)</td>
+            <td>Realizar practica deportiva con los dispositivos de medicion conectados a la aplicacion movil</td>
+            <td>Sistema</td>
+            <td>Operacion normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>Sistema de monitoreo funcionando correctamente</td>
             <td colspan=2>99.99% de las veces</td>
         </tr>
     </tbody>
