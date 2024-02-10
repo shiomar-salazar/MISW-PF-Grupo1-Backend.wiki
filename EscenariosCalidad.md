@@ -238,7 +238,7 @@ Historias de Usuario asociadas: [HU-B-06](HU-B-06)  [HU-W-06](HU-W-06)  [HU-M-05
 </table>
 
 #### Escenario # 2 
-Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)  |
+Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)  
 <table>
     <thead>
         <tr>
@@ -273,6 +273,72 @@ Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)  |
 
 ## Flexibilidad
 
+#### Escenario # 1 
+Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Usuario de SportApp (Prestador de servicios)</td>
+            <td>Registro de un nuevo servicio</td>
+            <td>Sistema</td>
+            <td>Operación normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>El sistema permita el registro exitoso de un servicio nuevo.</td>
+            <td colspan=2>En menos de 10 minutos/hombre.</td>
+        </tr>
+    </tbody>
+</table>
+
+#### Escenario # 2 
+
+Historias de Usuario asociadas: [HU-M-02](HU-M-02) [HU-W-04](HU-W-04) [HU-B-04](HU-B-04)
+<table>
+    <thead>
+        <tr>
+            <th>Fuente</th>
+            <th>Estimulo</th>
+            <th>Artefacto</th>
+            <th>Ambiente</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Usuario de SportApp</td>
+            <td>Creación de un nuevo plan de entrenamiento</td>
+            <td>Sistema</td>
+            <td>Operación normal</td>            
+        </tr>
+    </tbody>
+    <thead>
+        <tr>
+            <th colspan=2>Respuesta</th>
+            <th colspan=2>Medida de la Respuesta</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td colspan=2>El sistema permite realizar la creación de un nuevo plan de entrenamiento de forma exitoso.</td>
+            <td colspan=2>En menos de 5 minutos/hombre.</td>
+        </tr>
+    </tbody>
+</table>
 
 ## Latencia
 
