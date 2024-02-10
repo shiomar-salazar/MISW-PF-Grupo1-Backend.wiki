@@ -287,7 +287,7 @@ Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)
     <tbody>
         <tr>
             <td>Usuario de SportApp (Prestador de servicios)</td>
-            <td>Registro de un nuevo servicio</td>
+            <td>Registro de un nuevo servicio y/o producto</td>
             <td>Sistema</td>
             <td>Operación normal</td>            
         </tr>
@@ -300,7 +300,7 @@ Historias de Usuario asociadas: [HU-W-03](HU-W-03)  [HU-B-03](HU-B-03)
     </thead>
     <tbody> 
         <tr>
-            <td colspan=2>El sistema permita el registro exitoso de un servicio nuevo.</td>
+            <td colspan=2>El sistema permita el registro exitoso de un servicio y/o producto nuevo.</td>
             <td colspan=2>En menos de 10 minutos/hombre.</td>
         </tr>
     </tbody>
