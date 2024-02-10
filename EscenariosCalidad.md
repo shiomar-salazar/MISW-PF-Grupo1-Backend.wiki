@@ -29,7 +29,7 @@ Historias de Usuario asociadas: [HU-M-04]()
     <tbody> 
         <tr>
             <td colspan=2>Registro exitoso de hasta 1000 usuarios simultáneos</td>
-            <td colspan=2>95% de las vecess</td>
+            <td colspan=2>95% de las veces</td>
         </tr>
     </tbody>
 </table>
