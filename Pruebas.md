@@ -68,4 +68,6 @@ Para este proyecto se han considerado las siguientes tipos de pruebas:
 | Automatizadas | Todos los componentes | De este tipo seran la mayoria de la pruebas, creando asi un inventario de pruebas bien documentado que pueden ser ejecutado en etapas posteriores a esta iteracion del proyecto y podra seguir creciendo de manera que el desarrollo siempre sea retrocompatible con lo que se queria. Estas pruebas se correran tanto bajo demanda como de manera automatica segun sean las necesidades de cada sprint pero que permitira crear reportes del estado de la calidad de las aplicaciones. |
 
 ### Diagramas de Distribución de Esfuerzos para Pruebas
-![Piramide_Pruebas](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/2935008b-5b74-44e3-b0d0-ce289c1ac3ba)
+
+![Piramide_Pruebas](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/1bc31337-6c5c-4c02-928c-097bb72be109)
+
