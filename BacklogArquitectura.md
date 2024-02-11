@@ -1,4 +1,4 @@
-## Backlog de Hisotrias de Arquitectura Priorizadas
+## Backlog de Historias de Arquitectura Priorizadas
 
 |**PRIORIDAD**|**ASR**|**ALCANCE**|**ATRIBUTO DE CALIDAD ASOCIADO**|
 |-|-|-|-|
