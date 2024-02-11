@@ -1,4 +1,4 @@
-## Backlog de Hisotrias de Usuario
+## Backlog de Historias de Usuario
 
 | Codigo      | Nombre de HU | Puntos Asignados |
 |-------------|--------------|------------------|
