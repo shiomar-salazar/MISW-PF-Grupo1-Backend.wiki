@@ -73,7 +73,7 @@ Si bien no es un framework como tal haremos uso de los paquetes de `AndroidJetPa
 
 Tambein aunque no es un Framworks, estaremos utilizando `Android Material Design`, que corresponde a la guia de sieño visual y componentes graficos oficial de Android.
 
-Para el Framework de Pruebas, estaremos haciendo uso de ``, el cual nos permire hacer peubas E2E y pruebas Unitarias ya que esta basado en el Framework de Automatizacion de Pruebas `JUnit` con el cual podres hacer tanto pruebas unitarias de las componentes movil, como pruebas de Navegacion
+Para el Framework de Pruebas, estaremos haciendo uso de `Espresso`, el cual nos permire hacer pruebas E2E y pruebas Unitarias ya que esta basado en el Framework de Automatizacion de Pruebas `JUnit` con el cual podres hacer tanto pruebas unitarias de las componentes movil, como pruebas de Navegacion
 
 <img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/0a5ab4a2-48c2-4405-9564-d125aa0ecdfb" alt="Espresso"  width="250"/>
 
