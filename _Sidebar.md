@@ -24,13 +24,14 @@ MISW4501-2024-11-Grupo 1
 
 * ### [Video Evidencia](VideoS3)
 -------------
-## Entregables de la Semana 4
+## Entregables de la Semana 4 y 5
 
-* ### [Video Evidencia](VideoS4)
--------------
-## Entregables de la Semana 5
-
-* ### [Video Evidencia](VideoS5)
+* ### [Modelo Vista Funcional](MVFuncional)
+* ### [Modelo Vista Despliegue](MVDespliegue)
+* ### [Modelo Vista Informacion](MVInformacion)
+* ### [Diseño de Experimentos](DisenoExperi)
+* ### [Video Evidencia S4](VideoS4)
+* ### [Video Evidencia S5](VideoS5)
 -------------
 ## Entregables de la Semana 6
 
