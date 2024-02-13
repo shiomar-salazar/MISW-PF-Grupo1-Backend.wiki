@@ -1,4 +1,4 @@
-# Vista Información
+# Vista de Información
 
 ### Modelo
 
