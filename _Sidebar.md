@@ -27,8 +27,9 @@ MISW4501-2024-11-Grupo 1
 ## Entregables de la Semana 4 y 5
 
 * ### [Modelo Vista Funcional](MVFuncional)
-* ### [Modelo Vista Despliegue](MVDespliegue)
-* ### [Modelo Vista Informacion](MVInformacion)
+* ### [Modelo Vista de Despliegue](MVDespliegue)
+* ### [Modelo Vista de Informacion](MVInformacion)
+* ### [Modelo Vista de Concurrencia](MVConcurrencia)
 * ### [Diseño de Experimentos](DisenoExperi)
 * ### [Video Evidencia S4](VideoS4)
 * ### [Video Evidencia S5](VideoS5)
