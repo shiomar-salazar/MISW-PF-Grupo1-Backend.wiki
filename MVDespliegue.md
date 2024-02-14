@@ -7,7 +7,7 @@ El modelo presentado solo representa la vista y los elementos necesarios para en
 ### Tácticas Utilizadas
 * Táctica de Ping-Echo para de la deteccion de fallas y favorecer la **Disponibilidad**.
 * Táctica de Manejo de Excepciones para el Enmascaramiento de errores y favorecer la **Disponibilidad**.
-* Táctica de Escalamiento Vertical para manejar los recursos y favorecer la **Latencia** (Desempeño).
+* Táctica de Escalamiento Horizontal para manejar los recursos y favorecer la **Latencia** (Desempeño).
 * Táctica de Limitar tiempo de Ejecucion para controlar el acceso a los recursos y favorecer la **Latencia** (Desempeño).
 
 
@@ -17,5 +17,5 @@ El modelo presentado solo representa la vista y los elementos necesarios para en
 |--------------------|--------------|
 | Ping-Echo | Esta táctica nos permitira detectar fallas antes de que el sistema se vea afectado, lo que habilita la capacidad de tomar acciones preventivas y evitar que los usuarios fianles sientan los efectos de las fallas. |
 | Manejo de Excepciones | Usaremos esta tactica para que tanto el load balancer de GCP como los Ingress load balancer de cada cluster del despliegue detecten cualquier tipo de error se puedan tomar acciones correctivas como diriguir el trafico a otra isntancia u otro pod disponible. |
-| Escalamiento Vertical | Esta táctica va de la mano con las anteriores ya que se quiere configurar el escalamiento vertical (crear mas instancias de procesamiento de datos) para que se puedan atender los picos de trafico que presente el sistema, pero tambien usar el escalamiento vertical como metodo de recuperacion de fallas, mediante el aprovisionamiento de nuevas instancias en caso de fallos en las instancias actuales. |
+| Escalamiento Horizontal | Esta táctica va de la mano con las anteriores ya que se quiere configurar el escalamiento Horizontal (crear mas instancias de procesamiento de datos) para que se puedan atender los picos de trafico que presente el sistema, pero tambien usar el escalamiento Horizontal como metodo de recuperacion de fallas, mediante el aprovisionamiento de nuevas instancias en caso de fallos en las instancias actuales. |
 | Limitar tiempo de Ejecucion | Con estas táctica se espera limitar el uso de recursos y desechar peticiones que esten consumiendo muchos recursos para evitar saturar el sistema, las peticiones desechadas afectaran aun numero muy pequeño de usuarios finales que tendran que volver a enviar la peticion previamente descartada. |
