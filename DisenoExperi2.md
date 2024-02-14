@@ -44,6 +44,10 @@
 Estilo de Arquitectura de Microservicios
 
 ### Análisis (Atributos de calidad que favorece y desfavorece)
+*
+*
+*
+*
 
 ### Tácticas de Arquitectura
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
