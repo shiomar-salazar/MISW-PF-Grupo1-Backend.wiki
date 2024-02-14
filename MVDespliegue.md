@@ -3,6 +3,10 @@
 ### Modelo
 El modelo presentado solo representa la vista y los elementos necesarios para entender las tacticas y los tradeoff seleccionados para los [ASR escogidos](ASR_S4y5) para ver modelos mas completos por favor refererice a la seccion de [Vision de Arquitectura](VisionArq)
 
+![Despliegue_S4](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/7ed6413e-1011-426d-8e23-62e03689fca0)
+
+[Enlace para Imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EQbFLx9oFZlMi8Csr6M8L0EBuYm6PxoYvh8H8cUwvNFk9A?e=BXVKAO)
+
 
 ### Tácticas Utilizadas
 * Táctica de Ping-Echo para de la deteccion de fallas y favorecer la **Disponibilidad**.
