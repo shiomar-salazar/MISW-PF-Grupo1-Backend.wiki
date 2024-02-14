@@ -1,7 +1,7 @@
 # Vista de Despliegue
 
 ## Modelo
-El modelo presentado solo representa la vista y los elementos necesarios para entender las tacticas y los tradeoff seleccionados para los [ASR escogidos](ASR_S4y5) para ver modelos mas completos por favor refererice a la seccion de [Vision de Arquitectura](VisionArq)
+El modelo presentado solo representa la vista y los elementos necesarios para entender las tacticas y los tradeoff seleccionados para los [ASR escogidos](ASR_S4y5), los modelos mas generales se encuentran en la seccion de [Vision de Arquitectura](VisionArq)
 
 ![Despliegue_S4](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/7ed6413e-1011-426d-8e23-62e03689fca0)
 
