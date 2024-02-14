@@ -14,6 +14,7 @@
 
 | Decision de Diseño | Razonamiento |
 |--------------------|--------------|
-| Táctica de Ping-Echo |  |
-| Táctica de Ping-Echo |  |
-| Táctica de Ping-Echo |  |
+| Ping-Echo |  |
+| Manejo de Excepcione |  |
+| Escalamiento Vertical |  |
+| Limitar tiempo de Ejecucion |  |
