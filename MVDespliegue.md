@@ -1,6 +1,7 @@
 # Vista de Despliegue
 
 ### Modelo
+El modelo presentado solo representa la vista y los elementos necesarios para entender las tacticas y los tradeoff seleccionados para los [ASR escogidos](ASR_S4y5) para ver modelos mas completos por favor refererice a la seccion de [Vision de Arquitectura](VisionArq)
 
 
 ### Tácticas Utilizadas
