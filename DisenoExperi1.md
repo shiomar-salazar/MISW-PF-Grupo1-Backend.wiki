@@ -54,3 +54,32 @@ Estilo de Arquitectura de Microservicios
 
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |---------------|-------------------------------------|---------------------|
+|  |  |  |
+
+### Listado de conectores  involucrados en el experimento
+
+| Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
+|----------|------------------------------------------|---------------------|
+| |  |  |
+
+### Tecnología asociada con el experimento
+| Tecnología asociada con el experimento | Descripcion |
+|----------------------------------------|-------------|
+| Lenguajes  de programación | Python |
+| Plataforma de despliegue | Docker |
+| Bases de datos | SQLite |
+| Herramientas para ejecución de pruebas | JMeter |
+| Herramientas de análisis | Excel |
+| Librerías | nginx |
+| Frameworks de desarrollo | Flask |
+
+
+### Distribución de actividades por integrante
+
+| Integrante | Actividad | Esfuerzo Asociado |
+|------------|-----------|-------------------|
+|  |  |  |
+
+
+
+
