@@ -30,7 +30,8 @@ MISW4501-2024-11-Grupo 1
 * ### [Modelo Vista de Despliegue](MVDespliegue)
 * ### [Modelo Vista de Informacion](MVInformacion)
 * ### [Modelo Vista de Concurrencia](MVConcurrencia)
-* ### [Diseño de Experimentos](DisenoExperi)
+* ### [Diseño de Experimento #1](DisenoExperi1)
+* ### [Diseño de Experimento #2](DisenoExperi2)
 * ### [Video Evidencia S4](VideoS4)
 * ### [Video Evidencia S5](VideoS5)
 -------------
