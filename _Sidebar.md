@@ -25,7 +25,7 @@ MISW4501-2024-11-Grupo 1
 * ### [Video Evidencia](VideoS3)
 -------------
 ## Entregables de la Semana 4 y 5
-
+* ### [ASR Escogidos](ASR_S4y5)
 * ### [Modelo Vista Funcional](MVFuncional)
 * ### [Modelo Vista de Despliegue](MVDespliegue)
 * ### [Modelo Vista de Informacion](MVInformacion)
