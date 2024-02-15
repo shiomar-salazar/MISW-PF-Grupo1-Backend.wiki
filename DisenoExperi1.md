@@ -51,7 +51,9 @@ Estilo de Arquitectura de Microservicios
 ### Tácticas de Arquitectura
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
 |---------------------------------------------------|-------------|
-|  |  |
+| Táctica de Retiro de la Operacion | Si el servicio de Monitoreo deja de responder positivamente a los eventos enviados debe ser retirado de la operacion para su reinicio y posterior puesta en operacion nuevamente, esto con la finalidad de manejar los errores que se presenten durante la operacion normal del sistema. |
+| Táctica de Monitoreo Ping-Echo | Tanto el servicios de Monitoreo como el servicio entrenamiento deben responder a las peticiones de Ping-Echo que se envie desde el load balancer del cluster de Kubernetes para poder corroborar la ausencia de fallas en el sistema. |
+| Táctica de Limite de Tiempo de Ejeccuion | El servicios de monitoreo debe ser capaz de responde ren un tiempo menor al establecido o la peticion debe ser desechada para cumplir con la disponibilidad del sistema y evitar cuellos de botella en el procesamiento de datos atipicos.  |
 
 ### Listado de componentes (Microservicios) involucrados en el experimento
 
@@ -69,7 +71,7 @@ Estilo de Arquitectura de Microservicios
 | Tecnología asociada con el experimento | Descripcion |
 |----------------------------------------|-------------|
 | Lenguajes  de programación | Python |
-| Plataforma de despliegue | Docker |
+| Plataforma de despliegue | Docker y Kubernetes |
 | Bases de datos | SQLite |
 | Herramientas para ejecución de pruebas | JMeter |
 | Herramientas de análisis | Excel |
@@ -81,7 +83,14 @@ Estilo de Arquitectura de Microservicios
 
 | Integrante | Actividad | Esfuerzo Asociado |
 |------------|-----------|-------------------|
-|  |  |  |
+|  | Creacion de Microservicio de Gestor de Monitoreo | 3 horas |
+|  | Creacion de Microservicio de Gestor de Entrenamiento| 3 horas |
+|  | Creacion Configuracion DockerFile | 1.5 horas |
+|  | Creacion Configuracion de Kubernetes| 1.5 horas |
+|  | Preparacion de Ambiente de Prueba | 3 horas |
+|  | Creacion de Set de Pruebas | 2 horas |
+|  | Ejecucion de Pruebas | 3 horas |
+|  | Analisis de Datos | 3 horas |
 
 
 
