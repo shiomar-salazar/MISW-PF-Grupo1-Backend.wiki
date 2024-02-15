@@ -11,13 +11,14 @@ Con este experimento se espera poder comprobar que las siguientes tácticasde aq
 ### Resultados Esperados:
 Con el experimento se espera poder comprobar los siguientes comportamientos:
 * La forma y el uso que puede llegar a tener la táctica de Ping-Echo como forma de controlar el escalamiento horizontal de los Pods de Monitoreo de Actividad y verificar que en caso de los Pods se encuentren indisponibles estos se puedan reiniciar y aun asi cumplir con la disponibilidad esperada.
-*
+* El establecimiento de un Tiempo Limite de Ejecucion que se configure en nuestra logica de Microservicios que permita cumplir con las de disponibilidad de los ASR y que nos sirva de punto de partida para la configuracion del proyecto final.
 
 ### Recursos Requeridos:
-*
-*
-*
-*
+Como elementos de Software necesitaremos
+* Minikube: Sistema para correr clusters de Kubernetes de manera Local.
+* Python
+* Docker
+* JMeter
 
 ### Elementos de Arquitectura Involucrados
 *
@@ -26,19 +27,16 @@ Con el experimento se espera poder comprobar los siguientes comportamientos:
 *
 
 ### Esfuerzo Estimado
-*
-*
-*
+Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbuidos en las siguientes actividades:
+* Creación de los microservicios Mockup para el Gestor de Monitoreo.
+* Creacion de la Configuracion DockerFiles como pre-requisito de los Kubernetes.
+* Creacion de la Configuracion de Kubernetes para el despliegue del experimento.
+* Creacion de los parametros de Prueba en JMeter para la comprobacion de Hipotesis.
 
 ### Hipotesis de Diseño 1
 | Punto de Sensibilidad | Historia de Arquitectura asociada | Nivel de Incentidumbre |
 |-----------------------|-----------------------------------|------------------------|
-|  |  |  |
-
-### Hipotesis de Diseño 2
-| Punto de Sensibilidad | Historia de Arquitectura asociada | Nivel de Incentidumbre |
-|-----------------------|-----------------------------------|------------------------|
-|  |  |  |
+| Garantizar que el 99.99% de los eventos correspondientes a una actividad fisica siendo registrados en la App sean procesados y el modulo de Entrenamiento emita las notificaciones correspondientes a los datos ingresados. | Como usuario de SportApp (plan intermedio y premium), cuando me encuentre realizando una practica deportiva con los dispositivos de medicion conectados a la aplicacion movil dado que el sistema opera normalmente, quiero que el sistema de monitoreo funcione correctamente para poder visualizar los diferentes indicadores durante mi practica deportiva y recibir notificaciones y/o alertas. Esto debe suceder el 99.99% de las veces. | Medio |
 
 ### Estilos de Arquitectura asociados al experimento
 Estilo de Arquitectura de Microservicios
