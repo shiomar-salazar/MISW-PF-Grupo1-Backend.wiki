@@ -11,6 +11,7 @@ El modelo presentado solo representa la vista y los elementos necesarios para en
 ### Tácticas Utilizadas
 * Uso de diferentes Zonas de disponibilidad para la prevencias de fallas de hardware y favorecer la **Disponibilidad**.
 * Táctica de Ping-Echo para de la deteccion de fallas y favorecer la **Disponibilidad**.
+* Táctica de Retiro de la Operacion para el manejo de fallas y favorecer la **Disponibilidad**.
 * Táctica de Manejo de Excepciones para el Enmascaramiento de errores y favorecer la **Disponibilidad**.
 * Táctica de Escalamiento Horizontal para manejar los recursos y favorecer la **Latencia** (Desempeño).
 * Táctica de Limitar tiempo de Ejecucion para controlar el acceso a los recursos y favorecer la **Latencia** (Desempeño).
@@ -24,4 +25,5 @@ El modelo presentado solo representa la vista y los elementos necesarios para en
 | Ping-Echo | Esta táctica nos permitira detectar fallas antes de que el sistema se vea afectado, lo que habilita la capacidad de tomar acciones preventivas y evitar que los usuarios fianles sientan los efectos de las fallas. |
 | Manejo de Excepciones | Usaremos esta tactica para que tanto el load balancer de GCP como los Ingress load balancer de cada cluster en cada zona del despliegue detecten cualquier tipo de error se puedan tomar acciones correctivas como diriguir el trafico a otra instancia u otro pod disponible. |
 | Escalamiento Horizontal | Esta táctica va de la mano con las anteriores ya que se quiere configurar el escalamiento Horizontal de los Pods mas significativos (Como el Gestor de Monitoreo o el Gestor de Entrenamientos) para que se puedan atender los picos de trafico que presente el sistema, pero tambien usar el escalamiento Horizontal como metodo de recuperacion de fallas, mediante el aprovisionamiento de nuevos Pods en caso de fallos en los Pods actuales. |
+| Retiro de la Operacion | Con esta táctica esperamos poder retirar de la operacion los Pods que se encuentren incapacitados para responder y poder proceder a su reinicio o restauracion para luego re-integrarlos a la operacion de forma que puedan procesar eventos nuevamente. |
 | Limitar tiempo de Ejecucion | Con estas táctica se espera limitar el uso de recursos y desechar peticiones que esten consumiendo muchos recursos para evitar saturar el sistema, las peticiones desechadas afectaran a un numero muy pequeño de usuarios finales que tendran que volver a enviar la peticion previamente descartada. |
