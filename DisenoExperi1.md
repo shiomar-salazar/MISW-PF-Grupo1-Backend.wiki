@@ -21,11 +21,27 @@ Como elementos de Software necesitaremos
 * JMeter
 
 ### Elementos de Arquitectura Involucrados
-| Elementos de Arquitectura | Punto de Sensibilidad |
-|---------------------------|-----------------------|
-| Ingress Load Balancer | Garantizar que el 99.99% de los eventos correspondientes a una actividad fisica siendo registrados en la App sean procesados y el modulo de Entrenamiento emita las notificaciones correspondientes a los datos ingresados. |
-|Micreoservicio de Gestor de Monitoreo | | 
-| Micreoservicio de Gestor de Entrenamiento | |
+
+<table>
+    <thead>
+        <tr>
+            <th>Elementos de Arquitectura</th>
+            <th>Punto de Sensibilidad</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Ingress Load Balancer</td>
+            <td rowspan="3" >Garantizar que el 99.99% de los eventos correspondientes a una actividad fisica siendo registrados en la App sean procesados y el modulo de Entrenamiento emita las notificaciones correspondientes a los datos ingresados.</td>
+        </tr>
+        <tr>
+            <td>Micreoservicio de Gestor de Monitoreo</td>
+        </tr>
+        <tr>
+            <td>Micreoservicio de Gestor de Entrenamiento</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Esfuerzo Estimado
 Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbuidos en las siguientes actividades:
