@@ -41,11 +41,12 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 ### Estilos de Arquitectura asociados al experimento
 Estilo de Arquitectura de Microservicios
 
-### Análisis (Atributos de calidad que favorece y desfavorece)
-*
-*
-*
-*
+### Análisis del estilo seleccionado
+| Atributos de calidad favorecidos | Atributos de calidad desfavorecidos |
+|----------------------------------|-------------------------------------|
+| Capacidad de procesamiento autónomo e independiente | Complejidad en el desarrollo, pruebas y puesta en producción es más complicada |
+| Se pueden trabajar tecnologías heterogéneas para su desarrollo | Consistencia eventual de los datos |
+| Facilidad al implementar escalamiento y reinicio de servicios fallidos | Complejidad Operacional |
 
 ### Tácticas de Arquitectura
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
