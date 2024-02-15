@@ -59,7 +59,9 @@ Estilo de Arquitectura de Microservicios
 
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |---------------|-------------------------------------|---------------------|
-|  |  |  |
+| Microservicio de Gestor de Monitoreo | Este microservicios se encargara de recibir los datos del entrenamiento en tiempo real capturado por el dispositivos de medicion conectados a la aplicacion movil y los procesara para comunicar eventos de salud y resultados parciales al gestor de entrenamientos.  | Python / Flask / Docker |
+| Microservicio de Gestor de Monitoreo | Este microservicios se encargara de recibir los resultados y datos del gestor de monitoreo y con esta infomacion lanzar los eventos de notificaciones y guardar los resultados de las sesiones de entrenamiento de los usuarios. | Python / Flask / Docker |
+| Ingress Load Balancer | Este componente se encargara de monitoreal el estado de salud de los microservicios y aplicar las reglas de escalamiento horizontal establecidad, de igual forma ayudara a rediriguir el trafico de las peticiones hacia los microservicios pertinentes. | Kuberentes |
 
 ### Listado de conectores  involucrados en el experimento
 
