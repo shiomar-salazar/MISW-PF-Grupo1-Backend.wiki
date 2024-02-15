@@ -3,7 +3,7 @@
 ### Titulo del Experimiento: Alta disponibilidad en el procesamiento de Datos de Monitoreo
 
 ### Proposito del Experimento
-Con este experimento se espera poder comprobar que las siguientes tácticasde aquitectura:
+Con este experimento se espera poder comprobar que las siguientes tácticas de aquitectura:
 * El uso de la táctica de Ping-Echo como forma de manejo de fallas, comprobar que esta táctica puede ser utilizado como metodo de control para el escalamiento Horizontal de los Pods en un ambiente local.
 * El efecto del uso de la Tactica de Retiro de la Operacion sobre el cumplimiento de la meta de Disponibilidad que se presenta en los ASR.
 * Establecer un tiempo incial a ser utilizado en la Táctica de Limitar Tiempo de Ejecucion como logica en los microservicios y comprobar los efectos sobre la disponibilidad del sistema
