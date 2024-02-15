@@ -33,7 +33,7 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 * Creacion de la Configuracion de Kubernetes para el despliegue del experimento.
 * Creacion de los parametros de Prueba en JMeter para la comprobacion de Hipotesis.
 
-### Hipotesis de Diseño 1
+### Hipotesis de Diseño
 | Punto de Sensibilidad | Historia de Arquitectura asociada | Nivel de Incentidumbre |
 |-----------------------|-----------------------------------|------------------------|
 | Garantizar que el 99.99% de los eventos correspondientes a una actividad fisica siendo registrados en la App sean procesados y el modulo de Entrenamiento emita las notificaciones correspondientes a los datos ingresados. | Como usuario de SportApp (plan intermedio y premium), cuando me encuentre realizando una practica deportiva con los dispositivos de medicion conectados a la aplicacion movil dado que el sistema opera normalmente, quiero que el sistema de monitoreo funcione correctamente para poder visualizar los diferentes indicadores durante mi practica deportiva y recibir notificaciones y/o alertas. Esto debe suceder el 99.99% de las veces. | Medio |
