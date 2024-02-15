@@ -14,7 +14,7 @@ El modelo presentado solo representa la vista y los elementos necesarios para en
 * Táctica de Retiro de la Operacion para el manejo de fallas y favorecer la **Disponibilidad**.
 * Táctica de Manejo de Excepciones para el Enmascaramiento de errores y favorecer la **Disponibilidad**.
 * Táctica de Escalamiento Horizontal para manejar los recursos y favorecer la **Latencia** (Desempeño).
-* Táctica de Limitar tiempo de Ejecucion para controlar el acceso a los recursos y favorecer la **Latencia** (Desempeño).
+* Táctica de Limitar Tiempo de Ejecucion para controlar el acceso a los recursos y favorecer la **Latencia** (Desempeño).
 
 
 ## Razonamiento sobre Principales decisiones de Diseño
