@@ -14,7 +14,7 @@ Con el experimento se espera poder comprobar los siguientes comportamientos:
 * El establecimiento de un Tiempo Limite de Ejecucion que se configure en nuestra logica de Microservicios que permita cumplir con las de disponibilidad de los ASR y que nos sirva de punto de partida para la configuracion del proyecto final.
 
 ### Recursos Requeridos:
-Como elementos de Software necesitaremos
+Como elementos de Software necesitaremos:
 * Minikube: Sistema para correr clusters de Kubernetes de manera Local.
 * Python
 * Docker
