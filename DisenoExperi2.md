@@ -25,34 +25,45 @@ Como elementos de Software necesitaremos:
 * JMeter
 
 ### Elementos de Arquitectura Involucrados
-*
-*
-*
-*
+<table>
+    <thead>
+        <tr>
+            <th>Elementos de Arquitectura</th>
+            <th>Punto de Sensibilidad</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Ingress Load Balancer</td>
+            <td rowspan="2">Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos 1000 nuevos usuarios concurrentes con un tiempo de respuesta menor a 3 segundos por cada peticion.</td>
+        </tr>
+        <tr>
+            <td>Micreoservicio de Gestor de Uusarios</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Esfuerzo Estimado
-*
-*
-*
+Se estiman 15 horas de esfuerzo para la ejecucion de este experimento distrinbuidos en las siguientes actividades:
+* Creación de los microservicios Mockup para el Gestor de Usuarios.
+* Creacion de la Configuracion DockerFiles como pre-requisito de los Kubernetes.
+* Creacion de la Configuracion de Kubernetes para el despliegue del experimento.
+* Creacion de los parametros de Prueba en JMeter para la comprobacion de Hipotesis.
 
 ### Hipotesis de Diseño 1
 | Punto de Sensibilidad | Historia de Arquitectura asociada | Nivel de Incentidumbre |
 |-----------------------|-----------------------------------|------------------------|
-|  |  |  |
-
-### Hipotesis de Diseño 2
-| Punto de Sensibilidad | Historia de Arquitectura asociada | Nivel de Incentidumbre |
-|-----------------------|-----------------------------------|------------------------|
-|  |  |  |
+| Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos 1000 nuevos usuarios concurrentes con un tiempo de respuesta menor a 3 segundos por cada peticion. | Como usuario, cuando envíe el formulario para registrarme en la aplicación dado que el sistema opera normalmente, quiero obtener una notificación de que la operación fue exitosa y también la clasificación en el grupo de riesgo y recomendación de los planes para iniciar un entrenamiento adecuado, basado en mis características fisiológicas, historial deportivo y lugar de residencia. Esto debe suceder en menos de 3 segundos. | Media |
 
 ### Estilos de Arquitectura asociados al experimento
 Estilo de Arquitectura de Microservicios
 
 ### Análisis (Atributos de calidad que favorece y desfavorece)
-*
-*
-*
-*
+| Atributos de calidad favorecidos | Atributos de calidad desfavorecidos |
+|----------------------------------|-------------------------------------|
+| Capacidad de procesamiento autónomo e independiente. | Complejidad en el desarrollo, pruebas y puesta en producción es más complicada. |
+| Se pueden trabajar tecnologías heterogéneas para su desarrollo. | Consistencia eventual de los datos. |
+| Facilidad al implementar escalamiento y reinicio de servicios fallidos. | Complejidad Operacional. |
 
 ### Tácticas de Arquitectura
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
@@ -75,7 +86,7 @@ Estilo de Arquitectura de Microservicios
 | Tecnología asociada con el experimento | Descripcion |
 |----------------------------------------|-------------|
 | Lenguajes  de programación | Python |
-| Plataforma de despliegue | Docker |
+| Plataforma de despliegue | Docker y Kubernetes |
 | Bases de datos | SQLite |
 | Herramientas para ejecución de pruebas | JMeter |
 | Herramientas de análisis | Excel |
@@ -87,7 +98,13 @@ Estilo de Arquitectura de Microservicios
 
 | Integrante | Actividad | Esfuerzo Asociado |
 |------------|-----------|-------------------|
-|  |  |  |
+|  | Creacion de Microservicio de Gestor de Usuarios| 3 horas |
+|  | Creacion Configuracion DockerFile | 1.5 horas |
+|  | Creacion Configuracion de Kubernetes| 1.5 horas |
+|  | Preparacion de Ambiente de Prueba | 2 horas |
+|  | Creacion de Set de Pruebas | 2 horas |
+|  | Ejecucion de Pruebas | 2 horas |
+|  | Analisis de Datos | 3 horas |
 
 
 
