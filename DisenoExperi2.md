@@ -68,13 +68,15 @@ Estilo de Arquitectura de Microservicios
 ### Tácticas de Arquitectura
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
 |---------------------------------------------------|-------------|
-|  |  |
+| Táctica de Retiro de la Operacion | Si el servicio de Usuario deja de responder positivamente a los eventos enviados debe ser retirado de la operacion para su reinicio y posterior puesta en operacion nuevamente, esto con la finalidad de manejar los errores que se presenten durante la operacion normal del sistema. |
+| Tactica de Aumento de Recursos | Si las instancias del servicio de Usuario empieza tener una alta demanda, se espera poder realizar los proceso de escalamiento horizontal y aprovicionamiento de nuevas isntancias, aumentando asi los recursos computaciones de manera temporal, para poder atender los picos de carga al sistema. |
 
 ### Listado de componentes (Microservicios) involucrados en el experimento
 
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |---------------|-------------------------------------|---------------------|
-|  |  |  |
+| Microservicio de Gestor de Usuarios | Este microservicios se encargara de recibir las peticiones de registro de nuevos usuarios, realizar las validaciones de la informacion ingresada y persistirlos en base de datos, completando de esta manera el proceso de registro de un nuevo usuario. | Python / Flask / Docker |
+| Ingress Load Balancer | Este componente se encargara de monitoreal el estado de salud de los microservicios y aplicar las reglas de escalamiento horizontal establecidad, de igual forma ayudara a rediriguir el trafico de las peticiones hacia los microservicios pertinentes. | Kuberentes |
 
 ### Listado de conectores  involucrados en el experimento
 
