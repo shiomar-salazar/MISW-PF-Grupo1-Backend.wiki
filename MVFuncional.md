@@ -16,6 +16,9 @@
 
 * **Incrementar cohesion:** Los componentes son disenados para realizar una tarea especifica y bien definida. A mayor cohesion es mas probable que un cambio no afecte a otros componentes
 
+* **Reducir acoplamiento:** Los componentes son disenados para que la dependencia con otros componentes sea minima o nula. A menor acoplamiento es mas porbable que un cambio no afecte a otros componentes.
+
+
 ### Patrones Utilizados
 * **Alta cohesion (patron GRASP):** Se busca que las operaciones que provee un objeto esten altamente relacionadas entre si. Se favorece la facilidad de mantenimiento del software, su reutilizacion y el bajo acoplamiento. Cada componente tiene una responsabilidad clara, de forma que no depende de otros componentes, aunque envia y recibe mensajes (i.e gestor Eventos, gestor PlanNutricional, gestor PlanEntrenamiento), la  logica de negocio es claramente disyunta entre ellos.
 
