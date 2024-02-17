@@ -6,10 +6,15 @@
 ## Razonamiento sobre Principales decisiones de Diseño
 
 ### Tacticas Utilizadas
+1. Tacticas para seguridad:
+* **Autenticar actores:** El componente Autenticador permite verificar que el actor (persona o sistema) es quien dice ser. Esto se logra mediante palabras clave, certificados, dispositivos biometricos o dobles factores de autenticacion. El componente Autenticador lo hara mediante palabras clave.
 
-* **Autenticar actores (Seguridad):** El componente Autenticador permite verificar que el actor (persona o sistema) es quien dice ser. Esto se logra mediante palabras clave, certificados, dispositivos biometricos o dobles factores de autenticacion. El componente Autenticador lo hara mediante palabras clave.
+* **Autorizar actores:** El componente Autorizador se asegura de que los actores tengan los permisos y niveles de autorizacion requeridos. Por ejemplo los usuarios tendran acceso a los diferentes funcionalidades dependiendo del plan al que se encuentren suscritos.
 
-* **Autorizar actores (Seguridad):** El componente Autorizador se asegura de que los actores tengan los permisos y niveles de autorizacion requeridos. Por ejemplo los usuarios tendran acceso a los diferentes funcionalidades dependiendo del plan al que se encuentren suscritos.
+2. Tacticas para facilidad de modificacion
+* **Usar intermediarios:** Esta tactica evita que los componentes interactuen directamente, de forma que los componentes son mas facil de reemplazar y modificar.  
+
+* **Incrementar cohesion:** Los componentes son disenados para realizar una tarea especifica y bien definida. A mayor cohesion es mas probable que un cambio no afecte a otros componentes
 
 ### Patrones Utilizados
 * **Alta cohesion (patron GRASP):** Se busca que las operaciones que provee un objeto esten altamente relacionadas entre si. Se favorece la facilidad de mantenimiento del software, su reutilizacion y el bajo acoplamiento. Cada componente tiene una responsabilidad clara, de forma que no depende de otros componentes, aunque envia y recibe mensajes (i.e gestor Eventos, gestor PlanNutricional, gestor PlanEntrenamiento), la  logica de negocio es claramente disyunta entre ellos.
