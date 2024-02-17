@@ -16,7 +16,7 @@
 
 * **Incrementar cohesion:** Los componentes son disenados para realizar una tarea especifica y bien definida. A mayor cohesion es mas probable que un cambio no afecte a otros componentes
 
-* **Reducir acoplamiento:** Los componentes son disenados para que la dependencia con otros componentes sea minima o nula. A menor acoplamiento es mas porbable que un cambio no afecte a otros componentes.
+* **Reducir acoplamiento:** Los componentes son disenados para que la dependencia con otros componentes sea minima o nula. A menor acoplamiento es mas probable que un cambio no afecte a otros componentes.
 
 
 ### Patrones Utilizados
@@ -26,4 +26,6 @@
 
 * **Unica responsabilidad (patron SOLID):** Cada componente tiene una responsabilidad sobre solo una parte de la funcionalidad provista por el software. Por ejemplo el componente Sistema Notificaciones es el unico objeto encargado de enviar notificaciones al usuario. Actua como un centro de recibo y despacho de mensajes que otros objetos generan y que se requieren ser enviados a los clientes. 
 
+* **Fachada (patron GOF):** El componente GateWay provee una interfaz unificada a un conjunto de interfaces y funciona como fachada para simplificar el uso de los componentes de negocio.
+ 
 
