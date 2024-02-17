@@ -5,6 +5,10 @@
 
 ## Razonamiento sobre Principales decisiones de Diseño
 
+### Estilo Utilizado
+Para esta arquitectura se utilizo el estilo N-niveles, donde se agrupan componentes que tienen relaciones entre si de forma logica. Esto favorece atributos de calidad que demandan tiempos de respuesta cortos y un buen manejo del incremento en la carga (latencia, escalabilidad).\
+La funcion que tiene cada una de estas capas se pueden separa fisicamente, corriendo en maquinas separadas. Un nivel puede llamar a otro nivel directamente o utilizar patrones de mensajería asincrónica a través de una cola de mensajes. La separación física de los niveles mejora la escalabilidad y la resiliencia, pero también agrega latencia a la comunicación de red adicional. Al segregar una aplicación en niveles, tiene la ventaja de que se puede modificar o agregar un nivel específico, en lugar de volver a trabajar en toda la aplicación. 
+
 ### Tacticas Utilizadas
 1. Tacticas para seguridad:
 * **Autenticar actores:** El componente Autenticador permite verificar que el actor (persona o sistema) es quien dice ser. Esto se logra mediante palabras clave, certificados, dispositivos biometricos o dobles factores de autenticacion. El componente Autenticador lo hara mediante palabras clave.
@@ -17,7 +21,6 @@
 * **Incrementar cohesion:** Los componentes son disenados para realizar una tarea especifica y bien definida. A mayor cohesion es mas probable que un cambio no afecte a otros componentes
 
 * **Reducir acoplamiento:** Los componentes son disenados para que la dependencia con otros componentes sea minima o nula. A menor acoplamiento es mas probable que un cambio no afecte a otros componentes.
-
 
 ### Patrones Utilizados
 * **Alta cohesion (patron GRASP):** Se busca que las operaciones que provee un objeto esten altamente relacionadas entre si. Se favorece la facilidad de mantenimiento del software, su reutilizacion y el bajo acoplamiento. Cada componente tiene una responsabilidad clara, de forma que no depende de otros componentes, aunque envia y recibe mensajes (i.e gestor Eventos, gestor PlanNutricional, gestor PlanEntrenamiento), la  logica de negocio es claramente disyunta entre ellos.
