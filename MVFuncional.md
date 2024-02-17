@@ -10,6 +10,8 @@
 
 * **Bajo acoplamiento (patron GRASP):** Se busca minimizar la dependencia entre objetos para facilitar el mantenimiento, reuso y eficiencia de los objetos. Por ejemplo los componentes gestor CuentaUsuario, gestor Eventos, gestor PlanNutricional y gestor PlanEntrenamiento se comunican por mensajes, lo que los hace bajamente acoplados y mas facil de reemplazar y modificar sin afectar a otros componentes.
 
+* **Unica responsabilidad (patron SOLID):** Cada componente tiene una responsabilidad sobre solo una parte de la funcionalidad provista por el software. Por ejemplo el componente Sistema Notificaciones es el unico objeto encargado de enviar notificaciones al usuario. Actua como un centro de recibo y despacho de mensajes que otros objetos generan y que se requieren ser enviados a los clientes. 
+
 ## Razonamiento sobre Principales decisiones de Diseño
 
 | Decision de Diseño | Razonamiento |
