@@ -8,15 +8,18 @@ El modelo presentado solo representa la vista de concurrencia y los elementos ne
 
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/431c1815-2149-44f9-84ee-1ea301276f63)
 
+
 #### Vista General del Proceso
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/fb045a67-c440-4fde-81a5-52bdb81a40c2)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/0d024143-6e34-4caf-8e14-0296e34d9cae)
+
+[Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/Efxm3IqnEhhIk-IPHMXVPtUBoqs4AW7WKPfb8b0rjNBV7Q?e=M1Kl4F)
 
 #### Vista de Concurrencia
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/442ec334-c58a-402e-9ac4-08bab741ae85)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/bdb98338-cc72-472a-9d38-a665687adefe)
 
-
+[Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EdBDtmk3HC9DkYpVLWfbvq4BXmkIgjerbfnOSZvEkD7Mpw?e=DqV4YV)
 
 ### Tácticas y patrones Utilizados
 
