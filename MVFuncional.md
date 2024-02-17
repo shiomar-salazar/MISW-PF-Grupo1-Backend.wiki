@@ -6,7 +6,7 @@
 ## Razonamiento sobre Principales decisiones de Diseño
 
 ### Estilo Utilizado
-Para esta arquitectura se utilizo el estilo N-niveles, donde se agrupan componentes que tienen relaciones entre si de forma logica. Esto favorece atributos de calidad que demandan tiempos de respuesta cortos y un buen manejo del incremento en la carga (latencia, escalabilidad).\
+Para esta arquitectura se utilizo el estilo N-niveles, donde se agrupan componentes que tienen relacion entre si de forma logica. Esto favorece atributos de calidad que demandan tiempos de respuesta cortos y un buen manejo del incremento en la carga (latencia, escalabilidad).\
 La funcion que tiene cada una de estas capas se pueden separa fisicamente, corriendo en maquinas separadas. Un nivel puede llamar a otro nivel directamente o utilizar patrones de mensajería asincrónica a través de una cola de mensajes. La separación física de los niveles mejora la escalabilidad y la resiliencia, pero también agrega latencia a la comunicación de red adicional. Al segregar una aplicación en niveles, tiene la ventaja de que se puede modificar o agregar un nivel específico, en lugar de volver a trabajar en toda la aplicación. 
 
 ### Tacticas Utilizadas
