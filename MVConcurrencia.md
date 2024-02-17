@@ -17,8 +17,9 @@ El modelo presentado solo representa la vista de concurrencia y los elementos ne
 
 ### Tácticas Utilizadas
 
-* Táctica de Escalamiento Horizontal para manejar los recursos y favorecer la Latencia (Desempeño).
-* Táctica de Limitar Tiempo de Ejecucion para controlar el acceso a los recursos y favorecer la Latencia (Desempeño).
+* Táctica de Introducir concurrencia que permita ejecutar varios procesos en paralelo lo que permita mantener estable la plataforma ante aumento de trafico temporal.
+* Táctica de Incrementar recursos  permitiedo el escalamiento horizontal para crear nuecos recursos que pueda favorecer ejecutar varios procesos en paralelo mejorando el (Desempeño).
+
 
 ## Razonamiento sobre Principales decisiones de Diseño
 
