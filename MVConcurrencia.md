@@ -25,4 +25,4 @@ El modelo presentado solo representa la vista de concurrencia y los elementos ne
 
 | Decision de Diseño | Razonamiento |
 |--------------------|--------------|
-|  |  |
+|  |  Esta desicion de diseño favorece el manejo de procesdos de forma asincrona, donde mediante una cola  se reciba la información para poer distribuir la carcas de tiempo de un proceso sincrono.|
