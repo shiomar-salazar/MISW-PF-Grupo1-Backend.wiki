@@ -11,7 +11,7 @@ El modelo presentado solo representa la vista de concurrencia y los elementos ne
 
 #### Vista General del Proceso
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/0d024143-6e34-4caf-8e14-0296e34d9cae)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/ab5371e5-318f-4234-93e3-ccfc2b5a8f27)
 
 [Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/Efxm3IqnEhhIk-IPHMXVPtUBoqs4AW7WKPfb8b0rjNBV7Q?e=M1Kl4F)
 
