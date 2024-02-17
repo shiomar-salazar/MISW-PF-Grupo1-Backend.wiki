@@ -29,6 +29,6 @@ La funcion que tiene cada una de estas capas se pueden separa fisicamente, corri
 
 * **Unica responsabilidad (patron SOLID):** Cada componente tiene una responsabilidad sobre solo una parte de la funcionalidad provista por el software. Por ejemplo el componente Sistema Notificaciones es el unico objeto encargado de enviar notificaciones al usuario. Actua como un centro de recibo y despacho de mensajes que otros objetos generan y que requieren ser enviados a los clientes. 
 
-* **API Gateway:** Este patrón utiliza un componente que proporciona un punto de entrada único para acceso a los componentes de la logica de negocio, actuando como un proxy inverso, enrutando solicitudes de clientes a servicios.
+* **API Gateway:** Este patrón utiliza un componente (API Gateway) que proporciona un punto de entrada único para acceso a los componentes de la logica de negocio, actuando como un proxy inverso, enrutando solicitudes de clientes a servicios.
  
 
