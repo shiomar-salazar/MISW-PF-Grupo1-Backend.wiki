@@ -4,7 +4,7 @@
 
 ![Diagrama Funcional_C C drawio](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/279d60f3-848f-4c5a-bd50-de1936938546)
 
-
+## Razonamiento sobre Principales decisiones de Diseño
 ### Patrones Utilizados
 * **Alta cohesion (patron GRASP):** Se busca que las operaciones que provee un objeto esten altamente relacionadas entre si. Se favorece la facilidad de mantenimiento del software, su reutilizacion y el bajo acoplamiento. Cada componente tiene una responsabilidad clara, de forma que no depende de otros componentes, aunque envia y recibe mensajes (i.e gestor Eventos, gestor PlanNutricional, gestor PlanEntrenamiento), la  logica de negocio es claramente disyunta entre ellos.
 
@@ -12,8 +12,4 @@
 
 * **Unica responsabilidad (patron SOLID):** Cada componente tiene una responsabilidad sobre solo una parte de la funcionalidad provista por el software. Por ejemplo el componente Sistema Notificaciones es el unico objeto encargado de enviar notificaciones al usuario. Actua como un centro de recibo y despacho de mensajes que otros objetos generan y que se requieren ser enviados a los clientes. 
 
-## Razonamiento sobre Principales decisiones de Diseño
 
-| Decision de Diseño | Razonamiento |
-|--------------------|--------------|
-|  |  |
