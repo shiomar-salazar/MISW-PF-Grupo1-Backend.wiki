@@ -5,8 +5,8 @@
 ### Proposito del Experimento
 Con este experimento se espera poder comprobar que las siguientes tácticas de aquitectura:
 
-* Escalamiento Horizontal de servicios criticos como forma de aumentar los recursos disponibles y alcanzar los niveles de desempeño esperado.
-* Efecto negativo que se tiene cuando se aplica la táctica de retiro de la operacion sobre los servicios de registro de usuario durante diferentes picos de actividad en el sistema, para poder mitigarlos mediante la aplicacion de otras tácticas .
+* **Escalamiento Horizontal** de servicios criticos como forma de aumentar los recursos disponibles y alcanzar los niveles de desempeño esperado.
+* Efecto negativo que se tiene cuando se aplica la **táctica de retiro de la operacion** sobre los servicios de registro de usuario durante diferentes picos de actividad en el sistema, para poder mitigarlos mediante la aplicacion de otras tácticas .
 
 Pero mas alla de la comprobacion de las tácticas antes mecionadas, queremos:
 * Determinar que parametros de Configuracion necesarios para obtener los niveles de desempeño que nos permita manejar el registro simultaneo de 1000 usuarios como tope superior.
