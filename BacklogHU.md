@@ -7,7 +7,7 @@
 | [HU-M-03](HU-M-03) | Homepage (Calendario) Movil         | 3 |
 | [HU-M-04](HU-M-04) | Registro de Sesion Deportiva Movil  | 3 |
 | [HU-M-05](HU-M-05) | Agendar Servicio Movil              | 3 |
-| [HU-M-06](HU-M-06) | Alerta Accidente Movil              | 5 |
+| [HU-M-06](HU-M-06) | Generar Alerta/Notificacion Movil   | 5 |
 | [HU-M-07](HU-M-07) | Resultados de Entrenamiento Movil   | 3 |
 | [HU-M-08](HU-M-08) | Listado de Sugerencias Movil        | 2 |
 | [HU-M-09](HU-M-09) | Crear Plan de Alimentacion Movil    | 3 |
@@ -17,7 +17,7 @@
 | [HU-W-04](HU-W-04) | Crear Plan de Entrenamiento Web     | 3 |
 | [HU-W-05](HU-W-05) | Homepage (Calendario) Web           | 3 |
 | [HU-W-06](HU-W-06) | Agendar Servicio Web                | 3 |
-| [HU-W-07](HU-W-07) | Alerta Accidente Web                | 3 |
+| [HU-W-07](HU-W-07) | Generar Alerta/Notificacion Movil   | 3 |
 | [HU-W-08](HU-W-08) | Resultados de Entrenamiento Web     | 3 |
 | [HU-W-09](HU-W-09) | Listado de Sugerencias Web          | 2 |
 | [HU-W-10](HU-W-10) | Crear Plan de Alimentacion Web      | 3 |
@@ -27,7 +27,7 @@
 | [HU-B-04](HU-B-04) | Crear Plan de Entrenamiento Backend | 2 |
 | [HU-B-05](HU-B-05) | Registro de Sesion Deportiva Backend| 2 |
 | [HU-B-06](HU-B-06) | Agendar Servicio Backend            | 2 |
-| [HU-B-07](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9007) | Alerta Accidente Backend            | 3 |
+| [HU-B-07](HU-B-07) | Generar Alerta/Notificacion Movil   | 3 |
 | [HU-B-08](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9008) | Resultados de Entrenamiento Backend | 2 |
 | [HU-B-09](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9009) | Listado de Sugerencias Backend      | 2 |
 | [HU-B-10](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9010) | Crear Plan de Alimentacion Backend  | 2 |
