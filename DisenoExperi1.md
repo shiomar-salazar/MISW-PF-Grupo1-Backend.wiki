@@ -20,7 +20,7 @@
 ### Hipotesis de Diseño
 | Punto de Sensibilidad | Historia de Arquitectura asociada | Nivel de Incentidumbre |
 |-----------------------|-----------------------------------|------------------------|
-|  |  |  |
+|  | **Como** usuario de SportApp, **cuando** seleccione la opción para registrarme en la aplicacion **dado que** el sistema opera normalmente, **quiero** que el registro de usuario sea exitoso **para** crear mi cuenta y tener acceso a los servicios ofrecidos por la aplicacion. **Esto debe suceder** el 99.99% de las veces. | Media |
 
 ### Estilos de Arquitectura asociados al experimento
 Estilo de Arquitectura de Microservicios
