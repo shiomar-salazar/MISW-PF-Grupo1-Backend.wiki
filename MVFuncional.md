@@ -1,7 +1,8 @@
 # Vista Funcional
 
 ### Modelo
-![Diagrama Funcional_C C drawio](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/c0dcefae-a429-48d3-a037-99097198acb7)
+![Diagrama Funcional_C C drawio (2)](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/f9d67fe2-e8ab-48b1-83e1-c336c2088354)
+
 
 ## Razonamiento sobre Principales decisiones de Diseño
 
@@ -10,12 +11,8 @@ Para esta arquitectura se utilizo el estilo N-niveles, donde se agrupan componen
 La funcion que tiene cada una de estas capas se pueden separa fisicamente, corriendo en maquinas separadas. Un nivel puede llamar a otro nivel directamente o utilizar patrones de mensajería asincrónica a través de una cola de mensajes. La separación física de los niveles mejora la escalabilidad y la resiliencia, pero también agrega latencia a la comunicación de red adicional. Al segregar una aplicación en niveles, tiene la ventaja de que se puede modificar o agregar un nivel específico, en lugar de volver a trabajar en toda la aplicación. 
 
 ### Tacticas Utilizadas
-1. Tacticas para seguridad:
-* **Autenticar actores:** El componente Autenticador permite verificar que el actor (persona o sistema) es quien dice ser. Esto se logra mediante palabras clave, certificados, dispositivos biometricos o dobles factores de autenticacion. El componente Autenticador lo hara mediante palabras clave.
 
-* **Autorizar actores:** El componente Autorizador se asegura de que los actores tengan los permisos y niveles de autorizacion requeridos. Por ejemplo los usuarios tendran acceso a los diferentes funcionalidades dependiendo del plan al que se encuentren suscritos.
-
-2. Tacticas para facilidad de modificacion
+1. Tacticas para facilidad de modificacion
 * **Usar intermediarios:** Esta tactica evita que los componentes interactuen directamente, de forma que los componentes son mas facil de reemplazar y modificar.  
 
 * **Incrementar cohesion:** Los componentes son disenados para realizar una tarea especifica y bien definida. A mayor cohesion es mas probable que un cambio no afecte a otros componentes
