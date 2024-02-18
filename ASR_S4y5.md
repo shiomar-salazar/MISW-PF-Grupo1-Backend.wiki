@@ -4,5 +4,5 @@
 
 |**PRIORIDAD**|**ASR**|**ALCANCE**|**ATRIBUTO DE CALIDAD ASOCIADO**|
 |-|-|-|-|
-| 1 |**Como** Usuario de SportApp, **cuando** haga uso de la funcionalidad de Alerta de Emergencia **dado que** el sistema opera normalmente, **quiero** que dicha alerta llegue por correo a mi contacto de emergencia previamente regsitrado **para** que yo pueda recibir asistencia de forma oportuna. **Esto debe suceder** el 99.99% de las veces.| Servicio BackEnd | Disponibilidad (revisado)|
+| 1 |**Como** Usuario de SportApp, **cuando** haga uso de la funcionalidad de Alerta de Emergencia **dado que** el sistema opera normalmente, **quiero** que dicha alerta llegue por correo a mi contacto de emergencia previamente registrado **para** que yo pueda recibir asistencia de forma oportuna. **Esto debe suceder** el 99.99% de las veces.| Servicio BackEnd | Disponibilidad (revisado)|
 | 3 |**Como** usuario, **cuando** envíe el formulario para registrarme en la aplicación **dado que** el sistema opera normalmente, **quiero** obtener una notificación de que la operación fue exitosa y también la clasificación en el grupo de riesgo y recomendación de los planes **para** iniciar un entrenamiento adecuado, basado en mis características fisiológicas, historial deportivo y lugar de residencia. **Esto debe suceder** en menos de 3 segundos.| App Web | Latencia (Revisado) |
