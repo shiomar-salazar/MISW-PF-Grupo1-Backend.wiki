@@ -3,7 +3,8 @@
 ## Modelo
 El modelo presentado solo representa la vista y los elementos necesarios para entender las tacticas y los tradeoff seleccionados para los [ASR escogidos](ASR_S4y5), los modelos mas generales se encuentran en la seccion de [Vision de Arquitectura](VisionArq)
 
-![Despliegue_S4](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/c632445d-fa28-48f1-9c33-dc334a0fb0d4)
+![Despliegue_S4](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/683fe03d-35d3-4760-90f6-b913ed25ac2f)
+
 
 [Enlace para Imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EQbFLx9oFZlMi8Csr6M8L0EBuYm6PxoYvh8H8cUwvNFk9A?e=BXVKAO)
 
