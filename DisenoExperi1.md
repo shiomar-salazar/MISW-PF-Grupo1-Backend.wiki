@@ -3,19 +3,40 @@
 ### Titulo del Experimiento: Alta disponibilidad de los Servicios de Alerta/Notificaciones
 
 ### Proposito del Experimento
-
+Con este experimento se espera poder comprobar que las siguientes tácticas de aquitectura:
+* **Táctica Priorización de Eventos** como forma de aumentar la disponibilidad y asegurar que las notificaciones mas importantes (las de alertas) sean atendidas primero.
+* **Táctica Reintentos de Eventos** como forma de garantizar que en caso de fallas en el servicio de Notificaciones los eventos que no fueron atendidos de manera exitosa puedan ser procesados de nuevo y la notificacion no se pierda.
+* **Táctica Procesamiento Asíncrono** para el manejo de eventos y de esta forma evitar la saturacion del sistema en general esperando que las multiples notificaciones de baja prioridad se procesen.
 
 ### Resultados Esperados:
 
+Con el experimento se espera poder comprobar los siguientes comportamientos:
+- El establecimiento de parametros base necesarios para la **configuracion de eventos priorizados** en la cola de mensajes Pub/Sub del proveedor GCP, que nos permita hacer una diferenciacion entre notificaciones de alerta y notificaciones masivas generales.
+- Establecer los parametros de **reintentos minimos necesarios** para asegurar que se cumpla con los niveles de 99.99% de disponibilidad esperados por los usarios finales.
+- Confirmar que con el uso de **Procesamiento Asincrono** con el uso de GCP Pub/Sub, es posible alcanzar los niveles de 99.99% de disponibilidad esperados por los usarios finales.
 
 ### Recursos Requeridos:
+Como elementos de Software necesitaremos:
+
+- Minikube: Sistema para correr clusters de Kubernetes de manera Local.
+- Python
+- Docker
+- JMeter
 
 
 ### Elementos de Arquitectura Involucrados
 
 
 ### Esfuerzo Estimado
+Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbuidos en las siguientes actividades:
 
+Creación de los microservicios Mockup para el Gestor de Notificaciones.
+Creación de los microservicios Mockup para el Gestor de Entrenamientos.
+Creación de los microservicios Mockup para el Gestor de Servicios.
+Configuracion de Cola de Mensajes Pub/Sub en Cloud GCP.
+Creacion de la Configuracion DockerFiles como pre-requisito de los Kubernetes.
+Creacion de la Configuracion de Kubernetes para el despliegue del experimento.
+Creacion de los parametros de Prueba en JMeter para la comprobacion de Hipotesis.
 
 ### Hipotesis de Diseño
 | Punto de Sensibilidad | Historia de Arquitectura asociada | Nivel de Incentidumbre |
