@@ -1,8 +1,8 @@
 ## HU-B-07
 | ID          | HU-B-07 |
 |-------------|------|
-| Nombre      | Alerta Accidente |
-| Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad de enviar alertas cuando el sistema detecte una situacion de riesgo para un usuario que se encuentre en una sesión de entrenamiento o ejercicio **Para** que el usuario se detenga inmediatamente |
+| Nombre      | Generar Alerta/Notificacion Backend |
+| Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad de enviar alertas cuando el sistema detecte una situacion de riesgo para un usuario que se encuentre en una sesión de entrenamiento o envio de notificaciones de manera masiva **Para** que el usuario se detenga inmediatamente y pueda recibir asistencia. |
 | Puntos      | 3 |
 |Criterios de aceptación |  |
 | |  |
