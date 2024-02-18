@@ -17,7 +17,6 @@ Adicional a esto, con el fin de identificar las diferentes tácticas de arquitec
 
 * **Táctica Monitor** para de la detección de fallas y favorecer la **Disponibilidad**.
 * **Táctica Ping – Echo** para de la detección de fallas y favorecer la **Disponibilidad**.
-* **Táctica Reconfiguración** para la preparación/reparación de fallas y favorecer la **Disponibilidad**.
 * **Táctica Balanceo de Carga** para la distribución de carga y favorecer **Disponibilidad** y **Latencia**.
 * **Táctica Procesamiento Asíncrono** para el manejo de eventos y favorecer la **Disponibilidad**.
 * **Táctica Publicación/Suscripción** para el manejo de eventos y favorecer la **Disponibilidad**.
