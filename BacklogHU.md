@@ -27,7 +27,7 @@
 | [HU-B-04](HU-B-04) | Crear Plan de Entrenamiento Backend | 2 |
 | [HU-B-05](HU-B-05) | Registro de Sesion Deportiva Backend| 2 |
 | [HU-B-06](HU-B-06) | Agendar Servicio Backend            | 2 |
-| [HU-B-07](HU-B-07) | Generar Alerta/Notificacion Movil   | 3 |
+| [HU-B-07](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9007) | Generar Alerta/Notificacion Movil   | 3 |
 | [HU-B-08](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9008) | Resultados de Entrenamiento Backend | 2 |
 | [HU-B-09](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9009) | Listado de Sugerencias Backend      | 2 |
 | [HU-B-10](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9010) | Crear Plan de Alimentacion Backend  | 2 |
