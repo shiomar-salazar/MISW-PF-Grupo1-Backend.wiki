@@ -23,7 +23,7 @@ La funcion que tiene cada una de estas capas se pueden separa fisicamente, corri
 * **Reducir acoplamiento:** Los componentes son disenados para que la dependencia con otros componentes sea minima o nula. A menor acoplamiento es mas probable que un cambio no afecte a otros componentes.
 
 ### Patrones Utilizados
-* **Alta cohesion (patron GRASP):** Se busca que las operaciones que provee un objeto esten altamente relacionadas entre si. Se favorece la facilidad de mantenimiento del software, su reutilizacion y el bajo acoplamiento. Por ejemplo los componentes gestor CuentaUsuario gestor Eventos, gestor PlanNutricional y gestor PlanEntrenamiento cada uno tiene una responsabilidad clara y bien definida, de forma que no dependen de otros componentes, aunque envian y reciben mensajes para interactuar.
+* **Alta cohesion (patron GRASP):** Se busca que las operaciones que provee un objeto esten altamente relacionadas entre si. Se favorece la facilidad de mantenimiento del software, su reutilizacion y el bajo acoplamiento. Por ejemplo los componentes gestor Usuarios, gestor PlanNutricional y gestor Entrenamiento cada uno tiene una responsabilidad clara y bien definida, de forma que no dependen de otros componentes.
 
 * **Bajo acoplamiento (patron GRASP):** Se busca minimizar la dependencia entre objetos para facilitar el mantenimiento, reuso y eficiencia de los objetos. Por ejemplo los componentes gestor CuentaUsuario, gestor Eventos, gestor PlanNutricional y gestor PlanEntrenamiento se comunican por mensajes, lo que los hace bajamente acoplados y mas facil de reemplazar y modificar sin afectar a otros componentes. De igual forma sucede con el componente Sistema Notificaciones quien interactua con el resto de componentes a traves de mensajes.
 
