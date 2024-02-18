@@ -21,6 +21,7 @@ Como elementos de Software necesitaremos:
 - Python
 - Docker
 - JMeter
+
 Como elementos de Cloud Computing necesitamos:
 * Consola de comandos de GCP.
 * Servicio de Cola de Mensajes Pub/Sub ofrecida por GCP.
