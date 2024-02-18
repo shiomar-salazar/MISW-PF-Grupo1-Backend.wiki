@@ -1,8 +1,8 @@
 ## HU-W-07
 | ID          | HU-W-07 |
 |-------------|------|
-| Nombre      | Alerta de Accidente |
-| Descripción | **Como** Usuario de SportApp **quiero** poder generar una alerta de accidente **Para** obtener una guia y ayuda especializada ante alguna calamidad generada en mi rutina de entrenamiento |
+| Nombre      | Generar Alerta/Notificacion Web |
+| Descripción | **Como** Usuario de SportApp **quiero** poder generar una alerta o una notificacion masiva **Para** obtener una guia y ayuda especializada ante alguna calamidad generada en mi rutina de entrenamiento |
 | Puntos      | 3 |
 |Criterios de aceptación | |
 | |  |
