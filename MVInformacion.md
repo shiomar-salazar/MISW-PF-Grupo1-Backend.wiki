@@ -3,7 +3,7 @@
 ### Modelo Flujo De Datos E Información
 El modelo presentado permite visualizar de forma global los flujos de información que harán parte de nuestro sistema según el alcance definido con base a las diferentes Historias de usuario detalladas y priorizadas de nuestro backlog [Backlog de Historias de Usuario](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/BacklogHU).
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/1847e64d-d6c6-43ee-beb6-425cd8d89330)
+![GlobalDataFlowDiagram_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/4ac9af54-369c-46c0-b17f-0b212f7e1c7a)
 
 [Enlace para Imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/Eeo-jxEsvdtJvnL5-9S8jDsBEzkxj6BfFyJaBHbZrq606A?e=vpdmcV)
 
@@ -11,7 +11,7 @@ El modelo presentado permite visualizar de forma global los flujos de informaci�
 
 Adicional a esto, con el fin de identificar las diferentes tácticas de arquitectura y patrones de diseño seleccionados para dar respuesta a los ASR’s que guiaran los experimentos del proyecto [ASR escogidos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/ASR_S4y5), nos enfocaremos en el flujo especifico en el que un usuario de la Aplicación Móvil de Sport App hace el registro de eventos deportivos y registro de Alarmas de Accidente, y el sistema se encarga de la propagación de las notificaciones a los diferentes interesados.
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/4fe602c2-da21-42c1-bf4f-11634375f121)
+![SpecificDataFlowDiagram_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/49fd9921-3eb8-4129-8da7-30aead1c8649)
 
 ### Tácticas Utilizadas
 
