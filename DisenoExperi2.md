@@ -38,7 +38,7 @@ Como elementos de Software necesitaremos:
             <td rowspan="2">Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos 1000 nuevos usuarios concurrentes con un tiempo de respuesta menor a 3 segundos por cada peticion.</td>
         </tr>
         <tr>
-            <td>Micreoservicio de Gestor de Uusarios</td>
+            <td>Micreoservicio de Gestor de Usarios</td>
         </tr>
     </tbody>
 </table>
