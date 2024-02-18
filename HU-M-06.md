@@ -1,8 +1,8 @@
 ## HU-M-06
 | ID          | HU-M-06 |
 |-------------|------|
-| Nombre      | Alerta Accidente Movil |
-| Descripción | **Como** Usuario de SportApp **quiero** ser capaz generar una alerta de accidente desde la aplicación móvil en caso de sufrir algún percance durante mis actividades deportivas **Para** poder recibir un asistencia oportuna y garantizar mi seguridad |
+| Nombre      | Generar Alerta/Notificacion Movil |
+| Descripción | **Como** Usuario de SportApp **quiero** ser capaz generar una alerta de accidente desde la aplicación móvil o enviar una notificacion de forma masiva en caso de sufrir algún percance durante mis actividades deportivas **Para** poder recibir un asistencia oportuna. |
 | Puntos      | 5 |
 |Criterios de aceptación | |
 | |  |
