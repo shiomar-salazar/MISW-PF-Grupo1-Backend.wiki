@@ -30,14 +30,13 @@ Como elementos de Cloud Computing necesitamos:
 
 ### Esfuerzo Estimado
 Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbuidos en las siguientes actividades:
-
-Creación de los microservicios Mockup para el Gestor de Notificaciones.
-Creación de los microservicios Mockup para el Gestor de Entrenamientos.
-Creación de los microservicios Mockup para el Gestor de Servicios.
-Configuracion de Cola de Mensajes Pub/Sub en Cloud GCP.
-Creacion de la Configuracion DockerFiles como pre-requisito de los Kubernetes.
-Creacion de la Configuracion de Kubernetes para el despliegue del experimento.
-Creacion de los parametros de Prueba en JMeter para la comprobacion de Hipotesis.
+* Creación de los microservicios Mockup para el Gestor de Notificaciones.
+* Creación de los microservicios Mockup para el Gestor de Entrenamientos.
+* Creación de los microservicios Mockup para el Gestor de Servicios.
+* Configuracion de Cola de Mensajes Pub/Sub en Cloud GCP.
+* Creacion de la Configuracion DockerFiles como pre-requisito de los Kubernetes.
+* Creacion de la Configuracion de Kubernetes para el despliegue del experimento.
+* Creacion de los parametros de Prueba en JMeter para la comprobacion de Hipotesis.
 
 ### Hipotesis de Diseño
 | Punto de Sensibilidad | Historia de Arquitectura asociada | Nivel de Incentidumbre |
