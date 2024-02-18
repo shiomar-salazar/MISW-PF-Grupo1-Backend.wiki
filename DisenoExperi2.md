@@ -14,8 +14,8 @@ Pero mas alla de la comprobacion de las tácticas antes mecionadas, queremos:
 
 ### Resultados Esperados:
 Con el experimento se espera poder comprobar los siguientes comportamientos:
-* El establecimiento de parametros base en temas de instancias de escalamiento Horizontal que nos sirvan como punto de partida al momento del desarrollo del proyecto final nos ayude reducir el riesgo, la incertidumbre y el consumo de recursos .
-* Determinar si es necesaria la aplicacion de nuevas tacticas dado el efecto negativo de la táctica de Retiro de la Operacion antes la indisponibilidad del servico de registro de usuarios.
+* El establecimiento de parametros base en temas de instancias de **Escalamiento Horizontal** que nos sirvan como punto de partida al momento del desarrollo del proyecto final nos ayude reducir el riesgo, la incertidumbre y el consumo de recursos .
+* Determinar si es necesaria la aplicacion de nuevas tacticas dado el efecto negativo de la **Táctica de Retiro de la Operacion** ante la indisponibilidad del servico de registro de usuarios.
 
 ### Recursos Requeridos:
 Como elementos de Software necesitaremos:
