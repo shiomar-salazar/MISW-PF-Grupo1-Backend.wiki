@@ -23,12 +23,12 @@ La funcion que tiene cada una de estas capas se pueden separa fisicamente, corri
 * **Reducir acoplamiento:** Los componentes son disenados para que la dependencia con otros componentes sea minima o nula. A menor acoplamiento es mas probable que un cambio no afecte a otros componentes.
 
 ### Patrones Utilizados
-* **Alta cohesion (patron GRASP):** Se busca que las operaciones que provee un objeto esten altamente relacionadas entre si. Se favorece la facilidad de mantenimiento del software, su reutilizacion y el bajo acoplamiento. Por ejemplo los componentes gestor Usuarios, gestor PlanNutricional y gestor Entrenamiento cada uno tiene una responsabilidad clara y bien definida, de forma que no dependen de otros componentes.
+* **Alta cohesion (patron GRASP):** Se busca que las operaciones que provee un objeto esten altamente relacionadas entre si. Se favorece la facilidad de mantenimiento del software, su reutilizacion y el bajo acoplamiento. Por ejemplo los componentes gestor PlanNutricional y gestor Entrenamiento cada uno tiene una responsabilidad clara y bien definida, de forma que no dependen de otros componentes.
 
 * **Bajo acoplamiento (patron GRASP):** Se busca minimizar la dependencia entre objetos para facilitar el mantenimiento, reuso y eficiencia de los objetos. Por ejemplo el componente gestor Notificaciones se comunican por mensajes con el resto de los componentes, lo que lo hace bajamente acoplado y mas facil de reemplazar y modificar sin afectar a otros componentes.
 
 * **Unica responsabilidad (patron SOLID):** Cada componente tiene una responsabilidad sobre solo una parte de la funcionalidad provista por el software. Por ejemplo el componente Sistema Notificaciones es el unico objeto encargado de enviar notificaciones al usuario. Actua como un centro de recibo y despacho de mensajes que otros objetos generan y que requieren ser enviados a los clientes. 
 
-* **API Gateway:** Este patrón utiliza un componente (API Gateway) que proporciona un punto de entrada único para acceso a los componentes de la logica de negocio, actuando como un proxy inverso, enrutando solicitudes de clientes a servicios.
- 
+* **Fachada (patron GOF):** Este patrón utiliza el componente API Gateway que proporciona un punto de entrada único para acceso a los componentes de la logica de negocio, actuando como un proxy inverso, enrutando solicitudes de clientes a servicios.
+
 
