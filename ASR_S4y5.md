@@ -1,4 +1,4 @@
->Dado a u error en la semana 3 en donde se creo un ASR con alta prioridad sobre la funcionalidad de monitoreo de sesiones de entrenamiento, el cual no corresponde a las funcionalidades escogidas del proyecto, se realizo un cambio al ASR de prioridad 1 que se puede ver en la siguiente tabla.
+>Dado a un error en la semana 3 en donde se creo un ASR con alta prioridad sobre la funcionalidad de monitoreo de sesiones de entrenamiento, el cual no corresponde a las funcionalidades escogidas del proyecto, se realizo un cambio al ASR de prioridad 1 que se puede ver en la siguiente tabla.
 
 >De momento no se actualiza el listado general de ASR's esperando la confirmacion del tutor sobre el manejo de este error.
 
