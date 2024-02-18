@@ -26,6 +26,8 @@
 Estilo de Arquitectura de Microservicios
 
 ### Análisis del estilo seleccionado
+| Atributos de calidad favorecidos | Atributos de calidad desfavorecidos |
+|----------------------------------|-------------------------------------|
 | Capacidad de procesamiento autónomo e independiente. | Complejidad en el desarrollo, pruebas y puesta en producción es más complicada. |
 | Se pueden trabajar tecnologías heterogéneas para su desarrollo. | Consistencia eventual de los datos. |
 | Facilidad al implementar escalamiento y reinicio de servicios fallidos. | Complejidad Operacional. |
