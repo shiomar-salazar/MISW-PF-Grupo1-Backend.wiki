@@ -1,0 +1,21 @@
+# Videos de Evidencia por Semana 
+
+### Semana 1
+https://uniandes.voicethread.com/share/26104933/
+
+### Semana 2
+https://uniandes.voicethread.com/share/26451554/
+
+### Semana 3
+https://uniandes.voicethread.com/share/26784335/
+
+### Semana 4
+https://uniandes.voicethread.com/share/27040755/
+
+### Semana 5
+
+### Semana 6
+
+### Semana 7
+
+### Semana 8
