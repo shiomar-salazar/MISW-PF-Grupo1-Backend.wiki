@@ -12,18 +12,18 @@ En la siguiente imagen podemos ver la relacion entre los elementos mostrados en 
 
 | Elemento | Tencologia | Razonamiento |
 |----------|------------|--------------|
-| Framework de Desarrollo Web | Angular |  |
-| Framework de Desarrollo Movil | Android + Kotlin |  |
-| Microservicios | Python / Pods / Kubernetes |  |
-| Contenerizacion | Docker |  |
-| Administrador de Contenedores| Kubernetes |  |
-| Balanceadores de Carga | GCP Cloud Load Balanacer |  |
-| Balanceadores de Carga | Ingress-Load Balancer |  |
-| Almacenamiento de Datos | GCP Cloud Storage |  |
-| Bases de Datos | GCP Cloud SQL | |
-| Cola de Mensajes | GCP Cloud Pub/Sub |  |
-| Serverless Cloud FaaS | GCP Cloud Functions | |  
-| Proveedor PaaS | Googel Cloud Platform |  |
+| Framework de Desarrollo Web | Angular | Se utilizara este Framework de desarrollo ya que el equipo tiene experiencia y el desarrollo es compatible con los entregables y las demas herramientas |
+| Framework de Desarrollo Movil | Android + Kotlin | Se utilizara este Framework de desarrollo ya que el equipo tiene experiencia y existe extensa documentacion tanto oficial como por parte de la comunidad. |
+| Microservicios | Python / Pods / Kubernetes | Se utilizara estea forma de trabajar ya que el equipo tiene experiencia y el desarrollo se facilitaria con las herramientas del proveedor de nube. |
+| Contenerizacion | Docker | Se utilizara esta plataforma ya que el equipo tiene experiencia y permite tanto despliegues locales como en la nube. |
+| Administrador de Contenedores| Kubernetes | Se utilizara esta plataforma ya que el equipo tiene experiencia y permite tanto despliegues locales como en la nube. |
+| Balanceadores de Carga | GCP Cloud Load Balanacer | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
+| Balanceadores de Carga | Ingress-Load Balancer | Se utilizara esta funcionalidad dentro de la plataforma de Kubernetes ya que nos permite cumplir con algunas consideraciones de Arquitectura pero tambien por su extensa documentacion. |
+| Almacenamiento de Datos | GCP Cloud Storage | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
+| Bases de Datos | GCP Cloud SQL | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
+| Cola de Mensajes | GCP Cloud Pub/Sub | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
+| Serverless Cloud FaaS | GCP Cloud Functions | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |  
+| Proveedor PaaS | Googel Cloud Platform | Se selecciono este proveedor de Nube porque el equipo lo ha utilizado previamente y es que nos ofrece mejores capacidades en la capa gratuita. |
 
 
 ### Estilo Utilizado
