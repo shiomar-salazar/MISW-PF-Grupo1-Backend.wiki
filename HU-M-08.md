@@ -24,3 +24,4 @@
 - [ ] Integración de la interfaz de usuario con el servicio backend (API) de reporte de sugerencias de eventos deportivos cercanos a una ubicación geográfica.
 - [ ] Creación de pruebas unitarias y pruebas de extremo a extremo (E2E) para garantizar el correcto comportamiento y la calidad de la funcionalidad.
 ***
+#### MockUp de Interfaz Grafica
