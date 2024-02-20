@@ -3,12 +3,16 @@
 ## Modelo de Despliegue
 El modelo presentado solo representa la vista y los elementos necesarios para entender las tacticas y los tradeoff seleccionados para los [ASR escogidos](ASR_S4y5), los modelos mas generales se encuentran en la seccion de [Vision de Arquitectura](VisionArq)
 
-![Despliegue_S4](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/59016cbf-98ce-432a-af7c-7c99d5cb2e09)
+![Despliegue_S4](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/4a5c89c6-8927-4806-a3a7-40885fad0568)
 
 [Enlace para Imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EQbFLx9oFZlMi8Csr6M8L0EBuYm6PxoYvh8H8cUwvNFk9A?e=BXVKAO)
 
 ## Modelo de Dependiencia Tecnologica
+En la siguiente imagen podemos ver la relacion entre los elementos mostrados en los diagramas y las soluciones tecnologicas que se van a utilizar:
 
+| Elemento | Tencologia | Razonamiento |
+|----------|------------|--------------|
+|  |  |  |
 
 
 ### Estilo Utilizado
