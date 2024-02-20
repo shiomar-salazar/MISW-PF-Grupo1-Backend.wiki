@@ -83,6 +83,7 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
 |---------------------------------------------------|-------------|
 |  |  |
+|  |  |
 
 ### Listado de componentes (Microservicios) involucrados en el experimento
 
