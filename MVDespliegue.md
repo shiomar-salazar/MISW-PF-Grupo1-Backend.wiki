@@ -20,10 +20,11 @@ En la siguiente imagen podemos ver la relacion entre los elementos mostrados en 
 | Balanceadores de Carga | GCP Cloud Load Balanacer | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
 | Balanceadores de Carga | Ingress-Load Balancer | Se utilizara esta funcionalidad dentro de la plataforma de Kubernetes ya que nos permite cumplir con algunas consideraciones de Arquitectura pero tambien por su extensa documentacion. |
 | Almacenamiento de Datos | GCP Cloud Storage | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
-| Bases de Datos | GCP Cloud SQL | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
+| Bases de Datos | GCP Cloud SQL + PostgresSQL | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
 | Cola de Mensajes | GCP Cloud Pub/Sub | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
 | Serverless Cloud FaaS | GCP Cloud Functions | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |  
 | Proveedor PaaS | Googel Cloud Platform | Se selecciono este proveedor de Nube porque el equipo lo ha utilizado previamente y es que nos ofrece mejores capacidades en la capa gratuita. |
+| Plataforma de Envio de Correos | Gmail | Se selecciono este proveedor de Nube porque el equipo lo ha utilizado previamente y existen amplios ejemplos y toturiales al respecto. |
 
 
 ### Estilo Utilizado
