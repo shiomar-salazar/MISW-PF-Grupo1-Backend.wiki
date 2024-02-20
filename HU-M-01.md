@@ -24,4 +24,5 @@
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma movil. (Horas: 2)
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo. (Horas: 3)
 ***
+#### MockUp de Interfaz Grafica
 
