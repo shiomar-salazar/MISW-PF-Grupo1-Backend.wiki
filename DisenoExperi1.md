@@ -82,8 +82,9 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 ### Tácticas de Arquitectura
 | Tácticas de Arquitectura asociadas al experimento | Descripción |
 |---------------------------------------------------|-------------|
-|  |  |
-|  |  |
+| Táctica Procesamiento Asíncrono | Cuando alguno de los clientes de la cola de mensajeria Pub/Sub (Microservicios de Gestor de Servicios o Entrenamientos) desee enviar una notificacion se pondra en la cola para que estos puedan seguir atendiendo otras peticiones de los usuarios, mientras el Gestor de Notificaciones puede tomar las peticiones de notificacion de la cola segun su capacidad y atenderlas sin bloquear a los clientes antes mencionados.  |
+| Táctica Publicación/Suscripción | Este patron se refiere a la forma de funcionar de la cola de Mensajes Pub/Sub, en donde los clientes de la cola (Microservicios de Gestor de Servicios o Entrenamientos) publican sus mensajes de notificacion a la cola, mientras que el consumidor de la cola (Microservicio de Gestor de Notificaciones) se subscribe para recibir  |
+| Táctica Priorización de Eventos | Con esta táctica se espera hacer una distincion entre las notificaciones de Alerta y Masivas, para que las primeras sean atendidas con alta prioridad (dada la importancia de las mismas) y asegurar que en caso de perdida o indisponibilidad las de mas alta prioridad siempre sean atendidas. |
 
 ### Listado de componentes (Microservicios) involucrados en el experimento
 
@@ -99,7 +100,10 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 
 | Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
 |----------|------------------------------------------|---------------------|
-| |  |  |
+| Enviar_notificacion | Este conector debe recibir las peticiones desde los clientes para que la cola de mensaje las pueda guardar y ponerlas a disposicion de los consumidores. | Rest-API |
+| Enviar_email | Este es el conector de debe utilizar los consumidores de la cola, para obtener el evento encolado mas prioritario y mas antiguo para que se procese primero. | Rest-API |
+| noti_alerta | Este conector sera el encargado de recibir las peticiones de los usarios para que el Microservicio de Gestor de Entrenamiento puedo enviar una notificacion de Alerta con los datos correspondientes a la cola de mensajes. | Rest-API |
+| noti_masiva | Este conector sera el encargado de recibir las peticiones de los usarios para que el Microservicio de Gestor de Servicios puedo enviar una notificacion de Alerta con los datos correspondientes a la cola de mensajes. | Rest-API |
 
 ### Tecnología asociada con el experimento
 | Tecnología asociada con el experimento | Descripcion |
