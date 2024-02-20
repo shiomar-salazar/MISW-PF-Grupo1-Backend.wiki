@@ -53,8 +53,10 @@ Como elementos de Software necesitaremos:
 </table>
 
 ### Esfuerzo Estimado
-Se estiman 15 horas de esfuerzo para la ejecucion de este experimento distrinbuidos en las siguientes actividades:
+Se estiman 18 horas de esfuerzo para la ejecucion de este experimento distrinbuidos en las siguientes actividades:
 * Creación de los microservicios Mockup para el Gestor de Usuarios.
+* Creación de los microservicios Mockup para el Gestor de Entrenamientos.
+* Creación de los microservicios Mockup para el Gestor Plan Nutricional.
 * Creacion de la Configuracion DockerFiles como pre-requisito de los Kubernetes.
 * Creacion de la Configuracion de Kubernetes para el despliegue del experimento.
 * Creacion de los parametros de Prueba en JMeter para la comprobacion de Hipotesis.
@@ -85,7 +87,7 @@ Se estiman 15 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |---------------|-------------------------------------|---------------------|
 | Microservicio de Gestor de Usuarios | Este microservicios se encargara de recibir las peticiones de registro de nuevos usuarios, realizar las validaciones de la informacion ingresada y persistirlos en base de datos, completando de esta manera el proceso de registro de un nuevo usuario. | Python / Flask / Docker |
-| Microservicio de Gestor de Plan Nutiricional| Este microservicios se encargara proveer un plan nutricional basico para que los usuarios tengan como referencia al registrarse en la plataforma. | Python / Flask / Docker |
+| Microservicio de Gestor de Plan Nutiricional | Este microservicios se encargara proveer un plan nutricional basico para que los usuarios tengan como referencia al registrarse en la plataforma. | Python / Flask / Docker |
 | Microservicio de Gestor de Entrenamientos| Este microservicios se encargara proveer un plan de entrenamiento basico para que los usuarios tengan como referencia al registrarse en la plataforma. | Python / Flask / Docker |
 | Ingress Load Balancer | Este componente se encargara de monitoreal el estado de salud de los microservicios y aplicar las reglas de escalamiento horizontal establecidad, de igual forma ayudara a rediriguir el trafico de las peticiones hacia los microservicios pertinentes. | Kuberentes |
 
@@ -93,11 +95,9 @@ Se estiman 15 horas de esfuerzo para la ejecucion de este experimento distrinbui
 
 | Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
 |----------|------------------------------------------|---------------------|
-| crear_usuario |  | Rest-API |
-| consultar_entrenamiento |  | Rest-API |
-| consultar_aliemntacion|  | Rest-API |
-
-
+| crear_usuario | Este conector va a recibir la informacion de registro de los usuarios, y los recibira el Gestor de Usuarios para poder crear su perfil, con los datos validos. | Rest-API |
+| consultar_entrenamiento | Este conector va a servir para regresar al Gestor de Usarios un plan de Entrenamiento basico segun los datos enviados. | Rest-API |
+| consultar_alimentacion| Este conector va a servir para regresar al Gestor de Usarios un plan de nutricional segun los datos enviados. | Rest-API |
 
 ### Tecnología asociada con el experimento
 | Tecnología asociada con el experimento | Descripcion |
@@ -116,13 +116,11 @@ Se estiman 15 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Integrante | Actividad | Esfuerzo Asociado |
 |------------|-----------|-------------------|
 |  | Creacion de Microservicio de Gestor de Usuarios| 3 horas |
+|  | Creacion de Microservicio de Gestor de Entrenamientos | 1.5 horas |
+|  | Creacion de Microservicio de Gestor Plan Nutricional | 1.5 horas |
 |  | Creacion Configuracion DockerFile | 1.5 horas |
 |  | Creacion Configuracion de Kubernetes| 1.5 horas |
 |  | Preparacion de Ambiente de Prueba | 2 horas |
 |  | Creacion de Set de Pruebas | 2 horas |
 |  | Ejecucion de Pruebas | 2 horas |
 |  | Analisis de Datos | 3 horas |
-
-
-
-
