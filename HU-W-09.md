@@ -24,4 +24,4 @@
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma web.
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
 ***
-#### MockUp de Interfaz Grafica#### MockUp de Interfaz Grafica#### MockUp de Interfaz Grafica
+#### MockUp de Interfaz Grafica
