@@ -27,7 +27,26 @@ Como elementos de Cloud Computing necesitamos:
 * Servicio de Cola de Mensajes Pub/Sub ofrecida por GCP.
 
 ### Elementos de Arquitectura Involucrados
-
+<table>
+    <thead>
+        <tr>
+            <th>Elementos de Arquitectura</th>
+            <th>Punto de Sensibilidad</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Ingress Load Balancer</td>
+            <td rowspan="3">Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos 1000 nuevos usuarios concurrentes con un tiempo de respuesta menor a 3 segundos por cada peticion.</td>
+        </tr>
+        <tr>
+            <td>Microservicio de Gestor de Usarios</td>
+        </tr>
+        <tr>
+            <td>Configuracion de Servicio de Gestor de Usarios</td>
+        </tr>
+    </tbody>
+</table>
 
 ### Esfuerzo Estimado
 Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbuidos en las siguientes actividades:
@@ -45,7 +64,7 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Garantizar que el sistema pueda procesar al menos 99.99% de las peticiones de alerta y notificaciones que realizan las plataformas web y movil, de al menos 1000 usuarios de manera concurrente.   | **Como** Usuario de SportApp, **cuando** haga uso de la funcionalidad de Alerta de Emergencia **dado que** el sistema opera normalmente, **quiero** que dicha alerta llegue por correo a mi contacto de emergencia previamente regsitrado **para** que yo pueda recibir asistencia de forma oportuna. **Esto debe suceder** el 99.99% de las veces. | Media |
 
 ### Estilos de Arquitectura asociados al experimento
-Estilo de Arquitectura de Microservicios
+**Estilo de Arquitectura de Microservicios**, si bien en el proyecto final se tienen dos estilos planteados (N Niveles y Microservicios) para los experimientos nos enfocaremos en el uso de Arquitectura de Microservicos, esto se debe a que en la experimentacion solo se tendran funcionalidades parciales, en donde el estilo N Niveles no aporta al cumplimiento de los objetivos planteados.
 
 ### Análisis del estilo seleccionado
 | Atributos de calidad favorecidos | Atributos de calidad desfavorecidos |
