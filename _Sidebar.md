@@ -37,8 +37,8 @@ MISW4501-2024-11-Grupo 1
 * ### [Hisotrias de Usuario Detalladas](BacklogHU)
 * ### [MockUp de Navegacion - Web](Mockup_Web)
 * ### [MockUp de Navegacion - Movil](Mockup_Movil)
-* ### [Resultados Experimento 1](Resultados-Exp1)
-* ### [Resultados Experimento 2](Resultados-Exp2)
+* ### [Resultados Experimento #1](Resultados-Exp1)
+* ### [Resultados Experimento #2](Resultados-Exp2)
 
 -------------
 ## Entregables de la Semana 8
