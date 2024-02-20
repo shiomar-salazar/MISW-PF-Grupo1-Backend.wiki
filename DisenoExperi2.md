@@ -35,13 +35,19 @@ Como elementos de Software necesitaremos:
     <tbody>
         <tr>
             <td>Ingress Load Balancer</td>
-            <td rowspan="3">Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos 1000 nuevos usuarios concurrentes con un tiempo de respuesta menor a 3 segundos por cada peticion.</td>
+            <td rowspan="5">Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos 1000 nuevos usuarios concurrentes con un tiempo de respuesta menor a 3 segundos por cada peticion.</td>
         </tr>
         <tr>
             <td>Microservicio de Gestor de Usarios</td>
         </tr>
         <tr>
             <td>Configuracion de Servicio de Gestor de Usarios</td>
+        </tr>
+        <tr>
+            <td>Configuracion de Servicio de Gestor de Entrenamientos </td>
+        </tr>
+        <tr>
+            <td>Configuracion de Servicio de Gestor Plan Nutricional</td>
         </tr>
     </tbody>
 </table>
@@ -79,13 +85,19 @@ Se estiman 15 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |---------------|-------------------------------------|---------------------|
 | Microservicio de Gestor de Usuarios | Este microservicios se encargara de recibir las peticiones de registro de nuevos usuarios, realizar las validaciones de la informacion ingresada y persistirlos en base de datos, completando de esta manera el proceso de registro de un nuevo usuario. | Python / Flask / Docker |
+| Microservicio de Gestor de Plan Nutiricional| Este microservicios se encargara proveer un plan nutricional basico para que los usuarios tengan como referencia al registrarse en la plataforma. | Python / Flask / Docker |
+| Microservicio de Gestor de Entrenamientos| Este microservicios se encargara proveer un plan de entrenamiento basico para que los usuarios tengan como referencia al registrarse en la plataforma. | Python / Flask / Docker |
 | Ingress Load Balancer | Este componente se encargara de monitoreal el estado de salud de los microservicios y aplicar las reglas de escalamiento horizontal establecidad, de igual forma ayudara a rediriguir el trafico de las peticiones hacia los microservicios pertinentes. | Kuberentes |
 
 ### Listado de conectores  involucrados en el experimento
 
 | Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
 |----------|------------------------------------------|---------------------|
-| |  |  |
+| crear_usuario |  | Rest-API |
+| consultar_entrenamiento |  | Rest-API |
+| consultar_aliemntacion|  | Rest-API |
+
+
 
 ### Tecnología asociada con el experimento
 | Tecnología asociada con el experimento | Descripcion |
