@@ -25,3 +25,5 @@
 - Configurar el pipeline de CI/CD
 - Probar el pipeline de CI/CD
 *** 
+#### MockUp de Interfaz Grafica
+> Dado a este es un servicio de Infraestructura de soporte al desarrollo que no esta en contacto con el usuario no posee una interfaz de usuario, por esta razon la seccion esta vacia.
