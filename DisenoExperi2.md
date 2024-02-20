@@ -59,7 +59,7 @@ Se estiman 15 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Garantizar que el sistema pueda procesar las peticiones de registro de usuario de al menos 1000 nuevos usuarios concurrentes con un tiempo de respuesta menor a 3 segundos por cada peticion. | Como usuario, cuando envíe el formulario para registrarme en la aplicación dado que el sistema opera normalmente, quiero obtener una notificación de que la operación fue exitosa y también la clasificación en el grupo de riesgo y recomendación de los planes para iniciar un entrenamiento adecuado, basado en mis características fisiológicas, historial deportivo y lugar de residencia. Esto debe suceder en menos de 3 segundos. | Media |
 
 ### Estilos de Arquitectura asociados al experimento
-Estilo de Arquitectura de Microservicios
+**Estilo de Arquitectura de Microservicios**, si bien en el proyecto final se tienen dos estilos planteados (N Niveles y Microservicios) para los experimientos nos enfocaremos en el uso de Arquitectura de Microservicos, esto se debe a que en la experimentacion solo se tendran funcionalidades parciales, en donde el estilo N Niveles no aporta al cumplimiento de los objetivos planteados.
 
 ### Análisis (Atributos de calidad que favorece y desfavorece)
 | Atributos de calidad favorecidos | Atributos de calidad desfavorecidos |
@@ -95,7 +95,7 @@ Estilo de Arquitectura de Microservicios
 | Bases de datos | SQLite |
 | Herramientas para ejecución de pruebas | JMeter |
 | Herramientas de análisis | Excel |
-| Librerías | nginx |
+| Librerías | Nginx |
 | Frameworks de desarrollo | Flask |
 
 
