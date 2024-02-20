@@ -12,7 +12,18 @@ En la siguiente imagen podemos ver la relacion entre los elementos mostrados en 
 
 | Elemento | Tencologia | Razonamiento |
 |----------|------------|--------------|
-|  |  |  |
+| Framework de Desarrollo Web | Angular |  |
+| Framework de Desarrollo Movil | Android + Kotlin |  |
+| Microservicios | Python / Pods / Kubernetes |  |
+| Contenerizacion | Docker |  |
+| Administrador de Contenedores| Kubernetes |  |
+| Balanceadores de Carga | GCP Cloud Load Balanacer |  |
+| Balanceadores de Carga | Ingress-Load Balancer |  |
+| Almacenamiento de Datos | GCP Cloud Storage |  |
+| Bases de Datos | GCP Cloud SQL | |
+| Cola de Mensajes | GCP Cloud Pub/Sub |  |
+| Serverless Cloud FaaS | GCP Cloud Functions | |  
+| Proveedor PaaS | Googel Cloud Platform |  |
 
 
 ### Estilo Utilizado
