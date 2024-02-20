@@ -9,7 +9,7 @@ El modelo presentado solo representa la vista y los elementos necesarios para en
 
 
 ### Tácticas Utilizadas
-* Uso de diferentes Zonas de disponibilidad para la prevencias de fallas de hardware y favorecer la **Disponibilidad**.
+* Táctica de Replicacion con el uso de diferentes Zonas de disponibilidad para la prevencias de fallas de hardware y favorecer la **Disponibilidad**.
 * Táctica de Retiro de la Operacion para el manejo de fallas y favorecer la **Disponibilidad**.
 * Táctica de Manejo de Excepciones para el Enmascaramiento de errores y favorecer la **Disponibilidad**.
 * Táctica de Escalamiento Horizontal para manejar los recursos y favorecer la **Latencia** (Desempeño).
