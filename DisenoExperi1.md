@@ -37,13 +37,19 @@ Como elementos de Cloud Computing necesitamos:
     <tbody>
         <tr>
             <td>Ingress Load Balancer</td>
-            <td rowspan="3">Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos 1000 nuevos usuarios concurrentes con un tiempo de respuesta menor a 3 segundos por cada peticion.</td>
+            <td rowspan="5">Garantizar que el sistema puede procesar las notificaciones enviadas de forma simulataneas de hasta 1000 usuarios, con una disponibilidad de 99.99% y dandole prioridad a las Notificaciones de Alarma.</td>
         </tr>
         <tr>
-            <td>Microservicio de Gestor de Usarios</td>
+            <td>Microservicio de Gestor de Notificaciones</td>
         </tr>
         <tr>
-            <td>Configuracion de Servicio de Gestor de Usarios</td>
+            <td>Microservicio de Gestor de Servicios</td>
+        </tr>
+        <tr>
+            <td>Microservicio de Gestor de Entrenamientos</td>
+        </tr>
+        <tr>
+            <td>Configuracion de GCP Pub/Sub</td>
         </tr>
     </tbody>
 </table>
@@ -82,11 +88,11 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |---------------|-------------------------------------|---------------------|
-| Microservicio de Gestor de Notificaciones |  | Python / Flask / Docker |
-| Microservicio de Gestor de Entrenamiento |  | Python / Flask / Docker |
-| Microservicio de Gestor de Servcios|  | Python / Flask / Docker |
-| Ingress Load Balancer |  | Kuberentes |
-| Configuraciones de Cola GCP Pub/Sub |  | Consola de GCP |
+| Microservicio de Gestor de Notificaciones | Este Microservicio se encargara de obtener las Notificaciones (ya sean de alertas o masivas) de la cola de mensajes priorizados y enviar el correo de notificacion correspondiente | Python / Flask / Docker |
+| Microservicio de Gestor de Entrenamiento | Este microservicios tendra la responsabilidad de atender las peticiones de notificaciones de alerta de los usuarios y ponerlas en la cola de mensajes con la prioridad mas alta. | Python / Flask / Docker |
+| Microservicio de Gestor de Servcios| Este microservicios tendra la responsabilidad de atender las peticiones de notificaciones masivas de los proveedores de servicios y eventos deportivos y ponerlas en la cola de mensajes con la prioridad normal. | Python / Flask / Docker |
+| Ingress Load Balancer | Este componente se encarga de enrutar las peticiones desde el cliente de pruebas para que los microservicios antes descritos puedan cumplir sus funciones | Kuberentes |
+| Configuraciones de Cola GCP Pub/Sub | En esta cola de mensaje se espera concentrar todas las notificaciones (ya sean de alertas o masivas) para que el Microservicio de Notificaciones pueda procesarlas de forma priorizada. | Consola de GCP |
 
 ### Listado de conectores  involucrados en el experimento
 
@@ -97,14 +103,30 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 ### Tecnología asociada con el experimento
 | Tecnología asociada con el experimento | Descripcion |
 |----------------------------------------|-------------|
-|  |  |
+| Lenguajes  de programación | Python |
+| Plataforma de despliegue | Docker y Kubernetes |
+| Bases de datos | SQLite |
+| Herramientas para ejecución de pruebas | JMeter |
+| Herramientas de análisis | Excel |
+| Librerías | Nginx |
+| Frameworks de desarrollo | Flask |
+| Proveedor de Nube | Google Cloud Platform |
 
 
 ### Distribución de actividades por integrante
 
 | Integrante | Actividad | Esfuerzo Asociado |
 |------------|-----------|-------------------|
-|  |  |  |
+|  | Creacion de Microservicio de Gestor de Servicios| 2 horas |
+|  | Creacion de Microservicio de Gestor de Notificaciones | 3 horas |
+|  | Creacion de Microservicio de Gestor de Entrenamientos | 2 horas |
+|  | Configuracion de GCP Pub/Sub  | 3 horas |
+|  | Creacion Configuracion DockerFile | 1 horas |
+|  | Creacion Configuracion de Kubernetes| 1 horas |
+|  | Preparacion de Ambiente de Prueba | 1 hora |
+|  | Creacion de Set de Pruebas | 2 horas |
+|  | Ejecucion de Pruebas | 2 horas |
+|  | Analisis de Datos | 3 horas |
 
 
 
