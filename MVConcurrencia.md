@@ -15,14 +15,14 @@ El modelo presentado solo representa la vista de concurrencia y los elementos ne
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/afb3c86d-c70d-4265-83eb-c31c1c7298ea)
 
 
-[Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/Efxm3IqnEhhIk-IPHMXVPtUBoqs4AW7WKPfb8b0rjNBV7Q?e=M1Kl4F)
+[Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EXcaGOxyXq5DuXq9RTiuHmMBlAAChN_hkWWqlTqv205_Dg?e=nSSqjY)
 
 #### Vista de Concurrencia
 
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/db54313b-dca5-4ff7-aa01-c37ba0d5f16d)
 
 
-[Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EdBDtmk3HC9DkYpVLWfbvq4BXmkIgjerbfnOSZvEkD7Mpw?e=DqV4YV)
+[Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/Eb4BLU7dCjZLuFpKjGF9DekBqh6-5oG9FP4YbbOR4oiVeg?e=DMlNxP)
 
 ### Tácticas y patrones Utilizados
 
