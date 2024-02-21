@@ -3,20 +3,20 @@
 ### Modelo Flujo De Datos E Información
 El modelo presentado permite visualizar de forma global los flujos de información que harán parte de nuestro sistema según el alcance definido con base a las diferentes Historias de usuario detalladas y priorizadas de nuestro backlog [Backlog de Historias de Usuario](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/BacklogHU).
 
-![GlobalDataFlowDiagram_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/4ac9af54-369c-46c0-b17f-0b212f7e1c7a)
+![DataFlowDiagramLevel1_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/432b742d-f1b2-4092-a544-24fed7023cc6)
 
-[Enlace para Imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/Eeo-jxEsvdtJvnL5-9S8jDsBEzkxj6BfFyJaBHbZrq606A?e=vpdmcV)
+[Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:u:/g/personal/s_salazarc_uniandes_edu_co/EUN6Rk83nhJBigPG5Cy1OhMBTKgEPjiomyjGouSVHeVJIw?e=gfn597)
 
 #### Flujo seleccionado
 
-Adicional a esto, con el fin de identificar las diferentes tácticas de arquitectura y patrones de diseño seleccionados para dar respuesta a los ASR’s que guiaran los experimentos del proyecto [ASR escogidos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/ASR_S4y5), nos enfocaremos en el flujo especifico en el que un usuario de la Aplicación Móvil de Sport App hace el registro de eventos deportivos y registro de Alarmas de Accidente, y el sistema se encarga de la propagación de las notificaciones a los diferentes interesados.
+Adicional a esto, con el fin de identificar las diferentes tácticas de arquitectura y patrones de diseño seleccionados para dar respuesta a los ASR’s que guiaran los experimentos del proyecto [ASR escogidos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/ASR_S4y5), nos enfocaremos en el flujo especifico en el que un usuario de la Aplicación Web/Móvil de Sport App hace el registro de eventos deportivos y registro de Alarmas de accidente, y el sistema se encarga de la propagación de las notificaciones a los diferentes interesados con base a la prioridad de cada una.
 
-![SpecificDataFlowDiagram_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/bccf7063-2381-48bf-86e0-15322b6154ee)
+![DataFlowDiagramLevel2_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/cd10bbd1-3aec-489f-8668-0d576335cf56)
+
+[Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:u:/g/personal/s_salazarc_uniandes_edu_co/ERMC6wrG_KdOtp1iggE0qpgBE6CYeR462EQlKG0WaN31nw?e=lUvE1v)
 
 ### Tácticas Utilizadas
 
-* **Táctica Monitor** para de la detección de fallas y favorecer la **Disponibilidad**.
-* **Táctica Ping – Echo** para de la detección de fallas y favorecer la **Disponibilidad**.
 * **Táctica Balanceo de Carga** para la distribución de carga y favorecer **Disponibilidad** y **Latencia**.
 * **Táctica Procesamiento Asíncrono** para el manejo de eventos y favorecer la **Disponibilidad**.
 * **Táctica Publicación/Suscripción** para el manejo de eventos y favorecer la **Disponibilidad**.
@@ -27,18 +27,16 @@ Adicional a esto, con el fin de identificar las diferentes tácticas de arquitec
 ### Patrones Utilizados
 
 * **Bajo acoplamiento:** El flujo de envio de notificaciones permite un acoplamiento mínimo entre los diferentes componentes, ya que implementa procesamiento asíncrono a través del uso de colas de mensajería.  
-* **Alta cohesión y Principio de Responsabilidad Única:** Cada componente del sistema se encarga de suministrar funcionalidades que están asociadas entre sí y hacen parte de un mismo objetivo, es decir tienen una única razón para cambiar. Por ejemplo, el componente Gestor Servicios expone las funcionalidades asociadas con la gestión de eventos deportivos nomas, como lo es el registro y envio de eventos deportivos; si se llegase a necesitar otro tipo de funcionalidad asociada con eventos deportivos es en este componente que se agregaría.
-* **Patrón Fachada y Principio de Abierto/Cerrado:** Como se puede visualizar en el diagrama, la implementación del API Gateway ofrece un único punto de entrada a las diferentes funcionalidades del sistema y si se desease extender o agregar nuevas funcionalidades, no habría afectación ya que las funcionalidades existentes seguirían siendo las mismas (sus firmas no cambian).
-* **Singleton:** Este patrón de diseño se puede visualizar en los diferentes componentes del sistema, como los son Gestor Servicios, Gestor Entrenamientos, Gestor Notificaciones, etc. Ya que, aunque existen varias réplicas de cada uno, solo hay una instancia de este ejecutándose en un solo Pod. Esto se puede detallar mejor en el Diagrama de Despliegue.
-* **Mediador:** Este patrón de diseño está muy de la mano con las tácticas de procesamiento asíncrono y el patrón de Bajo acoplamiento (descritos anteriormente), ya que permite centralizar las comunicaciones entre componentes en un sistema sin la necesidad de que estos se interactúen directamente, lo que permite un mayor desacoplamiento de componentes y simplificación la comunicación entre estos.
+* **Alta cohesión y Principio de Responsabilidad Única:** Cada entidad del sistema se encarga de suministrar funcionalidades que están asociadas entre sí y hacen parte de un mismo objetivo, es decir tienen una única razón para cambiar. Por ejemplo, la entidad Servicios expone las funcionalidades asociadas con la gestión de eventos deportivos, como lo es el registro y envio de eventos deportivos; si se llegase a necesitar otro tipo de funcionalidad asociada con eventos deportivos es en este componente que se agregaría.
+* **Patrón Fachada y Principio de Abierto/Cerrado:** Como se puede visualizar en el diagrama, la implementación del Balanceador de carga ofrece un único punto de entrada a las diferentes funcionalidades del sistema y si se desease extender o agregar nuevas funcionalidades, no habría afectación ya que las funcionalidades existentes seguirían siendo las mismas (sus firmas no cambian).
+* **Singleton:** Este patrón de diseño se puede visualizar en las diferentes entidades del sistema, como los son Servicios, Entrenamientos, Notificaciones, etc. Ya que, aunque existen puedan existir varias réplicas de cada uno (esto se puede apreciar mejor en el Diagrama de Despliegue [Modelo de despliegue](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/MVDespliegue)), solo hay una instancia de este ejecutándose en un solo Pod. Esto se puede detallar mejor en el Diagrama de Despliegue.
+* **Mediador:** Este patrón de diseño está muy de la mano con las tácticas de procesamiento asíncrono y el patrón de bajo acoplamiento (descritos anteriormente), ya que permite centralizar las comunicaciones entre entidades del sistema a través del uso de componentes itermedios como los es la plataforma de mensajeria, evitando así que estas interactúen directamente, lo que permite un mayor desacoplamiento y simplifica la comunicación entre.
 
 
 ## Razonamiento sobre Principales decisiones de Diseño
 
 | Decision de Diseño | Razonamiento |
 |--------------------|--------------|
-| Monitor | El componente API Gateway incorpora un componente Monitor el cual se encarga de validar constantemente el estado de los servicios, lo que permite identificar de forma oportuna que componente está fallando y darle el tratamiento correspondiente. |
-| Ping – Echo | Esta táctica es implementada por el componente Monitor el cual envía mensajes de ping a las diferentes instancias de servicios y espera una respuesta (echo) para verificar que se encuentren arriba y respondiendo. |
 | Balanceo de carga | Esta táctica depende de la implementación de la táctica de Escalamiento horizontal, ya que el balanceador de carga distribuirá equitativamente la carga entre las múltiples réplicas de componentes de servicio para evitar cuellos de botella, garantizando así una alta disponibilidad y baja latencia. |
 | Procesamiento asíncrono | Como se puede observar en la comunicación de los componentes Gestor Servicios y Gestor Entrenamientos se realizarán operaciones de manera asíncrona, esto con la finalidad para liberar recursos y permitir que otros procesos continúen sin generar un bloqueo en el sistema. |
 | Publicación/Suscripción | Esta táctica hace parte del Procesamiento asíncrono pero detalla un poco más el proceso. Como se puede observar en la comunicación de los componentes Gestor Servicios y Gestor Entrenamientos (publicadores) publican eventos a una cola de mensajería de Notificaciones. El componente Gestor Notificaciones (suscriptor) se registra para recibir los eventos que lleguen a la cola de mensajería y realiza el procesamiento correspondiente. |
