@@ -1,7 +1,7 @@
 # Vista Funcional
 
 ### Modelo
-![Diagrama Funcional_C C drawio](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/2febee71-51dc-425c-8876-c64afc31c014)
+![Diagrama Funcional_C C drawio](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/d446b38a-6d24-437b-8494-f11c487202b5)
 
 ## Razonamiento sobre Principales decisiones de Diseño
 
