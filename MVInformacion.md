@@ -11,7 +11,7 @@ El modelo presentado permite visualizar de forma global los flujos de informaci�
 
 Adicional a esto, con el fin de identificar las diferentes tácticas de arquitectura y patrones de diseño seleccionados para dar respuesta a los ASR’s que guiaran los experimentos del proyecto [ASR escogidos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/ASR_S4y5), nos enfocaremos en el flujo especifico en el que un usuario de la Aplicación Web/Móvil de Sport App hace el registro de eventos deportivos y registro de Alarmas de accidente, y el sistema se encarga de la propagación de las notificaciones a los diferentes interesados con base a la prioridad de cada una.
 
-![DataFlowDiagramLevel2_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/cd10bbd1-3aec-489f-8668-0d576335cf56)
+![DataFlowDiagramLevel2_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/bea0e74e-41db-43bb-baf4-4ab5d595d4a8)
 
 [Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EXteYoKvfwNPpjylJN06bbcBA7cRVHhPK7j2QmLuMJLhzw?e=SfSmPD)
 
