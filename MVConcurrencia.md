@@ -19,8 +19,7 @@ El modelo presentado solo representa la vista de concurrencia y los elementos ne
 
 #### Vista de Concurrencia
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/8f2a29f6-2a6a-4d15-ab7f-1468536ed2b7)
-
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/db54313b-dca5-4ff7-aa01-c37ba0d5f16d)
 
 
 [Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EdBDtmk3HC9DkYpVLWfbvq4BXmkIgjerbfnOSZvEkD7Mpw?e=DqV4YV)
