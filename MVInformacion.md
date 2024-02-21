@@ -5,7 +5,7 @@ El modelo presentado permite visualizar de forma global los flujos de informaci�
 
 ![DataFlowDiagramLevel1_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/432b742d-f1b2-4092-a544-24fed7023cc6)
 
-[Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:u:/g/personal/s_salazarc_uniandes_edu_co/EUN6Rk83nhJBigPG5Cy1OhMBTKgEPjiomyjGouSVHeVJIw?e=gfn597)
+[Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EYQ1FIp6nqxNqkCk8onjGxoBQtka7OT-PuSuGodp1pPp7Q?e=pXgnkT)
 
 #### Flujo seleccionado
 
@@ -13,7 +13,7 @@ Adicional a esto, con el fin de identificar las diferentes tácticas de arquitec
 
 ![DataFlowDiagramLevel2_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/cd10bbd1-3aec-489f-8668-0d576335cf56)
 
-[Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:u:/g/personal/s_salazarc_uniandes_edu_co/ERMC6wrG_KdOtp1iggE0qpgBE6CYeR462EQlKG0WaN31nw?e=lUvE1v)
+[Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EXteYoKvfwNPpjylJN06bbcBA7cRVHhPK7j2QmLuMJLhzw?e=SfSmPD)
 
 ### Tácticas Utilizadas
 
@@ -22,7 +22,6 @@ Adicional a esto, con el fin de identificar las diferentes tácticas de arquitec
 * **Táctica Publicación/Suscripción** para el manejo de eventos y favorecer la **Disponibilidad**.
 * **Táctica Priorización de Eventos** para el manejo de eventos y favorecer la **Disponibilidad**.
 * **Táctica Reintentos de Eventos** para el manejo de errores/tolerancia a fallos y favorecer la **Disponibilidad**.
-
 
 ### Patrones Utilizados
 
