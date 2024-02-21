@@ -6,18 +6,21 @@ El modelo presentado solo representa la vista de concurrencia y los elementos ne
 
 #### Escenario de Concurrencia
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/431c1815-2149-44f9-84ee-1ea301276f63)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/27ae7bcc-b811-49c3-bdc0-27fc80422d84)
+
 
 
 #### Vista General del Proceso
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/3577c704-c7a3-4e53-996d-b73510fa80cb)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/afb3c86d-c70d-4265-83eb-c31c1c7298ea)
+
 
 [Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/Efxm3IqnEhhIk-IPHMXVPtUBoqs4AW7WKPfb8b0rjNBV7Q?e=M1Kl4F)
 
 #### Vista de Concurrencia
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/e802e7f5-0460-4d92-86e3-6d6d2d300251)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/8f2a29f6-2a6a-4d15-ab7f-1468536ed2b7)
+
 
 
 [Enlace Imagen Ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EdBDtmk3HC9DkYpVLWfbvq4BXmkIgjerbfnOSZvEkD7Mpw?e=DqV4YV)
