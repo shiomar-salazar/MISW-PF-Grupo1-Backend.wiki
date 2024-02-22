@@ -15,6 +15,12 @@ Adicional a esto, con el fin de identificar las diferentes tácticas de arquitec
 
 [Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EXteYoKvfwNPpjylJN06bbcBA7cRVHhPK7j2QmLuMJLhzw?e=SfSmPD)
 
+### Estilo Utilizado
+
+El estilo seleccionado para esta vista es el de Microservicios, y esto se puede evidenciar ya que cada de entidad con múltiples instancias representa un Microservicio totalmente independiente, altamente cohesivo, con una única responsabilidad bien definida y que dependiendo de la necesidad puede escalar horizontalmente con la finalidad de satisfacer la demanda de recursos necesaria en un momento determinado. 
+
+Adicional a lo anterior, aplicando tácticas de procesamiento asíncrono como lo es el uso de una plataforma de mensajería, se puede lograr un bajo acoplamiento entre entidades del sistema, lo que permite una alta disponibilidad, escalabilidad y flexibilidad, que son algunas de las características más representativas de la arquitectura de microservicios, sin dejar a un lado la mantenibilidad y la evolución del sistema sin afectar a las entidades existentes. 
+
 ### Tácticas Utilizadas
 
 * **Táctica Balanceo de Carga** para la distribución de carga y favorecer **Disponibilidad** y **Latencia**.
