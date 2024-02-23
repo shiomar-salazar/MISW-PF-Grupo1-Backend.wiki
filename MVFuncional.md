@@ -4,6 +4,10 @@
 ![Diagrama Funcional_C C drawio](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/64f6b40e-58d1-4ed4-b22f-f8bf61820ae2)
 [Enlace para ver mejor el diagrama](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/ETkT8tObBplBidJAATXjk6oBCY0uZ9yOvMn-Dw6s3WMntQ?email=jm.carrillo%40uniandes.edu.co&e=aUgpTc)
 
+### Subarquitecturas
+
+![Diagrama Funcional_C C_subarquitecturas drawio](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/02f80336-f30e-4445-a07d-59c65ffd5bdc)
+
 ## Razonamiento sobre Principales decisiones de Diseño
 
 ### Estilo Utilizado
