@@ -6,7 +6,7 @@
 
 ### Subarquitecturas
 ![Diagrama Funcional_C C_subarquitecturas drawio](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/6d5e9ad8-ddef-413c-9678-c2acbc1638bc)
-
+[Enlace para ver mejor el diagrama](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/ESgDVmlJG_FMoFjmtlCgyZMBQ2bsaHFXX3l4zdPMqSUPAg?email=jm.carrillo%40uniandes.edu.co&e=K09Bvx)
 
 ## Razonamiento sobre Principales decisiones de Diseño
 
