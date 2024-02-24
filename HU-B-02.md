@@ -4,7 +4,7 @@
 | Nombre      | Registro de Usuario Backend |
 | Descripción | **Como** adminsitrador de SportApp **quiero** que la aplicacion pueda recibir los datos validados para el registro de usuario **Para** que el sistema puedo guardar su cuenta y quede como usuario registrado y poder hacer uso de las funcionalidades como deportista o prestador de servicios. |
 | Puntos      | 2 |
-|Criterios de aceptación |El servicio debe recibir un nombre de usuario previamente validado desde la capa de interfaz grafica. |
+|Criterios de aceptación | El servicio debe recibir un nombre de usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir la contraseña de usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el nombre completo del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el correo del usuario previamente validado desde la capa de interfaz grafica. |
