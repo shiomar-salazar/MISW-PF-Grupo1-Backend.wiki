@@ -6,6 +6,7 @@
 | Puntos      | 2 |
 |Criterios de aceptación | El servicio solo debe estar disponible para los usuarios tipo Cliente |
 | | El servicio debe recibir el ID del usuario previamente validado desde la capa de interfaz grafica.  |
+| | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el ID del evento deseado previamente validado desde la capa de interfaz grafica. |
 | | En caso de que la peticion venga sin el token de Autorizacion JWT, el servicio debe responder con un HTTP Codigo 401. |
 | | En caso de que la peticion venga de un usuario tipo Proveedor el servicio debe responder con un HTTP Codigo 406. |
