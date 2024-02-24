@@ -2,7 +2,7 @@
 | ID          | HU-B-08 |
 |-------------|------|
 | Nombre      | Resultados de Entrenamiento |
-| Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad de generar los resultados cuando un usuario termine una sesión de entrenamiento o ejercicio **Para** que el usuario pueda hacer un seguimiento de su rendimiento y evolucion de su estado fisico |
+| Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad de capturar los resultados cuando un usuario termine una sesión de entrenamiento **Para** que el usuario pueda hacer un seguimiento de su rendimiento y evolucion de su estado fisico |
 | Puntos      | 2 |
 |Criterios de aceptación | El servicio solo debe estar disponible para los usuarios tipo Cliente |
 | | El servicio debe recibir el ID del usuario previamente validado desde la capa de interfaz grafica. |
