@@ -6,7 +6,6 @@
 | Puntos      | 2 |
 |Criterios de aceptación |  |
 | | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
-
 | |  |
 | |  |
 | |  |
