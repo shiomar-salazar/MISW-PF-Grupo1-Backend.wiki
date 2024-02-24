@@ -5,7 +5,7 @@
 | Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion pueda recibir los datos de un plan de entrenamiento **Para** que estos sean actualizados en el perfil de usuarios y se vea el plan a cumplir. |
 | Puntos      | 2 |
 |Criterios de aceptación | El servicio solo debe estar disponible para los usuarios tipo Cliente |
-| | El servicio debe recibir el nombre del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el ID del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el tipo de entrenamiento que el usuario desee ejercitarse previamente validados desde la capa de interfaz grafica. (Ciclismo o Atletismo ) |
 | | El servicio debe recibir los dias del plan de entrenamiento que usuario desee ejercitarse previamente validados desde la capa de interfaz grafica. |
