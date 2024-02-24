@@ -2,17 +2,18 @@
 | ID          | HU-B-05 |
 |-------------|------|
 | Nombre      | Servicio de Consultas Backend |
-| Descripción |  |
+| Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad orquestas diferentes consultas entre los servicios de la paltaforma **Para** poder tener la informacion mas actualziada cuando se alimente el Dashboard de los Clientes. |
 | Puntos      | 2 |
-|Criterios de aceptación |  |
+|Criterios de aceptación | El servicio debe recibir el ID del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
-| |  |
-| |  |
-| |  |
-| |  |
 | | En caso de que la peticion venga sin el token de Autorizacion JWT, el servicio debe responder con un HTTP Codigo 401. |
 | | En caso de que la Informacion recibida este incompleta, el servicio debe responder con un HTTP Codigo 400. |
 | | En caso de que la autenticacion sea correcta, el servicio debe responder con un HTTP Codigo 200. |
+| | En caso de que la autenticacion sea correcta, el servicio debe resegresar los planes de alimentacion del usuario. |
+| | En caso de que la autenticacion sea correcta, el servicio debe resegresar los planes de entrenamiento del usuario. |
+| | En caso de que la autenticacion sea correcta, el servicio debe resegresar los resultados de alimentacion del usuario. |
+| | En caso de que la autenticacion sea correcta, el servicio debe resegresar los resultados de entrenamientos del usuario. |
+| | En caso de que la autenticacion sea correcta, el servicio debe resegresar los datos de los servicios registrados del usuario. |
 | | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
