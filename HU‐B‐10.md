@@ -4,21 +4,15 @@
 | Nombre      | Crear Plan de Alimentacion |
 | Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad de crear un plan de alimentacion para los usuarios **Para** que los usuarios tengan una alimentacion sana y acorde con el plan disenado por un entrenador.|
 | Puntos      | 2 |
-|Criterios de aceptación |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|Criterios de aceptación | El servicio solo debe estar disponible para los usuarios tipo Cliente |
+| | El servicio debe recibir el ID del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir la cantidad de calorias que el usuario desee consumir cada dia previamente validadas desde la capa de interfaz grafica. |
+| | El servicio debe recibir la cantidad de agua que el usuario desee consumir cada dia previamente validadas desde la capa de interfaz grafica. |
+| | En caso de que la Informacion recibida este incompleta, el servicio debe responder con un HTTP Codigo 400. |
+| | En caso de que la autenticacion sea correcta, el servicio debe responder con un HTTP Codigo 200. |
+| | En caso de que la Operacion sea exitosa, el servicio debe regresar una lista de IDs de la dias de aliemtnacion creados. |
+| | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
 - Creacion del servicio crear plan de alimentacion.
