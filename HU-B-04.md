@@ -4,7 +4,10 @@
 | Nombre      | Crear Plan de Entrenamiento Backend |
 | Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion pueda recibir los datos de un plan de entrenamiento **Para** que estos sean actualizados en el perfil de usuarios y se vea el plan a cumplir. |
 | Puntos      | 2 |
-|Criterios de aceptación | |
+|Criterios de aceptación | El servicio solo debe estar disponible para los usuarios tipo Cliente |
+| | El servicio debe recibir el nombre del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir los dias del plan de entrenamiento que usuario desee previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el los dias del plan de entrenamiento que usuario desee previamente validado desde la capa de interfaz grafica. |
 | |  |
 | |  |
 | |  |
@@ -12,12 +15,11 @@
 | |  |
 | |  |
 | |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+| | En caso de que la peticion venga sin el token de Autorizacion JWT debe responder con un HTTP Codigo 401. |
+| | En caso de que la peticion venga de un usuario tipo Proveedor el servicio debe responder con un HTTP Codigo 406. |
+| | En caso de que la Informacion recibida este incompleta el servicio debe responder con un HTTP Codigo 400. |
+| | En caso de que la autenticacion sea correcta el servicio debe responder con un HTTP Codigo 200. |
+| | De manera transitoria y hasta que esta Historia de Usuario este terminada el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
 - [ ] Creacion del serivicio de creacion de plan de entrenamiento.
