@@ -22,7 +22,7 @@
 | [HU-W-08](HU-W-08) | Resultados de Entrenamiento Web     | 3 |
 | [HU-W-09](HU-W-09) | Listado de Sugerencias Web          | 2 |
 | [HU-W-10](HU-W-10) | Crear Plan de Alimentacion Web      | 3 |
-| [HU-W-11](HU‐B‐11) | Resultados de Alimentacion Web      | 2 |
+| [HU-W-11](HU‐W‐11) | Resultados de Alimentacion Web      | 2 |
 | [HU-B-01](HU-B-01) | Inicio de Sesion Backend            | 2 |
 | [HU-B-02](HU-B-02) | Registro de Usuario Backend         | 2 |
 | [HU-B-03](HU-B-03) | Registro de Servicio Backend        | 2 |
