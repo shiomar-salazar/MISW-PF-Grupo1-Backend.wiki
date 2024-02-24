@@ -31,7 +31,7 @@
 | [HU-B-08](HU‐B‐08) | Resultados de Entrenamiento Backend | 2 |
 | [HU-B-09](HU‐B‐09) | Listado de Sugerencias Backend      | 2 |
 | [HU-B-10](HU‐B‐10) | Crear Plan de Alimentacion Backend  | 2 |
-| [HU-B-10](HU‐B‐11) | Resultados  de Alimentacion Backend | 2 |
+| [HU-B-11](HU‐B‐11) | Resultados  de Alimentacion Backend | 2 |
 | [HU-D-01](HU‐D‐01) | Pipeline de CI/CD Movil             | 5 |
 | [HU-D-02](HU‐D‐02) | Pipeline de CI/CD Web               | 5 |
 | | **Total** | **90** |
