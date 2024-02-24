@@ -15,9 +15,9 @@
 | | El servicio debe recibir el correo del contacto de emergencia del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el numero de dias que el usuario hace ejercicio previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el numero de comidas que el usuario hace en un dia previamente validado desde la capa de interfaz grafica. |
-| | En caso de que la Informacion recibida este incompleta el servicio debe responder con un HTTP Codigo 400. |
-| | En caso de que la Operacion sea exitosa el servicio debe responder con un HTTP Codigo 200. |
-| | De manera transitoria y hasta que esta Historia de Usuario este terminada el servicio debe responder HTTP Codigo 501. |
+| | En caso de que la Informacion recibida este incompleta, el servicio debe responder con un HTTP Codigo 400. |
+| | En caso de que la Operacion sea exitosa, el servicio debe responder con un HTTP Codigo 200. |
+| | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
 - [ ] Creacion del serivicio de Registro de Usario.
