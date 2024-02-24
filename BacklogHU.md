@@ -25,12 +25,12 @@
 | [HU-B-02](HU-B-02) | Registro de Usuario Backend         | 2 |
 | [HU-B-03](HU-B-03) | Registro de Servicio Backend        | 2 |
 | [HU-B-04](HU-B-04) | Crear Plan de Entrenamiento Backend | 2 |
-| [HU-B-05](HU-B-05) | Registro de Sesion Deportiva Backend| 2 |
+| [HU-B-05](HU-B-05) | Servicio de Consultas Backend       | 2 |
 | [HU-B-06](HU-B-06) | Agendar Servicio Backend            | 2 |
 | [HU-B-07](HU‐B‐07) | Generar Alerta/Notificacion Movil   | 3 |
-| [HU-B-08](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9008) | Resultados de Entrenamiento Backend | 2 |
-| [HU-B-09](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9009) | Listado de Sugerencias Backend      | 2 |
-| [HU-B-10](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90B%E2%80%9010) | Crear Plan de Alimentacion Backend  | 2 |
+| [HU-B-08](HU‐B‐08) | Resultados de Entrenamiento Backend | 2 |
+| [HU-B-09](HU‐B‐09) | Listado de Sugerencias Backend      | 2 |
+| [HU-B-10](HU‐B‐10) | Crear Plan de Alimentacion Backend  | 2 |
 | [HU-D-01](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90D%E2%80%9001) | Pipeline de CI/CD Movil             | 5 |
 | [HU-D-02](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/HU%E2%80%90D%E2%80%9002) | Pipeline de CI/CD Web               | 5 |
 | | **Total** | **88** |
