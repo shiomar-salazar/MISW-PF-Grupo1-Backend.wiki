@@ -15,7 +15,7 @@
 | | En caso de que la peticion venga sin el token de Autorizacion JWT debe responder con un HTTP Codigo 401. |
 | | En caso de que la peticion venga de un usuario tipo Cliente el servicio debe responder con un HTTP Codigo 406. |
 | | En caso de que la Informacion recibida este incompleta el servicio debe responder con un HTTP Codigo 400. |
-| | En caso de que la autenticacion sea correcta el servicio debe responder con un HTTP Codigo 200. |
+| | En caso de que la Operacion sea exitosa el servicio debe responder con un HTTP Codigo 200. |
 | | De manera transitoria y hasta que esta Historia de Usuario este terminada el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
