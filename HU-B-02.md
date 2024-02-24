@@ -4,20 +4,20 @@
 | Nombre      | Registro de Usuario Backend |
 | Descripción | **Como** adminsitrador de SportApp **quiero** que la aplicacion pueda recibir los datos validados para el registro de usuario **Para** que el sistema puedo guardar su cuenta y quede como usuario registrado y poder hacer uso de las funcionalidades como deportista o prestador de servicios. |
 | Puntos      | 2 |
-|Criterios de aceptación | |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|Criterios de aceptación |El servicio debe recibir un nombre de usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir la contraseña de usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el nombre completo del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el correo del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el sexo del usuario previamente validado desde la capa de interfaz grafica (Masculino, Femenino, No especifico). |
+| | El servicio debe recibir el tipo de usuario previamente validado desde la capa de interfaz grafica (Cliente o Proveedor). |
+| | El servicio debe recibir la ubicacion geografica del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el nombre del contacto de emergencia del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el correo del contacto de emergencia del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el numero de dias que el usuario hace ejercicio previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el numero de comidas que el usuario hace en un dia previamente validado desde la capa de interfaz grafica. |
+| | En caso de que la Informacion recibida este incompleta el servicio debe responder con un HTTP Codigo 400. |
+| | En caso de que la autenticacion sea correcta el servicio debe responder con un HTTP Codigo 200. |
+| | De manera transitoria y hasta que esta Historia de Usuario este terminada el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
 - [ ] Creacion del serivicio de Registro de Usario.
