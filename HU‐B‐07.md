@@ -5,6 +5,7 @@
 | Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad de enviar alertas cuando el sistema detecte una situacion de riesgo para un usuario que se encuentre en una sesión de entrenamiento o envio de notificaciones de manera masiva **Para** que el usuario se detenga inmediatamente y pueda recibir asistencia. |
 | Puntos      | 3 |
 |Criterios de aceptación | El servicio debe recibir el ID del usuario o el ID del evento previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir la informacion de posicion geografica previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir un texto predefino previamente validado desde la capa de interfaz grafica. |
 | | En caso de que la peticion venga sin el token de Autorizacion JWT, el servicio debe responder con un HTTP Codigo 401. |
