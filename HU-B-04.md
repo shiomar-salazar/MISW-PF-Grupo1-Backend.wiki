@@ -6,8 +6,10 @@
 | Puntos      | 2 |
 |Criterios de aceptación | El servicio solo debe estar disponible para los usuarios tipo Cliente |
 | | El servicio debe recibir el nombre del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir los dias del plan de entrenamiento que usuario desee ejercitarse previamente validados desde la capa de interfaz grafica. |
 | | El servicio debe recibir las distancias que el usuario desee entrenar cada dia previamente validadas desde la capa de interfaz grafica. |
+| | El servicio debe recibir el numero de semanas el usuario desee entrenar previamente validadas desde la capa de interfaz grafica. |
 | | En caso de que la peticion venga sin el token de Autorizacion JWT debe responder con un HTTP Codigo 401. |
 | | En caso de que la peticion venga de un usuario tipo Proveedor el servicio debe responder con un HTTP Codigo 406. |
 | | En caso de que la Informacion recibida este incompleta el servicio debe responder con un HTTP Codigo 400. |
