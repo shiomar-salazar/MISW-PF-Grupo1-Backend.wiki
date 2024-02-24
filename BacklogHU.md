@@ -11,6 +11,7 @@
 | [HU-M-07](HU-M-07) | Resultados de Entrenamiento Movil   | 3 |
 | [HU-M-08](HU-M-08) | Listado de Sugerencias Movil        | 2 |
 | [HU-M-09](HU-M-09) | Crear Plan de Alimentacion Movil    | 3 |
+| [HU-M-11](HU‐M‐10) | Resultados de Alimentacion Movil    | 2 |
 | [HU-W-01](HU-W-01) | Inicio de Sesion Web                | 3 |
 | [HU-W-02](HU-W-02) | Registro de Usuario Web             | 3 |
 | [HU-W-03](HU-W-03) | Registro de Servicio Web            | 3 |
@@ -21,6 +22,7 @@
 | [HU-W-08](HU-W-08) | Resultados de Entrenamiento Web     | 3 |
 | [HU-W-09](HU-W-09) | Listado de Sugerencias Web          | 2 |
 | [HU-W-10](HU-W-10) | Crear Plan de Alimentacion Web      | 3 |
+| [HU-W-11](HU‐B‐11) | Resultados de Alimentacion Web      | 2 |
 | [HU-B-01](HU-B-01) | Inicio de Sesion Backend            | 2 |
 | [HU-B-02](HU-B-02) | Registro de Usuario Backend         | 2 |
 | [HU-B-03](HU-B-03) | Registro de Servicio Backend        | 2 |
@@ -34,4 +36,4 @@
 | [HU-B-11](HU‐B‐11) | Resultados  de Alimentacion Backend | 2 |
 | [HU-D-01](HU‐D‐01) | Pipeline de CI/CD Movil             | 5 |
 | [HU-D-02](HU‐D‐02) | Pipeline de CI/CD Web               | 5 |
-| | **Total** | **90** |
+| | **Total** | **94** |
