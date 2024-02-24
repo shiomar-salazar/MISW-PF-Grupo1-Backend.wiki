@@ -5,6 +5,8 @@
 | Descripción | **Como** Administrador de SportApp **quiero** que la aplicacion tenga la capacidad de enviar sugerencias o recomendaciones de rutas o eventos programados **Para** que los usuarios conozcan las opciones más apropiadas cuando quieran realizar sus entrenamientos a campo abierto |
 | Puntos      | 2 |
 |Criterios de aceptación |  |
+| | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
+
 | |  |
 | |  |
 | |  |
