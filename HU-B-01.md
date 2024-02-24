@@ -6,11 +6,11 @@
 | Puntos      | 2 |
 |Criterios de aceptación | El servicio debe recibir un nombre de usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir una contraseña previamente validado desde la capa de interfaz grafica. |
-| | En caso de que la Informacion recibida este incompleta el servicio debe responder con un HTTP Codigo 400. |
-| | En caso de que la autenticacion sea correcta el servicio debe responder con un HTTP Codigo 200. |
+| | En caso de que la Informacion recibida este incompleta, el servicio debe responder con un HTTP Codigo 400. |
+| | En caso de que la Operacion sea exitosa, el servicio debe responder con un HTTP Codigo 200. |
 | | En caso de que la autenticacion sea correcta el servicio debe regresar un token de autorizacion JWT.  |
-| | En caso de que la Informacion sea equivocada el servicio debe responder con un HTTP Codigo 401. |
-| | De manera transitoria y hasta que esta Historia de Usuario este terminada el servicio debe responder HTTP Codigo 501. |
+| | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
+
 
 ***
 #### Actividades
