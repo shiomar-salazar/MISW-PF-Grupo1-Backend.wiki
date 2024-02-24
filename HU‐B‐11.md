@@ -18,7 +18,7 @@
 | | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
-- Creacion del servicio resultados de entrenamiento.
+- Creacion del servicio resultados de dia de Alimentacion.
 - Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
 - Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio. 
 ***
