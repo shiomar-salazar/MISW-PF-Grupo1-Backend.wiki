@@ -7,6 +7,7 @@
 |Criterios de aceptación | El servicio solo debe estar disponible para los usuarios tipo Cliente |
 | | El servicio debe recibir el nombre del usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el Token JWT del usuario previamente validado desde la capa de interfaz grafica. |
+| | El servicio debe recibir el tipo de entrenamiento que el usuario desee ejercitarse previamente validados desde la capa de interfaz grafica. (Ciclismo o Atletismo ) |
 | | El servicio debe recibir los dias del plan de entrenamiento que usuario desee ejercitarse previamente validados desde la capa de interfaz grafica. |
 | | El servicio debe recibir las distancias que el usuario desee entrenar cada dia previamente validadas desde la capa de interfaz grafica. |
 | | El servicio debe recibir el numero de semanas el usuario desee entrenar previamente validadas desde la capa de interfaz grafica. |
