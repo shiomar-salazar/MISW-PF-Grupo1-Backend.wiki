@@ -115,12 +115,12 @@ Se estiman 18 horas de esfuerzo para la ejecucion de este experimento distrinbui
 
 | Integrante | Actividad | Esfuerzo Asociado |
 |------------|-----------|-------------------|
-|  | Creacion de Microservicio de Gestor de Usuarios| 3 horas |
-|  | Creacion de Microservicio de Gestor de Entrenamientos | 1.5 horas |
-|  | Creacion de Microservicio de Gestor Plan Nutricional | 1.5 horas |
-|  | Creacion Configuracion DockerFile | 1.5 horas |
-|  | Creacion Configuracion de Kubernetes| 1.5 horas |
-|  | Preparacion de Ambiente de Prueba | 2 horas |
-|  | Creacion de Set de Pruebas | 2 horas |
-|  | Ejecucion de Pruebas | 2 horas |
-|  | Analisis de Datos | 3 horas |
+| Haiber | Creacion de Microservicio de Gestor de Usuarios| 3 horas |
+| Jorge | Creacion de Microservicio de Gestor de Entrenamientos | 1.5 horas |
+| Haiber  | Creacion de Microservicio de Gestor Plan Nutricional | 1.5 horas |
+| Jorge  | Creacion Configuracion DockerFile | 1.5 horas |
+| Haiber  | Creacion Configuracion de Kubernetes| 1.5 horas |
+| Jorge  | Preparacion de Ambiente de Prueba | 2 horas |
+| Haiber  | Creacion de Set de Pruebas | 2 horas |
+| Jorge  | Ejecucion de Pruebas | 2 horas |
+| Haiber  | Analisis de Datos | 3 horas |
