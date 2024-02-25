@@ -122,16 +122,16 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 
 | Integrante | Actividad | Esfuerzo Asociado |
 |------------|-----------|-------------------|
-|  | Creacion de Microservicio de Gestor de Servicios| 2 horas |
-|  | Creacion de Microservicio de Gestor de Notificaciones | 3 horas |
-|  | Creacion de Microservicio de Gestor de Entrenamientos | 2 horas |
-|  | Configuracion de GCP Pub/Sub  | 3 horas |
-|  | Creacion Configuracion DockerFile | 1 horas |
-|  | Creacion Configuracion de Kubernetes| 1 horas |
-|  | Preparacion de Ambiente de Prueba | 1 hora |
-|  | Creacion de Set de Pruebas | 2 horas |
-|  | Ejecucion de Pruebas | 2 horas |
-|  | Analisis de Datos | 3 horas |
+| Shiomar | Creacion de Microservicio de Gestor de Servicios| 2 horas |
+| Jhon | Creacion de Microservicio de Gestor de Notificaciones | 3 horas |
+| Shiomar | Creacion de Microservicio de Gestor de Entrenamientos | 2 horas |
+| Jhon  | Configuracion de GCP Pub/Sub  | 3 horas |
+| Shiomar  | Creacion Configuracion DockerFile | 1 horas |
+| Jhon   | Creacion Configuracion de Kubernetes| 1 horas |
+| Shiomar   | Preparacion de Ambiente de Prueba | 1 hora |
+| Jhon    | Creacion de Set de Pruebas | 2 horas |
+| Jhon     | Ejecucion de Pruebas | 2 horas |
+| Shiomar    | Analisis de Datos | 3 horas |
 
 
 
