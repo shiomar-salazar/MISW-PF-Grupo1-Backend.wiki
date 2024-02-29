@@ -15,3 +15,10 @@ https://marvelapp.com/prototype/6gac06c
 | Localizacion | Pantalla de Sugerencias | En esta pantalla solo se esperan desplegar sugerencias de servicios que estan localizados en la cercania de los usuarios. |
 | Internacionalizacion | Pantalla de Perfil de Usuario | En esta pantalla se desea poner una opcion para poder cambiar el idioma de la aplicacion para poder ayudar a las personas a comprender los concepto en el idioma que se les facilite. |
 
+#### Nomesclatura del Prototipo
+
+| Elemento | Significado | Justificacion |
+|----------|-------------|---------------|
+| Cuadro Verde | Imagen de Stock | Se esperan poner imagenes pero en el mockup aun no se tiene clara la versiion final escogida |
+| Fondo Blanco | Imagen de fondo con patrones | Se esta diseñando una imagen de fondo que ayude a constrastar los textos y los elementos de la aplicacion, pero por ahora sera representada con fondo blanco |.
+
