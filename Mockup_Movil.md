@@ -2,6 +2,9 @@
 
 > Para ver el detalle de cada pantalla con su correspondiente HU, por favor revisar cada HU en el siguiente [enlace](BacklogHU)
 
+En el siguiente enlace se encuentra el mockup de Aplicacion movil SportApp
+https://marvelapp.com/prototype/6gac06c
+
 
 ### Elementos Implementados de Usabilidad
 
