@@ -17,9 +17,9 @@ Garantizar que el sistema puedo procesar las peticiones de registro de usuario d
 ### Diagrama de Implementacion del Experimento:
 ![Diagrama_Experimento2](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/2db073d1-639c-447f-a645-f9b5729460d3)
 
-### Prueba Diseñada:
-
 ### Pasos para el Despliegue:
+
+### Prueba Diseñada:
 
 ### Resultados Obtenidos:
 
