@@ -17,7 +17,7 @@ Con el experimento se espera poder comprobar los siguientes comportamientos:
 
 ### Recursos Requeridos:
 Como elementos de Software necesitaremos:
-- Minikube: Sistema para correr clusters de Kubernetes de manera Local.
+- Google Gloud Platform.
 - Python
 - Docker
 - JMeter
@@ -70,7 +70,7 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Garantizar que el sistema pueda procesar al menos 99.99% de las peticiones de alerta y notificaciones que realizan las plataformas web y movil, de al menos 1000 usuarios de manera concurrente.   | **Como** Usuario de SportApp, **cuando** haga uso de la funcionalidad de Alerta de Emergencia **dado que** el sistema opera normalmente, **quiero** que dicha alerta llegue por correo a mi contacto de emergencia previamente regsitrado **para** que yo pueda recibir asistencia de forma oportuna. **Esto debe suceder** el 99.99% de las veces. | Media |
 
 ### Estilos de Arquitectura asociados al experimento
-**Estilo de Arquitectura de Microservicios**, si bien en el proyecto final se tienen dos estilos planteados (N Niveles y Microservicios) para los experimientos nos enfocaremos en el uso de Arquitectura de Microservicos, esto se debe a que en la experimentacion solo se tendran funcionalidades parciales, en donde el estilo N Niveles no aporta al cumplimiento de los objetivos planteados.
+**Estilo de Arquitectura de Microservicios**, esto con el fin de validar la decision de estilo de arquitectura y validar si la misma nos ayuda a cumplir con lo esperado en el proyecto.
 
 ### Análisis del estilo seleccionado
 | Atributos de calidad favorecidos | Atributos de calidad desfavorecidos |
@@ -117,7 +117,6 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Frameworks de desarrollo | Flask |
 | Proveedor de Nube | Google Cloud Platform |
 
-
 ### Distribución de actividades por integrante
 
 | Integrante | Actividad | Esfuerzo Asociado |
@@ -132,7 +131,3 @@ Se estiman 20 horas de esfuerzo para la ejecucion de este experimento distrinbui
 | Jhon    | Creacion de Set de Pruebas | 2 horas |
 | Jhon     | Ejecucion de Pruebas | 2 horas |
 | Shiomar    | Analisis de Datos | 3 horas |
-
-
-
-
