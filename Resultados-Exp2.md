@@ -19,6 +19,8 @@ Garantizar que el sistema puedo procesar las peticiones de registro de usuario d
 
 ### Prueba Diseñada:
 
+### Pasos para el Despliegue:
+
 ### Resultados Obtenidos:
 
 ### Conclusiones:
