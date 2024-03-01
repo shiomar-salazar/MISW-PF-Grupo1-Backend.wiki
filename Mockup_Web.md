@@ -1,4 +1,36 @@
 # MockUp de Navegacion de la Plataforma Web
 
-> Para ver el detalle de cada pantalla con su correspondiente HU, por favor revisar cada HU en el siguiente [enlace](BacklogHU)
+> El siguiente mockup de navegacion se realizo pensando en le plan Premium Anual con todas las caracteristicas liberadas, en el [backlog de historias de usuario](BacklogHU) se puede ver el detalle de las vistas segun el plan del usuario. 
+
+**En el siguiente enlace se encuentra el mockup de Aplicacion Web SportApp:**
+
+
+#### Digrama General de la Aplicacion
+> En el siguiente diagrama se han omitido algunas transiciones "hacia atras" con la intencion de se vean los flujos mas significatios, la navegacion mas real se ve en el enlace de la seccion anterior.
+
+
+
+
+#### Nomesclatura del Prototipo
+
+| Elemento | Significado | Justificacion |
+|----------|-------------|---------------|
+|  |  |  |
+
+### Elementos Implementados de Usabilidad
+
+| Condicion de Usabilidad | Pantalla | Justificacion |
+|-------------------------|----------|---------------|
+| Accesibilidad |  |  |
+| Localizacion |  |  |
+| Internacionalizacion |  |  |
+
+### Retroalimentacion de Pruebas con Usuarios
+
+| Perfil | Retroalimentacion |
+|--------|-------------------|
+| Mujer 34 años, Oficinista, Actividad Fisica  Media |  |
+| Hombre 32 años, Oficinista, Actividad Fisica  Baja |  |
+| Hombre 23 años, Estudiante, Actividad Fisica Alta |  |
+| Mujer 62 años, Jubilada, Actividad Fisica Baja |  |
 
