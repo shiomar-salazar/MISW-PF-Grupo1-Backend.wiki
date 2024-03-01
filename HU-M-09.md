@@ -25,3 +25,6 @@
 - [ ] Creación de pruebas unitarias y pruebas de extremo a extremo (E2E) para garantizar el correcto comportamiento y la calidad de la funcionalidad.
 ***
 #### MockUp de Interfaz Grafica
+![2024-03-01_08h35_04](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/fcfcaa81-0bf7-4dd2-8ed4-4d80153ae690)
+![2024-03-01_08h35_12](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/074db33d-06f5-434f-8b13-e3ade44b1496)
+
