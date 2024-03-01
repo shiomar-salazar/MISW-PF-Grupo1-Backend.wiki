@@ -1,8 +1,8 @@
 ## HU-W-08
 | ID          | HU-W-08 |
 |-------------|------|
-| Nombre      | Resultados de entrenamiento |
-| Descripción | **Como** Usuario de SportApp **quiero** poder tener un reporte de los resultados de mi entrenamiento **Para** poder ver mi progreso y solicitar mejoras o ajustes al plan actual|
+| Nombre      | Ver Eventos Registrados |
+| Descripción | **Como** Usuario de SportApp **quiero** poder visualizar eventos y servicios en donde me he registrado **Para** poder hacer seguimiento de los eventos y poder consultar sus detalles. |
 | Puntos      | 3 |
 |Criterios de aceptación | |
 | |  |
