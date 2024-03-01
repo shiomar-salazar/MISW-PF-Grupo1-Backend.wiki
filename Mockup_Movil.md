@@ -1,8 +1,8 @@
 # MockUp de Navegacion de la Plataforma Movil
 
-> Para ver el detalle de cada pantalla con su correspondiente HU, por favor revisar cada HU en el siguiente [enlace](BacklogHU)
+> El siguiente mockup de navegacion se realizo pensando en le plan Premium Anual con todas las caracteristicas liberadas, en el [backlog de historias de usuario](BacklogHU) se puede ver el detalle de las vistas segun el plan del usuario. 
 
-En el siguiente enlace se encuentra el mockup de Aplicacion movil SportApp:
+**En el siguiente enlace se encuentra el mockup de Aplicacion movil SportApp:**
 
 https://marvelapp.com/prototype/6gac06c
 
