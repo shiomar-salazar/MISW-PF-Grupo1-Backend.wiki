@@ -29,3 +29,10 @@
 ![2024-03-01_08h31_47](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/72822f5b-7b70-4ce1-a0ad-38a9eaa49eaa)
 ![2024-03-01_08h53_23](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/29ef2d83-64cb-4f9d-9d2f-4a1d9a7b7432)
 
+**La siguiente vista es para el plan gratuito**
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/27c8e39c-195b-44f7-865b-56c3fdf7889e)
+![2024-03-01_08h31_47](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/72822f5b-7b70-4ce1-a0ad-38a9eaa49eaa)
+![2024-03-01_08h53_23](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/29ef2d83-64cb-4f9d-9d2f-4a1d9a7b7432)
+
+
