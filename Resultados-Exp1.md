@@ -1,0 +1,28 @@
+> El Experimento sufrio una pequeña modificacion, segun los comentarios del tutor, se puede ver la version mas actualizada del experimento [aqui](DisenoExperi1) 
+
+## Experimento #1: Alta disponibilidad de los Servicios de Alerta/Notificaciones
+
+### Hipotesis de Diseño:
+Con el experimento se espera poder comprobar los siguientes comportamientos:
+
+* El establecimiento de parametros base necesarios para la configuracion de eventos priorizados en la cola de mensajes Pub/Sub del proveedor GCP, que nos permita hacer una diferenciacion entre notificaciones de alerta y notificaciones masivas generales.
+* Establecer los parametros de reintentos minimos necesarios para asegurar que se cumpla con los niveles de 99.99% de disponibilidad esperados por los usarios finales.
+* Confirmar que con el uso de Procesamiento Asincrono con el uso de GCP Pub/Sub, es posible alcanzar los niveles de 99.99% de disponibilidad esperados por los usarios finales.
+
+### Puntos de Sensibilidad: 
+Garantizar que el sistema puede procesar las notificaciones enviadas de forma simulataneas de hasta **1000 usuarios**, con una disponibilidad de **99.99%** y dandole prioridad a las **Notificaciones de Alerta**.
+
+### Historia de Arquitectura Asociada
+**Como** Usuario de SportApp, **cuando** haga uso de la funcionalidad de Alerta de Emergencia **dado** que el sistema opera normalmente, **quiero** que dicha alerta llegue por correo a mi contacto de emergencia previamente regsitrado **para** que yo pueda recibir asistencia de forma oportuna. **Esto debe suceder** el 99.99% de las veces.
+
+### Diagrama de Implementacion del Experimento:
+
+
+
+### Prueba Diseñada:
+
+### Resultados Obtenidos:
+
+### Conclusiones:
+
+#### Video de la Ejecucion del Experimento:
