@@ -9,8 +9,7 @@ https://marvelapp.com/prototype/6gac06c
 #### Digrama General de la Aplicacion
 > En el siguiente diagrama se han omitido algunas transiciones "hacia atras" con la intencion de se vean los flujos mas significatios, la navegacion mas real se ve en el enlace de la seccion anterior.
 
-![MockUp_Movil](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/c49c53d0-4245-49e5-8af3-1c3faa751566)
-
+![MockUp_Movil](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/a30d2d93-8c29-4e46-9540-21b93605942c)
 
 #### Nomesclatura del Prototipo
 
