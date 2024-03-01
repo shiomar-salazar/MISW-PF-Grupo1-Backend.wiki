@@ -2,7 +2,7 @@
 | ID          | HU-M-07 |
 |-------------|------|
 | Nombre      | Resultados de Entrenamiento Movil |
-| Descripción | **Como** Usuario de SportApp **quiero** poder visualizar los resultados de los entrenamientos realizados **Para** poder hacer seguimiento e ir mejorando mi rendimiento deportivo |
+| Descripción | **Como** Usuario de SportApp **quiero** poder visualizar eventos y servicios en donde me he registrado **Para** poder hacer seguimiento de los eventos y poder consultar sus detalles. |
 | Puntos      | 3 |
 |Criterios de aceptación | |
 | |  |
@@ -25,3 +25,7 @@
 - [ ] Creación de pruebas unitarias y pruebas de extremo a extremo (E2E) para garantizar el correcto comportamiento y la calidad de la funcionalidad.
 ***
 #### MockUp de Interfaz Grafica
+![2024-03-01_08h34_39](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/2e400ef1-1277-4ede-9244-dbac9e9aff0c)
+![2024-03-01_09h34_50](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/2be83599-62ed-47d8-a520-0ac62c910f10)
+![2024-03-01_09h34_59](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/72c06df3-18c0-4b65-ab47-3304ac07207a)
+
