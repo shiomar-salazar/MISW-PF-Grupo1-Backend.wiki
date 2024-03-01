@@ -18,6 +18,9 @@ Garantizar que el sistema puede procesar las notificaciones enviadas de forma si
 ### Diagrama de Implementacion del Experimento:
 ![Diagrama_Exp1](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/5153be64-789d-4ece-bb8f-37317a935072)
 
+### Pasos para el Despliegue:
+
+
 ### Prueba Diseñada:
 
 ### Resultados Obtenidos:
