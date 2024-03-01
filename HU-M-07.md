@@ -1,7 +1,7 @@
 ## HU-M-07
 | ID          | HU-M-07 |
 |-------------|------|
-| Nombre      | Resultados de Entrenamiento Movil |
+| Nombre      | Ver Eventos Registrados |
 | Descripción | **Como** Usuario de SportApp **quiero** poder visualizar eventos y servicios en donde me he registrado **Para** poder hacer seguimiento de los eventos y poder consultar sus detalles. |
 | Puntos      | 3 |
 |Criterios de aceptación | |
