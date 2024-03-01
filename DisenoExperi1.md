@@ -37,7 +37,7 @@ Como elementos de Cloud Computing necesitamos:
     <tbody>
         <tr>
             <td>Ingress Load Balancer</td>
-            <td rowspan="5">Garantizar que el sistema puede procesar las notificaciones enviadas de forma simulataneas de hasta 1000 usuarios, con una disponibilidad de 99.99% y dandole prioridad a las Notificaciones de Alarma.</td>
+            <td rowspan="5">Garantizar que el sistema puede procesar las notificaciones enviadas de forma simulataneas de hasta 1000 usuarios, con una disponibilidad de 99.99% y dandole prioridad a las Notificaciones de Alerta.</td>
         </tr>
         <tr>
             <td>Microservicio de Gestor de Notificaciones</td>
