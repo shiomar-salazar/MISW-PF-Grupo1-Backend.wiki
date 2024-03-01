@@ -6,6 +6,11 @@ En el siguiente enlace se encuentra el mockup de Aplicacion movil SportApp:
 
 https://marvelapp.com/prototype/6gac06c
 
+#### Digrama General de la Aplicacion
+> En el siguiente diagrama se han omitido algunas transiciones "hacia atras" con la intencion de se vean los flujos mas significatios, la navegacion mas real se ve en el enlace de la seccion anterior.
+
+![MockUp_Movil](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/612a7b5b-43a3-4c5f-ac39-8cded05df973)
+
 #### Nomesclatura del Prototipo
 
 | Elemento | Significado | Justificacion |
