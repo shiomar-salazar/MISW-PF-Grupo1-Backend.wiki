@@ -114,7 +114,7 @@ kubectl apply -f k8s-experimento1.yaml
 
 Realizamos el despliegue del ingress del proyecto
 ```bash
-kubectl apply -f k8s-ingress-deloyment.yaml	
+kubectl apply -f k8s-ingress-deployment1.yaml	
 ```
 
 ### Prueba Diseñada:
