@@ -23,7 +23,7 @@ Garantizar que el sistema puede procesar las notificaciones enviadas de forma si
 Debemos autenticarnos a Artifactory Registry con nuestra cuenta de GCP desde una terminal
 
 ```bash
-docker build -t {region}-docker.pkg.dev/{proyecto}/{artifactory}/users:1.0 --target prod .
+gcloud auth configure-docker us-central1-docker.pkg.dev
 ```
 Realizamos la construcción de las imágenes de los microservicios
 ```bash
