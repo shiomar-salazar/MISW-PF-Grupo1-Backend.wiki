@@ -48,6 +48,21 @@ Creación de la subred correspondiente a los Pods del proyecto:
 gcloud compute networks subnets create red-proyecto1-experimentos --range=192.168.32.0/19 --network=vpn-proyecto1-experimentos --region=us-central1 --project=proyecto1-experimentos
 ```
 
+Creación de la subred correspondiente a la Base de datos que se utilizará en el proyecto:
+```bash
+gcloud compute addresses create red-dbs-proyecto1-experimentos --global --purpose=VPC_PEERING --addresses=192.168.0.0 --prefix-length=24 --network=vpn-proyecto1-experimentos --project=proyecto1-experimentos
+```
+
+Conceder accesos a la red virtual:
+```bash
+gcloud services vpc-peerings connect --service=servicenetworking.googleapis.com --ranges=red-dbs-proyecto1-experimentos --network=vpn-sproyecto1-experimentos --project=proyecto1-experimentos
+```
+
+Adicion de regla de firewall:
+```bash
+gcloud compute firewall-rules create allow-db-ingress --direction=INGRESS --priority=1000 --network=vpn-proyecto1-experimentos --action=ALLOW --rules=tcp:5432 --source-ranges=192.168.1.0/24 --target-tags=basesdedatos --project=proyecto1-experimentos
+```
+
 ### Prueba Diseñada:
 
 ### Resultados Obtenidos:
