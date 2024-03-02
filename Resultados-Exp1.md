@@ -83,6 +83,11 @@ gcloud compute firewall-rules create allow-db-ingress --direction=INGRESS --prio
 	Rango de IP asignado: red-dbs-misw-app-nativas-nube-proyecto-grupo8
 ```
 
+Desplegamos la Cloud Function para realizar el envio de las Notificaciones
+```bash
+gcloud functions deploy function-send-mail --entry-point hello_http --runtime python39 --trigger-http --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 1
+```
+
 ### Prueba Diseñada:
 
 ### Resultados Obtenidos:
