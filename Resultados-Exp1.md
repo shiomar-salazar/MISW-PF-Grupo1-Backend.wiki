@@ -19,8 +19,17 @@ Garantizar que el sistema puede procesar las notificaciones enviadas de forma si
 ![Diagrama_Exp1](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/5153be64-789d-4ece-bb8f-37317a935072)
 
 ### Pasos para el Despliegue:
+```bash
+docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gentrenamientos:1.0 --target prod .
+```
 
-`docker build -t us-central1-docker.pkg.dev/{proyecto}/{artifactory}/users:1.0 --target prod .`
+```bash
+docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gservicios:1.0 --target prod .
+```
+
+```bash
+docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gnotificaciones:1.0 --target prod .
+```
 
 
 ### Prueba Diseñada:
