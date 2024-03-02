@@ -63,6 +63,26 @@ Adicion de regla de firewall:
 gcloud compute firewall-rules create allow-db-ingress --direction=INGRESS --priority=1000 --network=vpn-proyecto1-experimentos --action=ALLOW --rules=tcp:5432 --source-ranges=192.168.1.0/24 --target-tags=basesdedatos --project=proyecto1-experimentos
 ```
 
+**Datos de Creacion de la Base de Datos**
+```bash
+-> Instancia:
+	Nombre: postgres
+	Contraseña: postgres
+	Versión: PostgreSQL 14
+	Región: us-central1
+	Disponibilidad zonal: Única
+
+-> Maquina y Almacenamiento:
+	Tipo de máquina: De núcleo compartido, 1 core y 1.7 GB de RAM
+	Almacenamiento 10 GB de HDD
+	No habilitar los aumentos automáticos de almacenamiento.
+
+-> Conexiones:
+	Asignación de IP de la instancia: privada
+	Red: vpn-proyecto1-experimentos
+	Rango de IP asignado: red-dbs-misw-app-nativas-nube-proyecto-grupo8
+```
+
 ### Prueba Diseñada:
 
 ### Resultados Obtenidos:
