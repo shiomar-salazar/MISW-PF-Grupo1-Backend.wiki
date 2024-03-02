@@ -55,7 +55,7 @@ gcloud compute addresses create red-dbs-proyecto1-experimentos --global --purpos
 
 Conceder accesos a la red virtual:
 ```bash
-gcloud services vpc-peerings connect --service=servicenetworking.googleapis.com --ranges=red-dbs-proyecto1-experimentos --network=vpn-sproyecto1-experimentos --project=proyecto1-experimentos
+gcloud services vpc-peerings connect --service=servicenetworking.googleapis.com --ranges=red-dbs-proyecto1-experimentos --network=vpn-proyecto1-experimentos --project=proyecto1-experimentos
 ```
 
 Adicion de regla de firewall:
