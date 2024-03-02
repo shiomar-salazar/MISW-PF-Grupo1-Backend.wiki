@@ -34,10 +34,10 @@ docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-m
 ```
 Procedemos a subir las imagenes creadas al Artifact Registry.
 ```bash
-docker push -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gentrenamientos:1.0
+docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gentrenamientos:1.0
 ```
 ```bash
-docker push -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gservicios:1.0
+docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gservicios:1.0
 ```
 
 
