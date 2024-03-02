@@ -20,6 +20,8 @@ Garantizar que el sistema puede procesar las notificaciones enviadas de forma si
 
 ### Pasos para el Despliegue:
 
+`docker build -t us-central1-docker.pkg.dev/{proyecto}/{artifactory}/users:1.0 --target prod .`
+
 
 ### Prueba Diseñada:
 
