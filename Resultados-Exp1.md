@@ -68,7 +68,7 @@ gcloud compute firewall-rules create allow-db-ingress --direction=INGRESS --prio
 -> Instancia:
 	Nombre: postgres
 	Contraseña: postgres
-	Versión: PostgreSQL 14
+	Versión: PostgreSQL 15
 	Región: us-central1
 	Disponibilidad zonal: Única
 
@@ -80,13 +80,23 @@ gcloud compute firewall-rules create allow-db-ingress --direction=INGRESS --prio
 -> Conexiones:
 	Asignación de IP de la instancia: privada
 	Red: vpn-proyecto1-experimentos
-	Rango de IP asignado: red-dbs-misw-app-nativas-nube-proyecto-grupo8
+	Rango de IP asignado: red-dbs-proyecto1-experimentos
 ```
 
 Desplegamos la Cloud Function para realizar el envio de las Notificaciones
 ```bash
 gcloud functions deploy function-send-mail --entry-point hello_http --runtime python39 --trigger-http --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 1
 ```
+
+Creacion de Clusters de Kubernetes
+```bash
+Nombre Kubernetes: proyecto1-experimentos
+Red: vpn-proyecto1-experimentos
+Subred del nodo: red-proyecto1-experimentos
+Rango de direcciones del pod: 192.168.64.0/21
+Rango de direcciones del servicio: 192.168.72.0/21
+```
+
 
 ### Prueba Diseñada:
 
