@@ -97,6 +97,25 @@ Rango de direcciones del pod: 192.168.64.0/21
 Rango de direcciones del servicio: 192.168.72.0/21
 ```
 
+Acceder al cluster de Kubernetes desde la consola
+```bash
+gcloud container clusters get-credentials proyecto1-experimentos --region us-central1 --project proyecto1-experimentos
+```
+
+Implementación de los secrets
+```bash
+kubectl apply -f secrets.yml
+```
+
+Realizamos el despliegue de los servicios del proyecto
+```bash
+kubectl apply -f k8s-experimento1.yaml	
+```
+
+Realizamos el despliegue del ingress del proyecto
+```bash
+kubectl apply -f k8s-ingress-deloyment.yaml	
+```
 
 ### Prueba Diseñada:
 
