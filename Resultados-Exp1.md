@@ -39,8 +39,14 @@ docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4
 ```bash
 docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gservicios:1.0
 ```
-
-
+Creación de la red virtual del proyecto:
+```bash
+gcloud compute networks create vpn-proyecto1-experimentos --project=proyecto1-experimentos --subnet-mode=custom --mtu=1460 --bgp-routing-mode=regional
+```
+Creación de la subred correspondiente a los Pods del proyecto:
+```bash
+gcloud compute networks subnets create red-proyecto1-experimentos --range=192.168.32.0/19 --network=vpn-proyecto1-experimentos --region=us-central1 --project=proyecto1-experimentos
+```
 
 ### Prueba Diseñada:
 
