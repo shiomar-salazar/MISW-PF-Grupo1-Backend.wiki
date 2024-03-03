@@ -155,21 +155,45 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 | Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Disponibilidad al 98% |
 | Total | | Disponibilidad al % |
 
-* Evidencias:
-**Configuracion Pruebas JMeter
+#### Evidencias:
+##### Configuracion Pruebas JMeter
 
-***Noticacion Servicios
+* Noticacion Servicios
 <img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/92ffab3f-b22b-4eb8-86ea-565a0fa6fb97">
 
-***Alarmas Entrenamientos 
+* Alarmas Entrenamientos 
 <img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/daaff363-5ebd-45d5-813e-37f5f71a2666">
 
-**Estadistica Resultados JMeter
-***Notificación Servicios
+##### Estadistica Resultados JMeter
+* Notificación Servicios
 <img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/5fd7d5b2-c433-48b6-9d29-d88be1706c18">
 
-***Almarmas Entrenamientos
+* Almarmas Entrenamientos
 <img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/2112e7df-8ed7-47ee-a85e-868f369863ff">
+
+##### Estadisticas GCP
+* General
+
+* Tópico Alarmas
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/6b3b053b-0a1b-4649-b137-c7c4b66ac3bd">
+
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/d569b1c1-f3c5-4867-a557-3ca6868b512a">
+
+* Tópico notificaciones
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/ba5c59d8-f2ff-45fc-8084-73f8c990226c">
+
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/639ed118-2b51-493e-a98a-b68702d75991">
+
+* Función Alarmas
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/0bedf6e3-817d-4e2b-8704-6809b75e5fc6">
+
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/37418a99-c1d2-44bf-a66e-f2ec22567215">
+
+* Función Notificaciones
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/a55a5e87-2d5d-49f0-a2c4-335686faa5dc">
+
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/601c7e92-9163-48b2-89d7-b5e0799f6e61">
+
 
 **Se confirma la recepcion de las Notificaciones por Correo teniendo 378 Alertas y 245 Notificaciones Masivas.**
 
