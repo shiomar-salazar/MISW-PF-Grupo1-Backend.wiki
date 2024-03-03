@@ -122,10 +122,25 @@ Realizamos el despliegue del ingress del proyecto
 kubectl apply -f k8s-ingress-deployment1.yaml	
 ```
 
-### Prueba Diseñada:
+### Diseño y Ejecicion de Pruebas:
 
 ### Resultados Obtenidos:
+#### Priorizacion de Cola de Mensajes Pub/Sub.
+| Resultado | Situacion | Solucion Planteada |
+|-----------|-----------|--------------------|
+| **Fallido** | Dada a limitaciones de la herramienta de Pub/Sub ofrecida por GCP no es posible que la cola priorice mensajes encolados. | Se cambio la arquitectura, para tener dos colas de mensajes y dos GCP CloudFunctions que se encarguen de hacer el envio de los correos correspondientes a la hora de los usuarios hagan uso de las notificaciones. |
+
+#### Envio de Correo de Notificacion usando GCP CloudFunctions con funciones de python.
+| Resultado | Situacion | Solucion Planteada |
+|-----------|-----------|--------------------|
+| **Fallido** | Recientemente han habido cambios en la politicas de acceso SMTP de los principales proveedores de correo electronico imposibilitando el uso de Librerias Basicas de Python para el envio de los correos. | Uso de los servicios de GCP SendGrid Email |
+
+#### Establecimiento de Intancias minimas para cumplimiento de Requisitos de Calidad de Disponibilidad.
+| Resultado | Situacion |
+|-----------|-----------|
+| **Exitoso** | Como se vio en la seccion anterios usando los numeros de instancias planteados (X para atender las notificaciones masivas y Y para atender las notivificaciones de Alerta) se puede cumplir con la disponibilidad de las notificaciones al 99.99% |
 
 ### Conclusiones:
+
 
 #### Video de la Ejecucion del Experimento:
