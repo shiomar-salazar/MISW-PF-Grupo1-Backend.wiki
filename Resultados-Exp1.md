@@ -125,16 +125,14 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 
 ### Diseño y Ejecicion de Pruebas:
 #### Prueba diseñada:
-* Utilizando la Herramienta JMeter se simularan 500 usuarios de forma concurrente solicitando Notificaciones de Alarma con la informacion correctamente enviada.
-* Utilizando la Herramienta JMeter se simularan 250 usuarios de forma concurrente solicitando Notificaciones Masivas de Eventos con la informacion correctamente enviada.
-
-**Se enviaran un total de 1000 peticiones y se medira la disponibilidad.**
+* Utilizando la Herramienta JMeter se simularan 500 usuarios de forma concurrente durante 2 segundos solicitando Notificaciones de Alarma con la informacion correctamente enviada.
+* Utilizando la Herramienta JMeter se simularan 250 usuarios de forma concurrente durante 60 segundos solicitando Notificaciones Masivas de Eventos con la informacion correctamente enviada.
 
 #### Caso 1:
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
-| CloudFunction de Notificaciones Masivas | 1 | Disponibilidad al % |
-| CloudFunction de Notificaciones de Alerta| 1 | Disponibilidad al % |
+| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 1 | Disponibilidad al % |
+| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 1 | Disponibilidad al % |
 
 * Evidencias:
 
@@ -143,8 +141,8 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 #### Caso 2:
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
-| CloudFunction de Notificaciones Masivas | 1 | Disponibilidad al % |
-| CloudFunction de Notificaciones de Alerta| 2 | Disponibilidad al % |
+| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 1 | Disponibilidad al % |
+| CloudFunction de Notificaciones de Alerta | Minimas 1, Maxima 2 | Disponibilidad al % |
 
 * Evidencias:
 
@@ -152,8 +150,8 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 #### Caso 3:
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
-| CloudFunction de Notificaciones Masivas | 2 | Disponibilidad al % |
-| CloudFunction de Notificaciones de Alerta| 3 | Disponibilidad al % |
+| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al % |
+| CloudFunction de Notificaciones de Alerta | Minimas 1, Maxima 3 | Disponibilidad al % |
 
 * Evidencias:
 
