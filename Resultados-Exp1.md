@@ -149,8 +149,8 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 |----------|------------|------------|
 | CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al % |
 | CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al % |
-| Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al % |
-| Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al % |
+| Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al 99.8% |
+| Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
 | Total | | Disponibilidad al  |
 
 * Evidencias:
