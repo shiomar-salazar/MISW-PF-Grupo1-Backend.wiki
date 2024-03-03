@@ -138,6 +138,7 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 | Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 | Sin Datos |
 | Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Sin Datos |
 | Total | | Disponibilidad al 80.53% |
+Ultimo correo recibido 15 minutos despues de ejecucion de la prueba
 * Evidencias:
 
 
@@ -145,10 +146,10 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 #### Caso 2:
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
-| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 1 | Disponibilidad al % |
-| CloudFunction de Notificaciones de Alerta | Minimas 1, Maxima 2 | Disponibilidad al % |
-| Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 | Disponibilidad al % |
-| Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Disponibilidad al % |
+| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al % |
+| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al % |
+| Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 2 | Disponibilidad al % |
+| Microservicio de Gestor de Servicios |  Minimas 1, Maxima 2 | Disponibilidad al % |
 | Total | | Disponibilidad al  |
 
 * Evidencias:
