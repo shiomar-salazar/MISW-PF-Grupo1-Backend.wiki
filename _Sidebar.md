@@ -33,8 +33,8 @@ MISW4501-2024-11-Grupo 1
 * ### [Diseño de Experimento #2](DisenoExperi2)
 -------------
 ## Entregables de la Semana 6 y 7
-* ### [MockUp de Navegacion - Web](Mockup_Web)
 * ### [MockUp de Navegacion - Movil](Mockup_Movil)
+* ### [MockUp de Navegacion - Web](Mockup_Web)
 * ### [Resultados Experimento #1](Resultados-Exp1)
 * ### [Resultados Experimento #2](Resultados-Exp2)
 * ### [Backlog Detallado Sprint 1](BacklogS1)
