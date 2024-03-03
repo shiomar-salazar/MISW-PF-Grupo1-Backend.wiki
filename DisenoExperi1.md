@@ -5,7 +5,6 @@
 ### Proposito del Experimento
 Con este experimento se espera poder comprobar que las siguientes tácticas de aquitectura:
 * **Táctica Priorización de Eventos** como forma de aumentar la disponibilidad y asegurar que las notificaciones mas importantes (las de alertas) sean atendidas primero.
-* **Táctica Reintentos de Eventos** como forma de garantizar que en caso de fallas en el servicio de Notificaciones los eventos que no fueron atendidos de manera exitosa puedan ser procesados de nuevo y la notificacion no se pierda.
 * **Táctica Procesamiento Asíncrono** para el manejo de eventos y de esta forma evitar la saturacion del sistema en general esperando que las multiples notificaciones de baja prioridad se procesen.
 
 ### Resultados Esperados:
