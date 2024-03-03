@@ -107,7 +107,7 @@ Resto de configuraciones en default
 
 Acceder al cluster de Kubernetes desde la consola
 ```bash
-gcloud container clusters get-credentials proyecto1-experimentos --region us-central1 --project proyecto1-experimentos
+gcloud container clusters get-credentials proyectofinal1-experimento1 --zone us-central1-c --project proyecto1-experimentos
 ```
 
 Implementación de los secrets
@@ -222,6 +222,11 @@ Y el CloudFunction de Notificaciones de Alerta:
 
 ### Conclusiones:
 
+Del experimiento podemos concluir lo siguiente:
+
+* Se debe actualizar la arquitectura para el uso de 2 colas de mensajes y 2 cloud functions que se encarguen del envio de las notificaciones.
+* Al momento de la implementacion de los Microservicios Finales del proyecto, se debe considerar el uso de 2 instancias minimas por cluster para cumplir con los requisitos minimos de calidad.
+* Se debe desechar el uso de Cluster creados con Autopilot para el despliegue final ya que limita la libertad de escalamiento.
 
 #### Video de la Ejecucion del Experimento:
 [Enlace Video]()
