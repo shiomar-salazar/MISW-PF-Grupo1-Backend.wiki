@@ -189,3 +189,4 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 
 
 #### Video de la Ejecucion del Experimento:
+[Enlace Video]()
