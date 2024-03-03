@@ -133,12 +133,11 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 #### Caso 1:
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
-| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 1 | Disponibilidad al 68.8% |
-| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 1 | Disponibilidad al 45.80% |
-| Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 | Sin Datos |
-| Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Sin Datos |
-| Total | | Disponibilidad al 80.53% |
-Ultimo correo recibido 15 minutos despues de ejecucion de la prueba
+| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al 100% |
+| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al 99.4% |
+| Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 | Disponibilidad al 76% |
+| Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Disponibilidad al 98% |
+| Total | | Disponibilidad al % |
 * Evidencias:
 
 
@@ -148,8 +147,8 @@ Ultimo correo recibido 15 minutos despues de ejecucion de la prueba
 |----------|------------|------------|
 | CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al % |
 | CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al % |
-| Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 2 | Disponibilidad al % |
-| Microservicio de Gestor de Servicios |  Minimas 1, Maxima 2 | Disponibilidad al % |
+| Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al % |
+| Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al % |
 | Total | | Disponibilidad al  |
 
 * Evidencias:
@@ -159,9 +158,9 @@ Ultimo correo recibido 15 minutos despues de ejecucion de la prueba
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
 | CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al % |
-| CloudFunction de Notificaciones de Alerta | Minimas 1, Maxima 3 | Disponibilidad al % |
-| Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 | Disponibilidad al % |
-| Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Disponibilidad al % |
+| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 3 | Disponibilidad al % |
+| Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al % |
+| Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al % |
 | Total | | Disponibilidad al  |
 
 * Evidencias:
