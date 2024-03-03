@@ -19,10 +19,11 @@ Garantizar que el sistema puedo procesar las peticiones de registro de usuario d
 
 ### Pasos para el Despliegue:
 
-### Prueba Diseñada:
+### Diseño y Ejecicion de Pruebas:
 
 ### Resultados Obtenidos:
 
 ### Conclusiones:
 
 #### Video de la Ejecucion del Experimento:
+[Video de la Ejecucion del Experimento]()
