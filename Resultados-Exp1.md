@@ -126,13 +126,27 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 ```
 
 ### Diseño y Ejecicion de Pruebas:
+
 #### Prueba diseñada:
 * Utilizando la Herramienta JMeter se simularan 500 usuarios de forma solicitando Notificaciones de Alarma con la informacion correctamente enviada.
 * Utilizando la Herramienta JMeter se simularan 250 usuarios de forma  solicitando Notificaciones Masivas de Eventos con la informacion correctamente enviada.
 
 **Se enviaran un total de 1000 peticiones de notificacion (tanto de alerta como de notificacion masiva) en total** y con esa base mediremos la disponibilidad.
 
+#### Configuracion de JMeter:
+
+#### Ejemplo de correo de Notificacion Masiva:
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/be0ae18b-61af-41e7-9727-e4f8d5be0b4f)
+
+#### Ejemplo de correo de Notificacion de Alerta:
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/9712e93e-3d43-424c-9da9-6b88a423d6ba)
+
+***
+
 #### Caso 1:
+
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
 | CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al 100% |
@@ -140,11 +154,28 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 | Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 | Disponibilidad al 76% |
 | Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Disponibilidad al 98% |
 | Total | | Disponibilidad al % |
+
 * Evidencias:
 
+**Se confirma la recepcion de las Notificaciones por Correo teniendo 378 Alertas y 245 Notificaciones Masivas.**
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/24bfdb99-68d8-4d04-bdae-952b6a05d8c0)
+
+Con estos valores de email recibidos se obtienen los valores de Disponibilidad generados por las funciones cloud function ya que:
+
+`% Disponibilidad = (Email recibidos / Peticiones encoladas por los microservicios) * 100`
+
+Es decir para el CloudFunction de Notificaciones Masivas:
+
+`% Disponibilidad = (245 / 245) * 100 = 100%`
+
+Y el CloudFunction de Notificaciones de Alerta:
+
+`% Disponibilidad = (378/ 380) * 100 = 99.4%`
 
 ***
 #### Caso 2:
+
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
 | CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al 100% |
@@ -155,8 +186,21 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 
 * Evidencias:
 
-Se confirma la recepcion de las Notificaciones por Correo teniendo 500 Alertas y 250 Notificaciones Masivas.
+**Se confirma la recepcion de las Notificaciones por Correo teniendo 500 Alertas y 250 Notificaciones Masivas.**
+
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/f20e5dca-a15d-4101-a848-8a8163da915a)
+
+Con estos valores de email recibidos se obtienen los valores de Disponibilidad generados por las funciones cloud function ya que:
+
+`% Disponibilidad = (Email recibidos / Peticiones encoladas por los microservicios) * 100`
+
+Es decir para el CloudFunction de Notificaciones Masivas:
+
+`% Disponibilidad = (250/ 250) * 100 = 100%`
+
+Y el CloudFunction de Notificaciones de Alerta:
+
+`% Disponibilidad = (500 / 500) * 100 = 100%`
 
 ***
 
