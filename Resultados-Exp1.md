@@ -156,18 +156,6 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 * Evidencias:
 
 ***
-#### Caso 3:
-| Servicio | Instancias | Resultados |
-|----------|------------|------------|
-| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al % |
-| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 3 | Disponibilidad al % |
-| Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al % |
-| Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al % |
-| Total | | Disponibilidad al  |
-
-* Evidencias:
-
-***
 
 ### Resultados Obtenidos:
 #### Priorizacion de Cola de Mensajes Pub/Sub.
