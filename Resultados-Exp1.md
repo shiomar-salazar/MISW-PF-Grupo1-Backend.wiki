@@ -147,13 +147,16 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 #### Caso 2:
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
-| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al % |
-| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al % |
+| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al 100% |
+| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al 100% |
 | Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
 | Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
 | Total | | Disponibilidad al  |
 
 * Evidencias:
+
+Se confirma la recepcion de las Notificaciones por Correo teniendo 500 Alertas y 250 Notificaciones Masivas.
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/f20e5dca-a15d-4101-a848-8a8163da915a)
 
 ***
 
