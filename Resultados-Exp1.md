@@ -83,9 +83,14 @@ gcloud compute firewall-rules create allow-db-ingress --direction=INGRESS --prio
 	Rango de IP asignado: red-dbs-proyecto1-experimentos
 ```
 
-Desplegamos la Cloud Function para realizar el envio de las Notificaciones
+Desplegamos la Cloud Function para realizar el envio de las Notificaciones Masivas
 ```bash
-gcloud functions deploy function-send-mail --entry-point hello_http --runtime python39 --trigger-http --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 1
+gcloud functions deploy funcion-pubsub-gestor-notificaciones --entry-point notificaciones --runtime python39 --trigger-topic notifications --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 1 
+```
+
+Desplegamos la Cloud Function para realizar el envio de las Notificaciones de Alerta
+```bash
+gcloud functions deploy funcion-pubsub-gestor-alarmas --entry-point alarmas --runtime python39 --trigger-topic alarmas --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 1 
 ```
 
 Creacion de Clusters de Kubernetes
