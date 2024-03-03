@@ -123,6 +123,34 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 ```
 
 ### Diseño y Ejecicion de Pruebas:
+#### Caso 1:
+| Servicio | Instancias | Resultados |
+|----------|------------|------------|
+| CloudFunction de Notificaciones Masivas | 1 | Disponibilidad al % |
+| CloudFunction de Notificaciones de Alerta| 1 | Disponibilidad al % |
+
+* Evidencias:
+
+
+***
+#### Caso 2:
+| Servicio | Instancias | Resultados |
+|----------|------------|------------|
+| CloudFunction de Notificaciones Masivas | 1 | Disponibilidad al % |
+| CloudFunction de Notificaciones de Alerta| 2 | Disponibilidad al % |
+
+* Evidencias:
+
+***
+#### Caso 3:
+| Servicio | Instancias | Resultados |
+|----------|------------|------------|
+| CloudFunction de Notificaciones Masivas | 2 | Disponibilidad al % |
+| CloudFunction de Notificaciones de Alerta| 3 | Disponibilidad al % |
+
+* Evidencias:
+
+***
 
 ### Resultados Obtenidos:
 #### Priorizacion de Cola de Mensajes Pub/Sub.
