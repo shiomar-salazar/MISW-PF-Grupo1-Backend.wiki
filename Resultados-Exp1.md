@@ -96,11 +96,13 @@ gcloud functions deploy funcion-pubsub-gestor-alarmas --entry-point alarmas --ru
 
 Creacion de Clusters de Kubernetes
 ```bash
-Nombre Kubernetes: proyecto1-experimentos
+No usar Copilot
+Nombre Kubernetes: proyectofinal1-experimentos
 Red: vpn-proyecto1-experimentos
 Subred del nodo: red-proyecto1-experimentos
-Rango de direcciones del pod: 192.168.64.0/21
-Rango de direcciones del servicio: 192.168.72.0/21
+Nodos: 3
+Autoescalamiento de Nodos: minimo 1 maximo 3
+Resto de configuraciones en default
 ```
 
 Acceder al cluster de Kubernetes desde la consola
