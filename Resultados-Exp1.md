@@ -125,8 +125,11 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 
 ### Diseño y Ejecicion de Pruebas:
 #### Prueba diseñada:
-* Utilizando la Herramienta JMeter se simularan 700 usuarios de forma concurrente solicitando Notificaciones de Alarma con la informacion correctamente enviada.
-* Utilizando la Herramienta JMeter se simularan 300 usuarios de forma concurrente solicitando Notificaciones Masivas de Eventos con la informacion correctamente enviada.
+* Utilizando la Herramienta JMeter se simularan 500 usuarios de forma concurrente solicitando Notificaciones de Alarma con la informacion correctamente enviada.
+* Utilizando la Herramienta JMeter se simularan 250 usuarios de forma concurrente solicitando Notificaciones Masivas de Eventos con la informacion correctamente enviada.
+
+**Se enviaran un total de 1000 peticiones y se medira la disponibilidad.**
+
 #### Caso 1:
 | Servicio | Instancias | Resultados |
 |----------|------------|------------|
