@@ -213,12 +213,12 @@ Y el CloudFunction de Notificaciones de Alerta:
 #### Envio de Correo de Notificacion usando GCP CloudFunctions con funciones de python.
 | Resultado | Situacion | Solucion Planteada |
 |-----------|-----------|--------------------|
-| **Fallido** | Recientemente han habido cambios en la politicas de acceso SMTP de los principales proveedores de correo electronico imposibilitando el uso de Librerias Basicas de Python para el envio de los correos. | Uso de los servicios de GCP SendGrid Email |
+| **Fallido** | Recientemente han habido cambios en la politicas de acceso SMTP de los principales proveedores de correo electronico imposibilitando el uso de Librerias Basicas de Python para el envio de los correos. | Uso de los servicios de GCP SendGrid Email que nos permite hace runa facil configuracion de servidores SMTP para el envio de hasta 10,000 correos al mes de forma gratuita. |
 
 #### Establecimiento de Intancias minimas para cumplimiento de Requisitos de Calidad de Disponibilidad.
 | Resultado | Situacion |
 |-----------|-----------|
-| **Exitoso** | Como se vio en la seccion anterios usando los numeros de instancias planteados (X para atender las notificaciones masivas y Y para atender las notivificaciones de Alerta) se puede cumplir con la disponibilidad de las notificaciones al 99.99% |
+| **Exitoso** | Como se vio en la seccion anterios usando los numeros de instancias planteados (entre 2 y 3 en los microservicios para el encolamiento de las notificaciones y entre 0 y 2 para los CloudFunctions que lanzan los envios de Emails) se puede cumplir con la disponibilidad de las notificaciones al 99.99% |
 
 ### Conclusiones:
 
