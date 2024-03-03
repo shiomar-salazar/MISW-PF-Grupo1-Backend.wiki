@@ -135,6 +135,12 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 
 #### Configuracion de JMeter:
 
+* Noticacion Servicios
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/92ffab3f-b22b-4eb8-86ea-565a0fa6fb97">
+
+* Alarmas Entrenamientos 
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/daaff363-5ebd-45d5-813e-37f5f71a2666">
+
 #### Ejemplo de correo de Notificacion Masiva:
 
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/be0ae18b-61af-41e7-9727-e4f8d5be0b4f)
@@ -156,13 +162,6 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 | Total | | Disponibilidad al % |
 
 #### Evidencias:
-##### Configuracion Pruebas JMeter
-
-* Noticacion Servicios
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/92ffab3f-b22b-4eb8-86ea-565a0fa6fb97">
-
-* Alarmas Entrenamientos 
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/daaff363-5ebd-45d5-813e-37f5f71a2666">
 
 ##### Estadistica Resultados JMeter
 * Notificación Servicios
@@ -224,13 +223,6 @@ Y el CloudFunction de Notificaciones de Alerta:
 
 
 #### Evidencias:
-##### Configuracion Pruebas JMeter
-
-* Noticacion Servicios
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/92ffab3f-b22b-4eb8-86ea-565a0fa6fb97">
-
-* Alarmas Entrenamientos 
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/daaff363-5ebd-45d5-813e-37f5f71a2666">
 
 ##### Estadistica Resultados JMeter
 * Notificación Servicios
