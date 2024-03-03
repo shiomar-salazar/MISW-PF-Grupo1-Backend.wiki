@@ -131,7 +131,7 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 * Utilizando la Herramienta JMeter se simularan 500 usuarios de forma solicitando Notificaciones de Alarma con la informacion correctamente enviada.
 * Utilizando la Herramienta JMeter se simularan 250 usuarios de forma  solicitando Notificaciones Masivas de Eventos con la informacion correctamente enviada.
 
-**Se enviaran un total de 1000 peticiones de notificacion (tanto de alerta como de notificacion masiva) en total** y con esa base mediremos la disponibilidad.
+**Se enviaran un total de 750 peticiones de notificacion (tanto de alerta como de notificacion masiva) en total** y con esa base mediremos la disponibilidad.
 
 #### Configuracion de JMeter:
 
@@ -159,7 +159,7 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 | CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al 99.4% |
 | Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 | Disponibilidad al 76% |
 | Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Disponibilidad al 98% |
-| Total | | Disponibilidad al % |
+| Total | | Disponibilidad al 86.8% |
 
 #### Evidencias:
 
@@ -219,7 +219,7 @@ Y el CloudFunction de Notificaciones de Alerta:
 | CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al 100% |
 | Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
 | Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
-| Total | | Disponibilidad al  |
+| Total | | Disponibilidad al 100% |
 
 
 #### Evidencias:
@@ -299,6 +299,11 @@ Y el CloudFunction de Notificaciones de Alerta:
 
 ### Conclusiones:
 
+Del experimiento podemos concluir lo siguiente:
+
+* Se debe actualizar la arquitectura para el uso de 2 colas de mensajes y 2 cloud functions que se encarguen del envio de las notificaciones.
+* Al momento de la implementacion de los Microservicios Finales del proyecto, se debe considerar el uso de 2 instancias minimas por cluster para cumplir con los requisitos minimos de calidad.
+* Se debe desechar el uso de Cluster creados con Autopilot para el despliegue final ya que limita la libertad de escalamiento.
 
 #### Video de la Ejecucion del Experimento:
 [Enlace Video]()
