@@ -6,6 +6,7 @@
 Con el experimento se espera poder comprobar los siguientes comportamientos:
 
 * El establecimiento de parametros base necesarios para la configuracion de eventos priorizados en la cola de mensajes Pub/Sub del proveedor GCP, que nos permita hacer una diferenciacion entre notificaciones de alerta y notificaciones masivas generales.
+* Establecer los parametros de reintentos minimos necesarios para asegurar que se cumpla con los niveles de 99.99% de disponibilidad esperados por los usarios finales.
 * Confirmar que con el uso de Procesamiento Asincrono con el uso de GCP Pub/Sub, es posible alcanzar los niveles de 99.99% de disponibilidad esperados por los usarios finales.
 
 ### Puntos de Sensibilidad: 
@@ -85,12 +86,12 @@ gcloud compute firewall-rules create allow-db-ingress --direction=INGRESS --prio
 
 Desplegamos la Cloud Function para realizar el envio de las Notificaciones Masivas
 ```bash
-gcloud functions deploy funcion-pubsub-gestor-notificaciones --entry-point notificaciones --runtime python39 --trigger-topic notifications --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 1 
+gcloud functions deploy funcion-pubsub-gestor-notificaciones --entry-point notificaciones --runtime python39 --trigger-topic notifications --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 2 
 ```
 
 Desplegamos la Cloud Function para realizar el envio de las Notificaciones de Alerta
 ```bash
-gcloud functions deploy funcion-pubsub-gestor-alarmas --entry-point alarmas --runtime python39 --trigger-topic alarmas --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 1 
+gcloud functions deploy funcion-pubsub-gestor-alarmas --entry-point alarmas --runtime python39 --trigger-topic alarmas --allow-unauthenticated --memory 128MB --region us-central1 --timeout 60 --min-instances 0 --max-instances 2 
 ```
 
 Creacion de Clusters de Kubernetes
@@ -106,7 +107,7 @@ Resto de configuraciones en default
 
 Acceder al cluster de Kubernetes desde la consola
 ```bash
-gcloud container clusters get-credentials proyectofinal1-experimento1 --zone us-central1-c --project proyecto1-experimentos
+gcloud container clusters get-credentials proyecto1-experimentos --region us-central1 --project proyecto1-experimentos
 ```
 
 Implementación de los secrets
@@ -152,9 +153,23 @@ kubectl apply -f k8s-ingress-deployment1.yaml
 | CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al 99.4% |
 | Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 | Disponibilidad al 76% |
 | Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 | Disponibilidad al 98% |
-| Total | | Disponibilidad al 86.8% |
+| Total | | Disponibilidad al % |
 
 * Evidencias:
+**Configuracion Pruebas JMeter
+
+***Noticacion Servicios
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/92ffab3f-b22b-4eb8-86ea-565a0fa6fb97">
+
+***Alarmas Entrenamientos 
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/daaff363-5ebd-45d5-813e-37f5f71a2666">
+
+**Estadistica Resultados JMeter
+***Notificación Servicios
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/5fd7d5b2-c433-48b6-9d29-d88be1706c18">
+
+***Almarmas Entrenamientos
+<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/2112e7df-8ed7-47ee-a85e-868f369863ff">
 
 **Se confirma la recepcion de las Notificaciones por Correo teniendo 378 Alertas y 245 Notificaciones Masivas.**
 
@@ -181,7 +196,7 @@ Y el CloudFunction de Notificaciones de Alerta:
 | CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al 100% |
 | Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
 | Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
-| Total | | Disponibilidad al 100% |
+| Total | | Disponibilidad al  |
 
 * Evidencias:
 
@@ -221,11 +236,6 @@ Y el CloudFunction de Notificaciones de Alerta:
 
 ### Conclusiones:
 
-Del experimiento podemos concluir lo siguiente:
-
-* Se debe actualizar la arquitectura para el uso de 2 colas de mensajes y 2 cloud functions que se encarguen del envio de las notificaciones.
-* Al momento de la implementacion de los Microservicios Finales del proyecto, se debe considerar el uso de 2 instancias minimas por cluster para cumplir con los requisitos minimos de calidad.
-* Se debe desechar el uso de Cluster creados con Autopilot para el despliegue final ya que limita la libertad de escalamiento.
 
 #### Video de la Ejecucion del Experimento:
 [Enlace Video]()
