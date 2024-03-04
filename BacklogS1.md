@@ -11,6 +11,5 @@
 | [HU-B-01](HU-B-01) | Inicio de Sesion Backend            | 2 |
 | [HU-B-02](HU-B-02) | Registro de Usuario Backend         | 2 |
 | [HU-B-03](HU-B-03) | Registro de Servicio Backend        | 2 |
-| [HU-B-10](HU‐B‐10) | Crear Plan de Alimentacion Backend  | 2 |
 | [HU-B-04](HU-B-04) | Crear Plan de Entrenamiento Backend | 2 |
-| | **Total** | **28** |
+| | **Total** | **26** |
