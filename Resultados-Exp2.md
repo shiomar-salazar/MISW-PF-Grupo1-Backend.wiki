@@ -188,4 +188,4 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 ### Resultados Obtenidos:
 
 #### Video de la Ejecucion del Experimento:
-`Se agregara en la semana 7`
+> Se mostrara en el video de la Semana 7
