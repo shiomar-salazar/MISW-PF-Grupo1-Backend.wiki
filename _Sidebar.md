@@ -37,6 +37,7 @@ MISW4501-2024-11-Grupo 1
 * ### [MockUp de Navegacion - Web](Mockup_Web)
 * ### [Resultados Experimento #1](Resultados-Exp1)
 * ### [Resultados Experimento #2](Resultados-Exp2)
+* ### [Plan de Trabajo Proyecto Final II](Plan-trabajo-PF2)
 * ### [Backlog Detallado Sprint 1](BacklogS1)
 -------------
 ## Entregables de la Semana 8
