@@ -17,4 +17,4 @@
 |          |                    |                    | [HU-D-01](HU‐D‐01) |  
 |          |                    |                    | [HU-B-10](HU‐B‐10) |
 |          |                    |                    | [HU-B-08](HU‐B‐08) |               
-| Total    | 26 puntos de HU    | 28  puntos de HU   |  36   puntos de HU | 
+| Total    | 26 puntos de HU    | 25  puntos de HU   |  43 puntos de HU   | 
