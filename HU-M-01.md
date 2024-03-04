@@ -24,6 +24,9 @@
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma movil. (Horas: 2)
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo. (Horas: 3)
 ***
+#### Pruebas a Realizar
+
+***
 #### MockUp de Interfaz Grafica
 
 ![2024-03-01_08h29_44](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/29c2a9f0-7ef3-4027-880d-353f4ea7abbc)
