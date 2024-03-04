@@ -134,9 +134,9 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 
 #### Caso 1:
 
-| Usuarios | Rampa up | Tiempo de la prueba (minutos) |
+| Usuarios |  Rampa up |Rampa up | Tiempo de la prueba (minutos) |
 |----------|------------|------------|
-| Microservicio de Gestor de Entrenamientos |  1 | 2 |
+| 50 |  1 | 2 |
 
 | Servicios |No. de instancias|
 |----------|------------|
@@ -159,71 +159,26 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 ***
 #### Caso 2:
 
-| Servicio | Instancias | Resultados |
+| Usuarios |  Rampa up |Rampa up | Tiempo de la prueba (minutos) |
 |----------|------------|------------|
-| CloudFunction de Notificaciones Masivas | Minimas 0, Maxima 2 | Disponibilidad al 100% |
-| CloudFunction de Notificaciones de Alerta | Minimas 0, Maxima 2 | Disponibilidad al 100% |
-| Microservicio de Gestor de Entrenamientos |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
-| Microservicio de Gestor de Servicios |  Minimas 2, Maxima 3 | Disponibilidad al 100% |
-| Total | | Disponibilidad al 100% |
+| 1000 |  1 | 2 |
+
+| Servicios |No. de instancias|
+|----------|------------|
+| Microservicio de Gestor de Entrenamientos |  Minimas 4, Maxima 6 |
+| Microservicio de Gestor de Servicios |  Minimas 4, Maxima 6 |
+| Microservicio de Gestor de Usuarios| Minimas 8, Maxima 12 |
 
 
 #### Evidencias:
 
 ##### Estadistica Resultados JMeter
-* Notificación Servicios
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/58e75d6a-94cc-4105-bf24-475dff3450da">
-
-
-* Almarmas Entrenamientos
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/b349f4b9-a6ab-412f-b743-65ff8a690fe5">
-
 
 
 ##### Estadisticas GCP
-* General
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/1a6326f0-0a73-4cf0-aca4-1f3318c11434">
-
-* Tópico Alarmas
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/52d541b2-0f62-42d1-9665-9fb5eb721b7f">
-
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/43857304-83aa-4cfb-b803-0919ac265579">
-
-
-* Tópico notificaciones
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/071c3869-5a16-4a5a-9bb1-e396a19c4ac3">
-
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/448337c5-cb7d-46d4-af3e-17a27a2327af">
-
-
-* Función Alarmas
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/b55b7c2f-21e9-4da6-a362-e7f13c4c3dc3">
-
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/6fe8ba15-b369-4b21-b9b1-b35fdc74ec62">
-
-
-* Función Notificaciones
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/9f696cf8-305a-4016-a826-90a1c58e1909">
-
-<img width="800" alt="unknown" src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/afa02796-0672-4358-bc3e-dfc6626e722e">
 
 
 
-**Se confirma la recepcion de las Notificaciones por Correo teniendo 500 Alertas y 250 Notificaciones Masivas.**
-
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/f20e5dca-a15d-4101-a848-8a8163da915a)
-
-Con estos valores de email recibidos se obtienen los valores de Disponibilidad generados por las funciones cloud function ya que:
-
-`% Disponibilidad = (Email recibidos / Peticiones encoladas por los microservicios) * 100`
-
-Es decir para el CloudFunction de Notificaciones Masivas:
-
-`% Disponibilidad = (250/ 250) * 100 = 100%`
-
-Y el CloudFunction de Notificaciones de Alerta:
-
-`% Disponibilidad = (500 / 500) * 100 = 100%`
 
 ***
 
@@ -231,25 +186,19 @@ Y el CloudFunction de Notificaciones de Alerta:
 #### Priorizacion de Cola de Mensajes Pub/Sub.
 | Resultado | Situacion | Solucion Planteada |
 |-----------|-----------|--------------------|
-| **Fallido** | Dada a limitaciones de la herramienta de Pub/Sub ofrecida por GCP no es posible que la cola priorice mensajes encolados. | Se cambio la arquitectura, para tener dos colas de mensajes y dos GCP CloudFunctions que se encarguen de hacer el envio de los correos correspondientes a la hora de los usuarios hagan uso de las notificaciones. |
+| **Exitos** |  |
 
 #### Envio de Correo de Notificacion usando GCP CloudFunctions con funciones de python.
 | Resultado | Situacion | Solucion Planteada |
 |-----------|-----------|--------------------|
-| **Fallido** | Recientemente han habido cambios en la politicas de acceso SMTP de los principales proveedores de correo electronico imposibilitando el uso de Librerias Basicas de Python para el envio de los correos. | Uso de los servicios de GCP SendGrid Email que nos permite hace runa facil configuracion de servidores SMTP para el envio de hasta 10,000 correos al mes de forma gratuita. |
+| **Fallido** |  |
 
-#### Establecimiento de Intancias minimas para cumplimiento de Requisitos de Calidad de Disponibilidad.
-| Resultado | Situacion |
-|-----------|-----------|
-| **Exitoso** | Como se vio en la seccion anterios usando los numeros de instancias planteados (entre 2 y 3 en los microservicios para el encolamiento de las notificaciones y entre 0 y 2 para los CloudFunctions que lanzan los envios de Emails) se puede cumplir con la disponibilidad de las notificaciones al 99.99% |
 
 ### Conclusiones:
 
 Del experimiento podemos concluir lo siguiente:
 
-* Se debe actualizar la arquitectura para el uso de 2 colas de mensajes y 2 cloud functions que se encarguen del envio de las notificaciones.
-* Al momento de la implementacion de los Microservicios Finales del proyecto, se debe considerar el uso de 2 instancias minimas por cluster para cumplir con los requisitos minimos de calidad.
-* Se debe desechar el uso de Cluster creados con Autopilot para el despliegue final ya que limita la libertad de escalamiento.
+
 
 #### Video de la Ejecucion del Experimento:
-[Video de la Ejecucion del Experimento]()
+`Se agregara en la semana 7`
