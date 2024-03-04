@@ -183,28 +183,9 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 
 ##### Estadisticas GCP
 
-
-
-
 ***
 
 ### Resultados Obtenidos:
-#### Priorizacion de Cola de Mensajes Pub/Sub.
-| Resultado | Situacion | Solucion Planteada |
-|-----------|-----------|--------------------|
-| **Exitoso** |  |
-
-#### Envio de Correo de Notificacion usando GCP CloudFunctions con funciones de python.
-| Resultado | Situacion | Solucion Planteada |
-|-----------|-----------|--------------------|
-| **Fallido** |  |
-
-
-### Conclusiones:
-
-Del experimiento podemos concluir lo siguiente:
-
-
 
 #### Video de la Ejecucion del Experimento:
 `Se agregara en la semana 7`
