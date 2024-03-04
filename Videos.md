@@ -16,6 +16,7 @@ https://uniandes.voicethread.com/share/27040755/
 https://uniandes.voicethread.com/share/27089055/
 
 ### Semana 6
+https://uniandes.voicethread.com/share/27275185/
 
 ### Semana 7
 
