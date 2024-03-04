@@ -25,7 +25,7 @@
 ***
 #### Pruebas a Realizar
 - [ ] Prueba Unitaria Negativa de Schema para los datos de la peticion.
-- [ ] Prueba Unitaria Negativa de envio de Peticion sin JWT.
+- [ ] Prueba Unitaria Negativa de Envio de Peticion sin JWT.
 - [ ] Prueba Unitaria Positiva de Correcto Funcionamiento.
 ***
 #### MockUp de Interfaz Grafica
