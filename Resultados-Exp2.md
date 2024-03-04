@@ -165,7 +165,7 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 ***
 #### Caso 2:
 
-| Usuarios |  Rampa-up | Tiempo de la prueba (minutos) |
+| Usuarios |  Ramp-up | Tiempo de la prueba (minutos) |
 |----------|------------|------------|
 | 1000 |  1 | 2 |
 
