@@ -26,17 +26,23 @@ gcloud auth configure-docker us-central1-docker.pkg.dev
 ```
 Realizamos la construcción de las imágenes de los microservicios
 ```bash
-docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gentrenamientos:1.0 --target prod .
+docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1-exp2/gusuarios:1.0 --target prod .
 ```
 ```bash
-docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gservicios:1.0 --target prod .
+docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1-exp2/gentrenamientos:1.0 --target prod .
+```
+```bash
+docker build -t us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1-exp2/gplannutricional:1.0 --target prod .
 ```
 Procedemos a subir las imagenes creadas al Artifact Registry.
 ```bash
-docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gentrenamientos:1.0
+docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1-exp2/gusuarios:1.0
 ```
 ```bash
-docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1/gservicios:1.0
+docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1-exp2/gentrenamientos:1.0
+```
+```bash
+docker push us-central1-docker.pkg.dev/proyecto1-experimentos/experimentos-misw4501-g1-exp2/gplannutricional:1.0
 ```
 Creación de la red virtual del proyecto:
 ```bash
@@ -134,14 +140,14 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 
 #### Caso 1:
 
-| Usuarios |  Rampa up |Rampa up | Tiempo de la prueba (minutos) |
+| Usuarios |  Ramp-up | Tiempo de la prueba (minutos) |
 |----------|------------|------------|
 | 50 |  1 | 2 |
 
 | Servicios |No. de instancias|
 |----------|------------|
 | Microservicio de Gestor de Entrenamientos |  Minimas 1, Maxima 1 |
-| Microservicio de Gestor de Servicios |  Minimas 1, Maxima 1 |
+| Microservicio de Gestor de Plan Nutricional |  Minimas 1, Maxima 1 |
 | Microservicio de Gestor de Usuarios| Minimas 1, Maxima 1 |
 
 #### Evidencias:
@@ -159,14 +165,14 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 ***
 #### Caso 2:
 
-| Usuarios |  Rampa up |Rampa up | Tiempo de la prueba (minutos) |
+| Usuarios |  Rampa-up | Tiempo de la prueba (minutos) |
 |----------|------------|------------|
 | 1000 |  1 | 2 |
 
 | Servicios |No. de instancias|
 |----------|------------|
 | Microservicio de Gestor de Entrenamientos |  Minimas 4, Maxima 6 |
-| Microservicio de Gestor de Servicios |  Minimas 4, Maxima 6 |
+| Microservicio de Gestor de Plan Nutricional|  Minimas 4, Maxima 6 |
 | Microservicio de Gestor de Usuarios| Minimas 8, Maxima 12 |
 
 
@@ -186,7 +192,7 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 #### Priorizacion de Cola de Mensajes Pub/Sub.
 | Resultado | Situacion | Solucion Planteada |
 |-----------|-----------|--------------------|
-| **Exitos** |  |
+| **Exitoso** |  |
 
 #### Envio de Correo de Notificacion usando GCP CloudFunctions con funciones de python.
 | Resultado | Situacion | Solucion Planteada |
