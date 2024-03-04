@@ -36,4 +36,4 @@
 | [HU-B-11](HU‐B‐11) | Resultados  de Alimentacion Backend | 2 |
 | [HU-D-01](HU‐D‐01) | Pipeline de CI/CD Movil             | 5 |
 | [HU-D-02](HU‐D‐02) | Pipeline de CI/CD Web               | 5 |
-| | **Total** | **100** |
+| | **Total** | **94** |
