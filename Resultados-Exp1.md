@@ -306,4 +306,4 @@ Del experimiento podemos concluir lo siguiente:
 * Se debe desechar el uso de Cluster creados con Autopilot para el despliegue final ya que limita la libertad de escalamiento.
 
 #### Video de la Ejecucion del Experimento:
-Se mostrara en el video de la Semana 7
+> Se mostrara en el video de la Semana 7
