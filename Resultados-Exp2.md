@@ -9,7 +9,7 @@ Con el experimento se espera poder comprobar los siguientes comportamientos:
 * Determinar si es necesaria la aplicacion de nuevas tacticas dado el efecto negativo de la Táctica de Retiro de la Operacion ante la indisponibilidad del servico de registro de usuarios.
 
 ### Puntos de Sensibilidad: 
-Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos **1000 nuevos usuarios concurrentes*** con un tiempo de respuesta menor a **3 segundos** por cada peticion.
+Garantizar que el sistema puedo procesar las peticiones de registro de usuario de al menos **1000 nuevos usuarios concurrentes** con un tiempo de respuesta menor a **3 segundos** por cada peticion.
 
 ### Historia de Arquitectura Asociada
 **Como** usuario, **cuando** envíe el formulario para registrarme en la aplicación **dado que** el sistema opera normalmente, **quiero** obtener una notificación de que la operación fue exitosa y también la clasificación en el grupo de riesgo y recomendación de los planes **para** iniciar un entrenamiento adecuado, basado en mis características fisiológicas, historial deportivo y lugar de residencia. **Esto debe suceder** en menos de 3 segundos
