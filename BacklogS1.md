@@ -1,4 +1,4 @@
-## Backlog de Historias de Usuario Para el Sprint 1
+## Backlog de Historias de Usuario para el Sprint 1
 
 | Codigo      | Nombre de HU | Puntos Asignados |
 |-------------|--------------|------------------|
