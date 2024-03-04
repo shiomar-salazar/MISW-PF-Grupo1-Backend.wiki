@@ -23,5 +23,10 @@
 - [ ] Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
 - [ ] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
 ***
+#### Pruebas a Realizar
+- [ ] Prueba Unitaria Negativa de Schema para los datos de la peticion.
+- [ ] Prueba Unitaria Negativa de Envio de Peticion sin JWT.
+- [ ] Prueba Unitaria Positiva de Correcto Funcionamiento.
+***
 #### MockUp de Interfaz Grafica
 > Dado a este es un servicio de Backend que no esta en contacto con el usuario no posee una interfaz de usuario, por esta razon la seccion esta vacia.
