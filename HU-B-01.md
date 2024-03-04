@@ -10,13 +10,15 @@
 | | En caso de que la Operacion sea exitosa, el servicio debe responder con un HTTP Codigo 200. |
 | | En caso de que la autenticacion sea correcta el servicio debe regresar un token de autorizacion JWT.  |
 | | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
-
-
 ***
 #### Actividades
 - [ ] Creacion del serivicio de Inicio de Sesion.
 - [ ] Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
 - [ ] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
+***
+#### Pruebas a Realizar
+- [ ] Prueba Unitaria de Schema para los datos de la peticion.
+- [ ] Pruebas Unitarias Positiva de Correcto Funcionamiento.
 ***
 #### MockUp de Interfaz Grafica
 > Dado a este es un servicio de Backend que no esta en contacto con el usuario no posee una interfaz de usuario, por esta razon la seccion esta vacia.
