@@ -3,7 +3,7 @@
 ### Modelo Flujo De Datos E Información
 El modelo presentado permite visualizar de forma global los flujos de información que harán parte de nuestro sistema según el alcance definido con base a las diferentes Historias de usuario detalladas y priorizadas de nuestro backlog [Backlog de Historias de Usuario](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/BacklogHU).
 
-![DataFlowDiagramLevel1_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/4969f244-93b5-48ba-9aec-d8fd7b27aed5)
+![DataFlowDiagramLevel1_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/5f9cdef0-65fc-4ec3-9c09-7617fe46d957)
 
 [Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EYQ1FIp6nqxNqkCk8onjGxoBQtka7OT-PuSuGodp1pPp7Q?e=pXgnkT)
 
@@ -11,7 +11,7 @@ El modelo presentado permite visualizar de forma global los flujos de informaci�
 
 Adicional a esto, con el fin de identificar las diferentes tácticas de arquitectura y patrones de diseño seleccionados para dar respuesta a los ASR’s que guiaran los experimentos del proyecto [ASR escogidos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/ASR_S4y5), nos enfocaremos en el flujo especifico en el que un usuario de la Aplicación Web/Móvil de Sport App hace el registro de eventos deportivos y registro de Alarmas de accidente, y el sistema se encarga de la propagación de las notificaciones a los diferentes interesados con base a la prioridad de cada una.
 
-![DataFlowDiagramLevel2_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/6d64190a-cdba-483e-8c63-9594c468ca9e)
+![DataFlowDiagramLevel2_SportApp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/57919447-dae5-43f8-b70e-3bc6fbb12d23)
 
 [Enlace para imagen ampliada](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EXteYoKvfwNPpjylJN06bbcBA7cRVHhPK7j2QmLuMJLhzw?e=SfSmPD)
 
@@ -27,7 +27,6 @@ Adicional a lo anterior, aplicando tácticas de procesamiento asíncrono como lo
 * **Táctica Procesamiento Asíncrono** para el manejo de eventos y favorecer la **Disponibilidad**.
 * **Táctica Publicación/Suscripción** para el manejo de eventos y favorecer la **Disponibilidad**.
 * **Táctica Priorización de Eventos** para el manejo de eventos y favorecer la **Disponibilidad**.
-* **Táctica Reintentos de Eventos** para el manejo de errores/tolerancia a fallos y favorecer la **Disponibilidad**.
 
 ### Patrones Utilizados
 
@@ -46,4 +45,3 @@ Adicional a lo anterior, aplicando tácticas de procesamiento asíncrono como lo
 | Procesamiento asíncrono | Como se puede observar en la comunicación de los componentes Gestor Servicios y Gestor Entrenamientos se realizarán operaciones de manera asíncrona, esto con la finalidad para liberar recursos y permitir que otros procesos continúen sin generar un bloqueo en el sistema. |
 | Publicación/Suscripción | Esta táctica hace parte del Procesamiento asíncrono pero detalla un poco más el proceso. Como se puede observar en la comunicación de los componentes Gestor Servicios y Gestor Entrenamientos (publicadores) publican eventos a una cola de mensajería de Notificaciones. El componente Gestor Notificaciones (suscriptor) se registra para recibir los eventos que lleguen a la cola de mensajería y realiza el procesamiento correspondiente. |
 | Priorización de Eventos | Esta táctica permite asignar una prioridad a los eventos según su importancia, asegurando que los eventos críticos se procesen antes. En este diagrama se puede visualizar el componente Gestor Entrenamientos al igual que el componente Gestor Servicios hacen envio de mensajes a la cola de Notificaciones, sin embargo, el mensaje que viene del componente Gestor Entrenamientos (punteado por línea morada más gruesa) tiene una mayor prioridad ya que los eventos que dispara son Alertas de accidentes. |
-| Reintentos de Eventos | Esta táctica permite reintentar el envío o procesamiento de eventos en caso de falla al momento comunicarse con el componente destino, esto garantiza que lo que se demina perdida de información 0, es decir el mensaje simpre sera entregado y procesado (esto depende de la configuración implementada). |
