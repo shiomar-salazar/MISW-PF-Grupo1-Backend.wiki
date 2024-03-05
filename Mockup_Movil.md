@@ -33,8 +33,8 @@ https://marvelapp.com/prototype/6gac06c
 
 | Perfil | Puntos a Favor | Puntos en Contra |
 |--------|-------------------|---------------|
-| Mujer 34 años, Oficinista, Actividad Fisica  Media |  |  |
-| Hombre 32 años, Oficinista, Actividad Fisica  Baja |  |  |
-| Hombre 23 años, Estudiante, Actividad Fisica Alta |  |  |
-| Mujer 62 años, Jubilada, Actividad Fisica Baja |  |  |
+| Mujer 34 años, Oficinista, Actividad Fisica  Media | Diseño simple y navegable con facilidad, tiene las funcionalidades accesibles y buenas recomendaciones  | Otras aplicaciones en el mercado tienen mas tiempo y funcionalidades. |
+| Hombre 32 años, Oficinista, Actividad Fisica  Baja | Aplicacion facil de usar y entender, no representa una gran labor usarla ni alimentarla con datos. | Apartado de sugerencias deberia estar mas llamativo y tener mas deportes y actividades. |
+| Hombre 23 años, Estudiante, Actividad Fisica Alta | Aplicacion ligera y con navegacion sencilla. Apariencia limpia y directo para su uso. | No muy especializada y funcionalidades ofrecidas muy limitadas. |
+| Mujer 62 años, Jubilada, Actividad Fisica Baja | Aplicacion facil de navegar con botones grandes y textos legibles. | Falta de color y diseño muy aburrido. |
 
