@@ -31,10 +31,10 @@ https://marvelapp.com/prototype/6gac06c
 
 ### Retroalimentacion de Pruebas con Usuarios
 
-| Perfil | Retroalimentacion |
-|--------|-------------------|
-| Mujer 34 años, Oficinista, Actividad Fisica  Media |  |
-| Hombre 32 años, Oficinista, Actividad Fisica  Baja |  |
-| Hombre 23 años, Estudiante, Actividad Fisica Alta |  |
-| Mujer 62 años, Jubilada, Actividad Fisica Baja |  |
+| Perfil | Puntos a Favor | Puntos en Contra |
+|--------|-------------------|---------------|
+| Mujer 34 años, Oficinista, Actividad Fisica  Media |  |  |
+| Hombre 32 años, Oficinista, Actividad Fisica  Baja |  |  |
+| Hombre 23 años, Estudiante, Actividad Fisica Alta |  |  |
+| Mujer 62 años, Jubilada, Actividad Fisica Baja |  |  |
 
