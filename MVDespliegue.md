@@ -24,8 +24,7 @@ En la siguiente imagen podemos ver la relacion entre los elementos mostrados en 
 | Cola de Mensajes | GCP Cloud Pub/Sub | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |
 | Serverless Cloud FaaS | GCP Cloud Functions | Se utilizara este servicio del proveedor de nube pya que el equipo lo ha utilizado antes y se cuentan con extensos tutoriales y soporte de la comunidad. |  
 | Proveedor PaaS | Googel Cloud Platform | Se selecciono este proveedor de Nube porque el equipo lo ha utilizado previamente y es que nos ofrece mejores capacidades en la capa gratuita. |
-| Plataforma de Envio de Correos | Gmail | Se selecciono este proveedor de Nube porque el equipo lo ha utilizado previamente y existen amplios ejemplos y toturiales al respecto. |
-
+| Plataforma de Envio de Correos | SendGrid | Se selecciono porque nos permite manejar un flujo de 10mil correos al mes con un costo bajo y con la certeza de entrega y monitoreo de estado. |
 
 ### Estilo Utilizado
 
