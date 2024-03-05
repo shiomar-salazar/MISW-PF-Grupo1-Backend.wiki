@@ -41,4 +41,5 @@ MISW4501-2024-11-Grupo 1
 * ### [Backlog Detallado Sprint 1](BacklogS1)
 -------------
 ## Entregables de la Semana 8
-
+* ### [Backlog Detallado Sprint 1](BacklogS1)
+* ### [Lecciones Aprendidas](LeccionesAprendidas)
