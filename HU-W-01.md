@@ -4,20 +4,23 @@
 | Nombre      | Inicio de Sesion de Usuario |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de iniciar sesion en mi cuenta **Para** poder hacer uso de las funcionalidades que me ofrece la plataforma |
 | Puntos      | 3 |
-|Criterios de aceptación | |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|Criterios de aceptación | La ventana de inicio de sesión debe ser responsive |
+| | La ventana de Inicio de sesión muestra un campo para escribir el usuario |
+| | El campo de usuario recibe un correo electrónico |
+| | El campo de usuario valida la existencia del símbolo @ |
+| | El campo de usuario valida la existencia del símbolo . |
+| | El campo de usuario valida que no existan espacios (" ") en el texto |
+| | La ventana de Inicio de sesión muestra un campo para escribir la contraseña |
+| | El campo de Contraseña debe tener una longitud de entre 8 y 64 caracteres |
+| | El campo de Contraseña debe tener una mayúscula y un carácter especial |
+| | El campo de Contraseña valida que no existan espacios (" ") en el texto |
+| | La ventana de Inicio de sesión debe mostrar un mensaje de error informando al usuario que no está cumpliendo con alguna validación anterior|
+| | La ventana de Inicio de sesión muestra un botón de "Inicia Sesión" |
+| | Al hacer click en el botón de "Inicia Sesión", la pantalla navega a la página de Dashboard del Proyecto |
+| | Al hacer click en el botón de "Inicia Sesión" la aplicación debe mostrar un pop-up de inicio correcto o fallido |
+| | La ventana de Inicio de sesión muestra un enlace para Recuperar Contraseña |
+| | La ventana de Inicio de sesión muestra un enlace para Registrarse |
+
 ***
 #### Actividades
 - [ ]  Creacion de la interfaz grafica de la plataforma Web para el inicio de sesion.
