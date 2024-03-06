@@ -32,3 +32,4 @@
 ***
 #### MockUp de Interfaz Grafica
 
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/0f24f70a-ef05-4043-852a-978ed363d01c)
