@@ -32,6 +32,11 @@
 ***
 #### MockUp de Interfaz Grafica
 
+##### Diligenciamiento correcto de campos
+
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/d3cca508-cb9f-419a-a2ad-88ff8a6cce63)
 
+##### Diligenciamiento incorrecto de campos
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/19fdfee7-8fe4-4295-9964-d6b0d41ce08f)
 
