@@ -34,8 +34,9 @@
 
 ##### Diligenciamiento correcto de campos
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/333e4cd0-40b6-429a-bec4-4f380a9f7c85)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/dd06e7cc-87ad-4e79-a525-6fa9e67399bb)
 
 ##### Diligenciamiento incorrecto de campos
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/72e9a983-dba9-4f0a-ad25-0557cf39db1b)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/2fe28db4-61fa-47c5-bcd5-e4635f0be36d)
+
