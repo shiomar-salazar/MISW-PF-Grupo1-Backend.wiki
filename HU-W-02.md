@@ -34,6 +34,24 @@ Se deben implementar pruebas unitarias automatizadas que seran ejecutadas por el
 * se debe probar registro exitoso. 
 
 ##### Pruebas Automatizadas Negativas de Limites y Condiciones Extremas
-*
+Se deben implememntar pruebas que permitan validar el comportamiento del sistema ante datos ingresados por el usuario no esperados.
+* Probar datos de limite para garantizar la estabilidad de la plataforma.
+* Probar caracteres o datos invalidos.
+* Probar tipos de datos invalidos, decimal  o string en cambio de entero, caracteres especiales.
+
+##### Pruebas E2E
+Se debe permitir que se realice el flujo completo de la funcionalidad que para este escenario, consta de ingresar a la pantalla principal de la aplicacion, seleccionar la opción de registro de usuario, realizar el registro de usuario, guardar los cambios y volver al home.
+
+##### Pruebas exploratorias usando Rippers
+Se busca que las pruebas exploratorias tipo Ripper puedan lograr navegacion del sistema e ingresar a la opcion de registro de usuario para construir el arbol de navegacion del sistema.
+
 ***
 #### MockUp de Interfaz Grafica
+
+Interfaz inicial de Registro de Usuario.
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/9057960c-03a5-4d18-beb7-d07f7e2486ba)
+
+
+Interfaz de usuario con error en validacion de datos.
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/a948f933-81b9-4610-88fc-18878cb827f7)
+
