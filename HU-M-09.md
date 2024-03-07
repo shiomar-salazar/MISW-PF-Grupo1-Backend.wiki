@@ -4,20 +4,13 @@
 | Nombre      | Crear Plan de Alimentacion Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de crear un plan de alimentación personalizado desde la aplicación móvil **Para** poder organizar la ingesta de bebidas y comidas balanceadas que me permitan lograr mi objetivos deportivos y mejorar mi salud |
 | Puntos      | 3 |
-|Criterios de aceptación | |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|Criterios de aceptación |En la pantalla “Plan de Alimentación" se podrá visualizar las calorías que el usuario deberá consumir por día y el número de semanas a repetir el plan alimenticio, pero en esta pantalla no se podra editar dicha informacion. Esta vista debe tener un elemento que permita regresar a la pantalla de bienvenida.|
+| | Para la edición del Plan de Alimentación se debe contar con un botón para editar, que al ser seleccionado, se debe desplegar la nueva pantalla “Editar Plan de Alimentación” con campos editables para cada día, donde el usuario podrá ingresar o modificar las calorías. Estos campos solo aceptan valores enteros. |
+| | La pantalla “Editar Plan de Alimentación” debe contar con una lista desplegable para editar el número de semanas a repetir el plan alimenticio.|
+| | La pantalla “Editar Plan de Alimentación” debe contar con un botón "Guardar" que al ser presionado se guarden los cambios en la base de datos.  |
+| | La pantalla “Editar Plan de Alimentación” tambien debe tener un elemento que permita regresar a la pantalla anterior en caso de que el usuario no quiera guardar los cambios. |
+
+
 ***
 #### Actividades
 - [ ] Creacion de la interfaz de usuario en la aplicación móvil para la creación de un plan de alimentación personalizado.
