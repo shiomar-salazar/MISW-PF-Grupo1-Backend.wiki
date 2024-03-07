@@ -23,11 +23,37 @@
 
 ***
 #### Actividades
-- [ ]  Creacion de la interfaz grafica de la plataforma Web para el inicio de sesion.
+- [ ] Creacion de la interfaz grafica de la plataforma Web para el inicio de sesion.
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma web.
+- [ ] Creacion de pruebas unitarias para la validación de las funcionalidades de la interfaz.
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
 ***
 #### Pruebas a Realizar
+
+##### Pruebas Unitarias Automatizadas
+Se implementarán las pruebas unitarias que permitirán garantizar la calidad de las funcionalidades que hacen parte interfaz de inicio de sesión. Estas pruebas harán parte del código de la aplicación (componente Spec) y se lanzarán de forma automatizada a través el pipeline de despliegue.
+Se contemplan los siguientes casos de prueba:
+* Verificación del lanzamiento de la aplicación
+* Verificación de la salida HTML
+* Verificación de métodos que incluyen la lógica de la aplicación
+* Manejo de errores
+
+##### Pruebas Automatizadas Negativas de Limites y Condiciones Extremas
+Se implementarán las pruebas automatizadas negativas de límites que permitirán identificar errores asociados a los límites de las especificaciones del sistema, con el fin encontrar errores que no se pueden detectar con las pruebas positivas, garantizar la robustez del sistema y mejorar la calidad del mismo.
+Para estas pruebas se hará uso de la herramienta Cypress como se menciona en la estrategia de pruebas y se contemplan los siguientes casos de pruebas:
+* Validación del tamaño mínimo y máximo de caracteres que se puede enviar en el campo Usuario.
+* Validación de la presencia de los símbolos ‘@’ y ‘.’ en el campo Usuario.
+* Validación de espacios en el campo en Usuario.
+* Validación del tamaño mínimo (8) y máximo (64) de caracteres que se puede enviar en el campo Contraseña.
+* Validación caracteres alfanuméricos y caracteres especiales en el campo Contraseña.
+* Validación de espacios en el campo en Contraseña.
+
+##### Pruebas Automatizas Positivas de E2E
+Se implementarán las pruebas automatizadas positivas que permitirán verificar el correcto funcionamiento del sistema ante entradas de datos validas, con el objetivo de asegurar que el sistema cumple con los requisitos solicitados, detectar errores en las funcionalidades y mejorar la calidad del mismo.
+Para estas pruebas se hará uso de la herramienta _Cypress_ como se menciona en la estrategia de [pruebas](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/wiki/Pruebas) y se realizará el caso de prueba que consiste en la verificación del sistema ante el envio de datos válidos.
+
+##### Pruebas exploratorias usando Rippers
+Se implementarán las pruebas de exploración sistemática de interfaz gráfica o GUI haciendo uso del _API RIPuppet_. Estas pruebas consisten en explorar cada vista, funcionalidad y aspecto de la aplicación haciendo uso de heurísticas predefinidas, con la finalidad de simular el comportamiento de un usuario y buscan reconstruir el flujo de interacción y experiencia del mismo para comprobar que está correctamente construido y que las funcionalidades requeridas para la aplicación son satisfechas.
 
 ***
 #### MockUp de Interfaz Grafica
