@@ -125,6 +125,10 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 * Utilizando la Herramienta JMeter se simularan 50 usuarios que se registraran en el sistema de forma concurrente.
 * Utilizando la Herramienta JMeter se simularan 1000 usuarios que se registraran en el sistema de forma concurrente.
 
+#### Asignacion de recursos a los pods:
+
+![asignacion recursos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/a75c87a0-04b9-4a4f-a804-cf1dc631a249)
+
 
 #### Configuracion de JMeter:
 
