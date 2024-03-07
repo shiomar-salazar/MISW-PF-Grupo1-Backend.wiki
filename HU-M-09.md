@@ -18,7 +18,9 @@
 - [ ] Creación de pruebas unitarias y pruebas de extremo a extremo (E2E) para garantizar el correcto comportamiento y la calidad de la funcionalidad.
 ***
 #### Pruebas a Realizar
-
+- [ ] Pruebas Automatizadas Negativas de Limites
+- [ ] Pruebas Automatizadas Unitarias
+- [ ] Pruebas Automatizas Positivas de E2E
 ***
 #### MockUp de Interfaz Grafica
 ![2024-03-01_08h35_04](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/fcfcaa81-0bf7-4dd2-8ed4-4d80153ae690)
