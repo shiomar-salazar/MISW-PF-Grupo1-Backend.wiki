@@ -31,7 +31,7 @@ Se deben implementar pruebas unitarias automatizadas que verificaran la correcta
 ##### Pruebas Automatizadas Negativas de Limites y Condiciones Extremas
 Se deben implememntar pruebas automatizadas negativas que permitan validar el comportamiento del sistema ante datos ingresados por el usuario no esperados.
 * Probar datos de limite para garantizar la estabilidad de la plataforma.
-* Validar que la combinacion de usuario y contrasena son del usuario de la sesion.
+* Validar que la combinacion de usuario y contrasena pertenecen al usuario de la sesion.
 * Probar caracteres o datos invalidos.
 
 ##### Pruebas E2E
