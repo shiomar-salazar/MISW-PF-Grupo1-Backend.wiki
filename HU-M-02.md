@@ -31,13 +31,14 @@ Se deben implementar pruebas unitarias automatizadas que seran ejecutadas por el
 * se debe probar registro exitoso.
 
 ##### Pruebas Automatizadas Negativas de Limites y Condiciones Extremas
+
 Se deben implememntar pruebas que permitan validar el comportamiento del sistema ante datos ingresados por el usuario no esperados.
 
 * Probar datos de limite para garantizar la estabilidad de la plataforma.
 * Probar caracteres o datos invalidos.
 * Probar tipos de datos invalidos, decimal o string en cambio de entero, caracteres especiales.
 
-##### Pruebas E2E
+##### Pruebas E2E
 
 Se debe permitir que se realice el flujo completo de la funcionalidad que para este escenario, consta de ingresar a la pantalla principal de la aplicacion, seleccionar la opción de registro de entrenamiento, realizar la creación del plan de entrenamiento, guardar los cambios y volver al home.
 
