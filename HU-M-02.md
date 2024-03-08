@@ -38,9 +38,11 @@ Se deben implememntar pruebas que permitan validar el comportamiento del sistema
 * Probar tipos de datos invalidos, decimal o string en cambio de entero, caracteres especiales.
 
 ##### Pruebas E2E
+
 Se debe permitir que se realice el flujo completo de la funcionalidad que para este escenario, consta de ingresar a la pantalla principal de la aplicacion, seleccionar la opción de registro de entrenamiento, realizar la creación del plan de entrenamiento, guardar los cambios y volver al home.
 
-#####Pruebas exploratorias usando Rippers
+##### Pruebas exploratorias usando Rippers
+
 Se busca que las pruebas exploratorias tipo Ripper puedan lograr navegacion del sistema e ingresar a la opcion crear plan de entrenamiento. para construir el arbol de navegacion del sistema.
 
 
