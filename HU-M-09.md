@@ -22,7 +22,7 @@
 Se deben implementar pruebas unitarias automatizadas que seran ejecutadas por el pipeline de intgeracion continua cuando se genere algun proceso de despliegue.
 
 * Se debe probar carga de la pagina
-* se debe probar la creacion del plan exitoso.
+* se debe probar la creacion exitosa de un plan de alimentacion.
 
 ##### Pruebas Automatizadas Negativas de Limites y Condiciones Extremas
 
@@ -33,11 +33,11 @@ Se deben implememntar pruebas que permitan validar el comportamiento del sistema
 
 ##### Pruebas E2E
 
-Se implementarán las pruebas automatizadas positivas que permitirán verificar el correcto funcionamiento del sistema cuando se realice el flujo completo de la funcionalidad para este escenario, el cual consta de ingresar a la pantalla de inicio de sesion de la aplicacion, iniciar sesion, una vez en la pagina principal escoger la opcion "Ver mas - Plan de Entrenamiento", seleccionar el boton "Editar", editar el plan de entrenamiento y guardar los cambios.
+Se implementarán las pruebas automatizadas positivas que permitirán verificar el correcto funcionamiento del sistema cuando se realice el flujo completo de la funcionalidad para este escenario, el cual consta de ingresar a la pantalla de inicio de sesion de la aplicacion, iniciar sesion, una vez en la pagina principal escoger la opcion "Ver mas - Plan de Alimentacion", seleccionar el boton "Editar", crear o editar el plan de alimentacion y guardar los cambios.
 
 ##### Pruebas exploratorias usando Rippers
 
-Se busca que las pruebas exploratorias tipo Ripper puedan lograr navegacion del sistema e ingresar a la opcion editar plan de entrenamiento para construir el arbol de navegacion del sistema.
+Se busca que las pruebas exploratorias tipo Ripper puedan lograr navegacion del sistema e ingresar a la opcion editar plan de alimentacion para construir el arbol de navegacion del sistema.
 ***
 #### MockUp de Interfaz Grafica
 ![2024-03-01_08h35_04](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/fcfcaa81-0bf7-4dd2-8ed4-4d80153ae690)
