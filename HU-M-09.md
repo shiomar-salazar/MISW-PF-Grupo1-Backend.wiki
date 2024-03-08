@@ -5,7 +5,7 @@
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de crear un plan de alimentación personalizado desde la aplicación móvil **Para** poder organizar la ingesta de bebidas y comidas balanceadas que me permitan lograr mi objetivos deportivos y mejorar mi salud |
 | Puntos      | 3 |
 |Criterios de aceptación |En la pantalla “Plan de Alimentación" se podrá visualizar las calorías que el usuario deberá consumir por día y el número de semanas a repetir el plan alimenticio, pero en esta pantalla no se podra editar dicha informacion. Esta vista debe tener un elemento que permita regresar a la pantalla de bienvenida.|
-| | Para la edición del Plan de Alimentación se debe contar con un botón para editar, que al ser seleccionado, se debe desplegar la nueva pantalla “Editar Plan de Alimentación” con campos editables para cada día, donde el usuario podrá ingresar o modificar las calorías. Estos campos solo aceptan valores enteros. |
+| | Para la edición del Plan de Alimentación, la pantalla “Plan de Alimentación" debe contar con un botón para editar, que al ser seleccionado, se debe desplegar la nueva pantalla “Editar Plan de Alimentación” con campos editables para cada día, donde el usuario podrá ingresar o modificar las calorías. Estos campos solo aceptan valores enteros. |
 | | La pantalla “Editar Plan de Alimentación” debe contar con una lista desplegable para editar el número de semanas a repetir el plan alimenticio.|
 | | La pantalla “Editar Plan de Alimentación” debe contar con un botón "Guardar" que al ser presionado se guarden los cambios en la base de datos.  |
 | | La pantalla “Editar Plan de Alimentación” tambien debe tener un elemento que permita regresar a la pantalla anterior en caso de que el usuario no quiera guardar los cambios. |
@@ -18,9 +18,27 @@
 - [ ] Creación de pruebas unitarias y pruebas de extremo a extremo (E2E) para garantizar el correcto comportamiento y la calidad de la funcionalidad.
 ***
 #### Pruebas a Realizar
-- [ ] Pruebas Automatizadas Negativas de Limites
-- [ ] Pruebas Automatizadas Unitarias
-- [ ] Pruebas Automatizas Positivas de E2E
+##### Pruebas unitarias automatizadas
+Se deben implementar pruebas unitarias automatizadas que seran ejecutadas por el pipeline de intgeracion continua cuando se genere algun proceso de despliegue.
+
+* Se debe probar carga de la pagina
+* se debe probar registro exitoso.
+
+##### Pruebas Automatizadas Negativas de Limites y Condiciones Extremas
+
+Se deben implememntar pruebas que permitan validar el comportamiento del sistema ante datos ingresados por el usuario no esperados.
+
+* Probar datos de limite para garantizar la estabilidad de la plataforma.
+* Probar caracteres o datos invalidos.
+* Probar tipos de datos invalidos, decimal o string en cambio de entero, caracteres especiales.
+
+##### Pruebas E2E
+
+Se debe permitir que se realice el flujo completo de la funcionalidad que para este escenario, consta de ingresar a la pantalla principal de la aplicacion, seleccionar la opción de registro de entrenamiento, realizar la creación del plan de entrenamiento, guardar los cambios y volver al home.
+
+##### Pruebas exploratorias usando Rippers
+
+Se busca que las pruebas exploratorias tipo Ripper puedan lograr navegacion del sistema e ingresar a la opcion crear plan de entrenamiento. para construir el arbol de navegacion del sistema.
 ***
 #### MockUp de Interfaz Grafica
 ![2024-03-01_08h35_04](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/fcfcaa81-0bf7-4dd2-8ed4-4d80153ae690)
