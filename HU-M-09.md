@@ -22,7 +22,7 @@
 Se deben implementar pruebas unitarias automatizadas que seran ejecutadas por el pipeline de intgeracion continua cuando se genere algun proceso de despliegue.
 
 * Se debe probar carga de la pagina
-* se debe probar registro exitoso.
+* se debe probar la creacion del plan exitoso.
 
 ##### Pruebas Automatizadas Negativas de Limites y Condiciones Extremas
 
@@ -30,11 +30,10 @@ Se deben implememntar pruebas que permitan validar el comportamiento del sistema
 
 * Probar datos de limite para garantizar la estabilidad de la plataforma.
 * Probar caracteres o datos invalidos.
-* Probar tipos de datos invalidos, decimal o string en cambio de entero, caracteres especiales.
 
 ##### Pruebas E2E
 
-Se debe permitir que se realice el flujo completo de la funcionalidad que para este escenario, consta de ingresar a la pantalla principal de la aplicacion, seleccionar la opción de registro de entrenamiento, realizar la creación del plan de entrenamiento, guardar los cambios y volver al home.
+Se implementarán las pruebas automatizadas positivas que permitirán verificar el correcto funcionamiento del sistema cuando se realice el flujo completo de la funcionalidad para este escenario, el cual consta de ingresar a la pantalla de inicio de sesion de la aplicacion, iniciar sesion, una vez en la pagina principal escoger la opcion "Ver mas - Plan de Entrenamiento", seleccionar el boton "Editar", editar el plan de entrenamiento y guardar los cambios.
 
 ##### Pruebas exploratorias usando Rippers
 
