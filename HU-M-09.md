@@ -37,7 +37,7 @@ Se implementarán las pruebas automatizadas positivas que permitirán verificar 
 
 ##### Pruebas exploratorias usando Rippers
 
-Se busca que las pruebas exploratorias tipo Ripper puedan lograr navegacion del sistema e ingresar a la opcion crear plan de entrenamiento. para construir el arbol de navegacion del sistema.
+Se busca que las pruebas exploratorias tipo Ripper puedan lograr navegacion del sistema e ingresar a la opcion editar plan de entrenamiento para construir el arbol de navegacion del sistema.
 ***
 #### MockUp de Interfaz Grafica
 ![2024-03-01_08h35_04](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/fcfcaa81-0bf7-4dd2-8ed4-4d80153ae690)
