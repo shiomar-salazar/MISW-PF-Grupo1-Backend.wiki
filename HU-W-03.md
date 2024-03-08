@@ -26,3 +26,9 @@
 
 ***
 #### MockUp de Interfaz Grafica
+
+Interfaz de registro de Servicio
+![mockup 1](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/7ae3741d-9df0-4d1c-8da2-76b4681b3860)
+
+Interfaz de registro de Servicio con error de validacion de datos
+![mockup 2](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/c930ada4-c4fa-4dce-9112-4fae4fec41fb)
