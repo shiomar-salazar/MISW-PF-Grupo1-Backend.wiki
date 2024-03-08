@@ -125,11 +125,6 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 * Utilizando la Herramienta JMeter se simularan 50 usuarios que se registraran en el sistema de forma concurrente.
 * Utilizando la Herramienta JMeter se simularan 1000 usuarios que se registraran en el sistema de forma concurrente.
 
-#### Asignacion de recursos a los pods:
-
-![asignacion recursos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/a75c87a0-04b9-4a4f-a804-cf1dc631a249)
-
-
 #### Configuracion de JMeter:
 
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/bdc022ed-a039-4e2d-ae61-a40ef9c22091)
@@ -175,15 +170,22 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 
 | Servicios |No. de instancias|
 |----------|------------|
-| Microservicio de Gestor de Entrenamientos |  Minimas 4, Maxima 6 |
-| Microservicio de Gestor de Plan Nutricional|  Minimas 4, Maxima 6 |
-| Microservicio de Gestor de Usuarios| Minimas 8, Maxima 12 |
+| Microservicio de Gestor de Entrenamientos |  6 |
+| Microservicio de Gestor de Plan Nutricional|  6 |
+| Microservicio de Gestor de Usuarios| 12 |
 
+#### Asignacion de recursos a los pods:
+
+![asignacion recursos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/a75c87a0-04b9-4a4f-a804-cf1dc631a249)
 
 #### Evidencias:
 
 ##### Estadistica Resultados JMeter
+![summary report](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/f5b1c277-344d-4da7-b005-a41ddc2f4d05)
 
+![results](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/37487526-80cf-4097-9962-677650bbb941)
+
+![graph](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/3c3775e8-b248-4193-86dd-d3588aa963ad)
 
 ##### Estadisticas GCP
 
