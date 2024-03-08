@@ -23,7 +23,22 @@
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
 ***
 #### Pruebas a Realizar
+##### Pruebas unitarias automatizadas
+Se deben implementar pruebas unitarias automatizadas que verificaran la correcta implementacion de las funcionalidades que hacen parte de la interfaz de Registro de Servicio. Estas pruebas se ejecutaran a traves del pipeline de intgeracion continua cuando se genere algun proceso de despliegue.
+* Se debe probar carga de la pagina
+* Se debe probar registro exitoso. 
 
+##### Pruebas Automatizadas Negativas de Limites y Condiciones Extremas
+Se deben implememntar pruebas automatizadas negativas que permitan validar el comportamiento del sistema ante datos ingresados por el usuario no esperados.
+* Probar datos de limite para garantizar la estabilidad de la plataforma.
+* Validar que la combinacion de usuario y contrasena son del usuario de la sesion.
+* Probar caracteres o datos invalidos.
+
+##### Pruebas E2E
+Se implementarán las pruebas automatizadas positivas que permitirán verificar el correcto funcionamiento del sistema cuando se realice el flujo completo de la funcionalidad que para este escenario, el cual consta de ingresar a la pantalla de inicio de sesion de la aplicacion, iniciar sesion, una vez en la pagina principal escoger la opcion "Registrar servicio", realizar el registro del servicio y guardar los cambios.
+
+##### Pruebas exploratorias usando Rippers
+Se implementarán las pruebas de exploración sistemática de interfaz gráfica o GUI haciendo uso del API RIPuppet, con la finalidad de simular el comportamiento de un usuario y buscan reconstruir el flujo de interacción y experiencia del mismo para comprobar que está correctamente construido y que las funcionalidades requeridas para la aplicación son satisfechas.
 ***
 #### MockUp de Interfaz Grafica
 
