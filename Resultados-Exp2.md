@@ -125,16 +125,6 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 * Utilizando la Herramienta JMeter se simularan 50 usuarios que se registraran en el sistema de forma concurrente.
 * Utilizando la Herramienta JMeter se simularan 1000 usuarios que se registraran en el sistema de forma concurrente.
 
-#### Configuracion de JMeter:
-
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/bdc022ed-a039-4e2d-ae61-a40ef9c22091)
-
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/a78697b7-9ed6-4777-b44b-cfa9d1c76f58)
-
-#### Configuracion de Kubernetes GCP:
-
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/3c8e263a-7ef4-44f1-9890-977e2eb7ad48)
-
 ***
 
 #### Caso 1:
@@ -149,11 +139,31 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 | Microservicio de Gestor de Plan Nutricional |  Minimas 1, Maxima 1 |
 | Microservicio de Gestor de Usuarios| Minimas 1, Maxima 1 |
 
+#### Configuracion de JMeter:
+
+##### Grupo de hilos:
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/bdc022ed-a039-4e2d-ae61-a40ef9c22091)
+
+##### Solicitud HTTP:
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/a78697b7-9ed6-4777-b44b-cfa9d1c76f58)
+
+#### Configuracion de Kubernetes GCP:
+
+##### Cargas de trabajo:
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/3c8e263a-7ef4-44f1-9890-977e2eb7ad48)
+
 #### Evidencias:
 
 ##### Estadistica Resultados JMeter
 
+###### Reporte resumen 
+
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/98429584-d65f-4645-9d35-67cc4f909e7f)
+
+###### Gráfica de resultados
 
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/d0bfe445-f1b1-40cd-bf23-d4eba7a31395)
 
@@ -178,16 +188,62 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 
 ![asignacion recursos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/a75c87a0-04b9-4a4f-a804-cf1dc631a249)
 
+#### Configuración JMeter:
+
+##### Grupo de hilos:
+![Grupo de hilos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/65e31186-96a9-4207-b2d4-64d99f7a87db)
+
+##### Solicitud HTTP:
+
+![Solicitud HTTP](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/f81efcc2-7744-4ac4-9b4b-6bff9d5fb78a)
+
+##### Aserción de duración:
+
+![2024-03-09_23h48_35](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/a3d36f1f-215b-45c6-8e19-cf06c028aa54)
+
+#### Configuración GCP:
+
+##### Cluster:
+
+![Cluster](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/9665e7fb-f0cc-4756-a472-1121a2e602ce)
+
+##### Cargas de trabajo:
+
+![Cargas de trabajo](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/71b2fb84-afc6-40f8-ad4e-b07334ca3493)
+
 #### Evidencias:
 
 ##### Estadistica Resultados JMeter
-![summary report](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/f5b1c277-344d-4da7-b005-a41ddc2f4d05)
 
-![results](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/37487526-80cf-4097-9962-677650bbb941)
+###### Reporte resumen 
 
-![graph](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/3c3775e8-b248-4193-86dd-d3588aa963ad)
+![summary report](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/d6e9b458-9e9b-4e17-93e9-48e5d1ec54a8)
+
+###### Resultado en arbol 
+
+![results](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/b279d8b4-46b3-4d61-8cd9-978ee1f647ea)
+
+###### Gráfica de resultados
+
+![results graph](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/212e1f43-2cda-494d-ba71-05b40fef5da5)
+
+###### Gráfico con la media y el promedio de tiempo de las peticiones
+
+![graph](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/586f3f3c-e7c8-461f-9603-abbcdf0f4d49)
 
 ##### Estadisticas GCP
+
+###### Consumo de CPU
+
+![cpu](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/df79d094-5c83-4e3c-911e-d55849c49f7e)
+
+###### Consumo de memoria
+
+![memory](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/2c720cba-4d8a-4d09-9d45-4051b7f74a98)
+
+###### Resumen ingress
+
+![ingress](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/c017d92e-b89c-4d67-91a9-dd9745009923)
 
 ***
 
