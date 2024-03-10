@@ -15,19 +15,22 @@
 
 
 
-#### Nomesclatura del Prototipo
+#### Nomenclatura del Prototipo
 
 | Elemento | Significado | Justificacion |
 |----------|-------------|---------------|
-|  |  |  |
+| Fondo Blanco | Imagen de fondo con patrones | Se esta diseñando una imagen de fondo que ayude a constrastar los textos y los elementos de la aplicacion, pero por ahora sera representada con fondo blanco |
+| Colores de Botones | Negro | Dado que se esta diseñando la imagen de la aplicacion se dejan colores neutros. |
+| Banner | Gris | Se deja espacio para agregar una imagen o Banner para resaltar la imagen de la aplicación. |
+
 
 ### Elementos Implementados de Usabilidad
 
 | Condicion de Usabilidad | Pantalla | Justificacion |
 |-------------------------|----------|---------------|
-| Accesibilidad |  |  |
-| Localizacion |  |  |
-| Internacionalizacion |  |  |
+| Accesibilidad | Pantalla de Detalles de Eventos | En esta pantalla se espera poner los textos de accesibilidad para el uso de lectores de pantalla y asi poder apoyar el registro de servicios de los usuarios. |
+| Localizacion | Pantalla de Sugerencias | En esta pantalla solo se esperan desplegar sugerencias de servicios que estan localizados en la cercania de los usuarios. |
+| Internacionalizacion | Pantalla de registro de Usuario | En esta pantalla se desea poner una opcion para poder cambiar el idioma de la aplicacion para poder ayudar a las personas a comprender los concepto en el idioma que se les facilite. |
 
 ### Retroalimentacion de Pruebas con Usuarios
 
