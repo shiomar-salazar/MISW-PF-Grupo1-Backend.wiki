@@ -263,7 +263,7 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 Del experimiento podemos concluir lo siguiente:
 
 * Se debe desechar el uso de Clústers creados con Autopilot para el despliegue final, debido a que esta forma de configurar tiene limitaciones en cuanto a la escalabilidad de los Pods asociados a cada nodo, por lo que es mejor implementar una configuración personalizada, como la que se usó en el caso de prueba No. 2.
-* Para la configuración del número de instancias y asignación de recursos asociados a los casos de pruebas, se evidencio que no es tomar y empezar a colocar valores aleatorios, sino que se debe calcular de forma adecuada la distribución y asignación de recursos con base a la capacidad de computo que tenemos en el Clúster, las instancias necesarias para nuestros microservicios y al peso que queremos para cada uno. 
+* Para la configuración del número de instancias y asignación de recursos asociados a los casos de pruebas, se evidencio que no es tomar y empezar a colocar valores aleatorios, sino que se debe calcular de forma adecuada la distribución y asignación de recursos con base a la capacidad de computo que tenemos en el Clúster, las instancias necesarias para nuestros microservicios y al peso que queremos darle a cada uno. 
 
 
 #### Video de la Ejecucion del Experimento:
