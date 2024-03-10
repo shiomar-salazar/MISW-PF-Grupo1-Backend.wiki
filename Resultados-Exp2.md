@@ -268,4 +268,4 @@ Del experimiento podemos concluir lo siguiente:
 
 #### Video de la Ejecucion del Experimento:
 
-[Enlace video](https://youtu.be/yupOKnNyRXs)
+[Enlace video de sustentación experimento](https://youtu.be/yupOKnNyRXs)
