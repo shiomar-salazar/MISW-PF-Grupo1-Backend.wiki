@@ -248,6 +248,23 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 ***
 
 ### Resultados Obtenidos:
+#### Simulación 50 usuarios que se registran en el sistema de forma concurrente
+| Resultado | Situacion |
+|-----------|-----------|
+| **Exitoso** | Como se visualizó en la sección de ejecución del caso de prueba No. 1, usando el número de instancias planteados (mínimas 1 y máxima 1) de los Microservicios Gestor de Entrenamientos, Gestor de Plan Nutricional y Gestor de Usuarios, se pudo cumplir con el objetivo latencia inferior a 3 segundos cuando existe una concurrencia de 50 usuarios registrándose al mismo tiempo. Este caso de prueba no presentó ninguna dificultad y se esperaba que esto fuera asi, ya que es el caso base con el cual validamos la capacidad de una sola instancia. |
+
+#### Simulación 1000 usuarios que se registran en el sistema de forma concurrente
+| Resultado | Situacion |
+|-----------|-----------|
+| **Exitoso** | Este caso de prueba al tener un crecimiento realmente superior en cuanto a usuarios concurrentes que realizan el registro en el sistema se refiere en comparación con el caso de prueba No. 1, se realizaron varios intentos en los cuales se implementaron diferentes combinaciones asociadas a la asignación de recursos para cada instancia, asi como tambien el número de instancias mínimas y máximas para cada microservicio, hasta lograr que el sistema pudiera soportar dicha concurrencia de 1000 usuarios con un Ramp-up de 5. El resultado fue como se describe en el apartado Caso 2, tener 6 instancias para el Microservicio de Gestor de Entrenamientos, 6 instancias Microservicio de Gestor de Plan Nutricional y 12 para el Microservicio de Gestor de Usuarios funcionando al mismo tiempo, adicional a esto se efectuó la configuración personalizada del Clúster de Kubernentes, en donde se implementaron 2 Nodos, cada uno con una capacidad de 4 CPUs y 4 GB de memoria RAM, para una capacidad total de 8 CPUs y 8GB de RAM. Con esta capacidad de cómputo y la distribución de instancias mencionada anteriormente para cada Microservicio se pudo obtener el resultado exitoso. |
+
+### Conclusiones:
+
+Del experimiento podemos concluir lo siguiente:
+
+* Se debe desechar el uso de Clústers creados con Autopilot para el despliegue final, debido a que esta forma de configurar tiene limitaciones en cuanto a la escalabilidad de los Pods asociados a cada nodo, por lo que es mejor implementar una configuración personalizada, como la que se usó en el caso de prueba No. 2.
+* Para la configuración del número de instancias y asignación de recursos asociados a los casos de pruebas, se evidencio que no es tomar y empezar a colocar valores aleatorios, sino que se debe calcular de forma adecuada la distribución y asignación de recursos con base a la capacidad de computo que tenemos en el Clúster, las instancias necesarias para nuestros microservicios y al peso que queremos para cada uno. 
+
 
 #### Video de la Ejecucion del Experimento:
 > Se mostrara en el video de la Semana 7
