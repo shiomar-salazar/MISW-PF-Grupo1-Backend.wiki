@@ -18,3 +18,6 @@
 |          |                    |                    | [HU-B-10](HU‐B‐10) |
 |          |                    |                    | [HU-B-08](HU‐B‐08) |               
 | Total    | 26 puntos de HU    | 25  puntos de HU   |  43 puntos de HU   | 
+
+## Enlace al tablero de trabajo:
+https://github.com/users/shiomar-salazar/projects/6
