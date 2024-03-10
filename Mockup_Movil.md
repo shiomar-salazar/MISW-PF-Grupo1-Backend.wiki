@@ -13,7 +13,7 @@ https://marvelapp.com/prototype/6gac06c
 
 [Haga click para ver la imagen en grande](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/Ea0OvINYGxlDqbmmzQ0Ij90BKm32R8nGT7oDZz9m1LMwYw?e=aZPbZE)
 
-#### Nomesclatura del Prototipo
+#### Nomenclatura del Prototipo
 
 | Elemento | Significado | Justificacion |
 |----------|-------------|---------------|
