@@ -267,4 +267,5 @@ Del experimiento podemos concluir lo siguiente:
 * Para la configuración del número de instancias y asignación de recursos asociados a los casos de pruebas, se evidencio que no es tomar y empezar a colocar valores aleatorios, sino que se debe calcular de forma adecuada la distribución y asignación de recursos con base a la capacidad de computo que tenemos en el Clúster, las instancias necesarias para nuestros microservicios y al peso que queremos darle a cada uno. Por lo que realizar un tabla de calculos como la que se muestra en el apartado "Asignación de recursos a los pods" es necesaria y nos permite efectuar este proceso de forma sencilla y acertada.
 
 #### Video de la Ejecucion del Experimento:
-> Se mostrara en el video de la Semana 7
+
+[Enlace video](https://youtu.be/yupOKnNyRXs)
