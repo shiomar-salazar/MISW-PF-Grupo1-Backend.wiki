@@ -8,15 +8,10 @@
 | |* La pantalla de registro de entrenamientos me muestra los dias de la semana y me permite edeitar en cada dia la distancia a entrenar  |
 | |* La distancia para entrenar debe ser un valor decimal  |
 | |* Puedo tener campos vacios o con valor 0 ya que debo tener dias de descanso acorde al entrenamiento deseado  |
-| |* la pantalla debe tener un boton que me permita guardar el entrenamiento  |
-| |* la pantalla debe tener un campo de seleccion par aindicar la cantidad de semanas en las cuales voy a realizar el entrenamiento.  |
-| |* lcuando se de click en el boton guardar debo regresar al home de la aplicación.  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+| |* La pantalla debe tener un boton que me permita guardar el entrenamiento  |
+| |* La pantalla debe tener un campo de seleccion par aindicar la cantidad de semanas en las cuales voy a realizar el entrenamiento.  |
+| |* Cuando se de click en el boton guardar debo regresar al home de la aplicación.  |
+
 ***
 #### Actividades
 - [ ] Creacion de la interfaz de usuario en la aplicación móvil para la creación de un plan de entrenamiento.
