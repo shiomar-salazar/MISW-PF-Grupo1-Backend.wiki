@@ -191,7 +191,8 @@ kubectl apply -f k8s-ingress-deployment2.yaml
 #### Configuración JMeter:
 
 ##### Grupo de hilos:
-![Grupo de hilos](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/65e31186-96a9-4207-b2d4-64d99f7a87db)
+
+![config_exp2](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/f99626fd-7872-4cbf-a8d9-d8774d46c985)
 
 ##### Solicitud HTTP:
 
