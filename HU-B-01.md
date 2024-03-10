@@ -17,8 +17,13 @@
 - [ ] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
 ***
 #### Pruebas a Realizar
-- [ ] Prueba Unitaria Negativa de Schema para los datos de la peticion.
-- [ ] Prueba Unitaria Positiva de Correcto Funcionamiento.
+**Pruebas Unitarias**
+
+Se implementarán las pruebas unitarias que permitirán garantizar la calidad de las funcionalidades que hacen parte del backend de inicio de sesión. Estas pruebas harán parte del código de la aplicación y se lanzarán de forma automatizada a través el pipeline de despliegue que contendrá todos los pasos para ejecutar la pruebas haciendo uso de los frameworks DE PyTest:
+
+* Correcto Funcionamiento
+* Manejo de errores
+
 ***
 #### MockUp de Interfaz Grafica
 > Dado a este es un servicio de Backend que no esta en contacto con el usuario no posee una interfaz de usuario, por esta razon la seccion esta vacia.
