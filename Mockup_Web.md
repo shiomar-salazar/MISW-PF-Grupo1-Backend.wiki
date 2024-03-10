@@ -6,14 +6,14 @@
 
 [Figma Prototype Preview](https://www.figma.com/proto/BEVc2nDaoIxz2uOZJnVg2J/Proyecto-1---Web?type=design&node-id=8-1494&t=oinbzhtWSlCzp1JE-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=8%3A1494&mode=design)
 
-[Haga Click para ver la Imagen mas grande](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EUDqyPr-arRGkp71DBtw0uoBtRS5JmNOAfRPgtAWjcvT2g?e=yQPoh6)
+
 
 #### Digrama General de la Aplicacion
 > En el siguiente diagrama se han omitido algunas transiciones "hacia atras" con la intencion de se vean los flujos mas significatios, la navegacion mas real se ve en el enlace de la seccion anterior.
 
 ![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/f11891d9-1d40-4687-a694-ca1a90c292f9)
 
-
+[Haga Click para ver la Imagen mas grande](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EUDqyPr-arRGkp71DBtw0uoBtRS5JmNOAfRPgtAWjcvT2g?e=yQPoh6)
 
 #### Nomenclatura del Prototipo
 
