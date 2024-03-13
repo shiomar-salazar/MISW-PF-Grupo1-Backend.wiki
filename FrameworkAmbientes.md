@@ -123,4 +123,40 @@ JMeter es una herramienta de pruebas de rendimiento basada en Java de código ab
 
 ![jmeter](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/c09dc98d-9a3d-4c70-8a57-d83939355a4e)
 
+### Ambientes de Desarrollo
+
+#### Visual Studio Code
+
+<img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/a39b0119-4b6d-4aad-8a2d-15f2b4e9336b" alt="VS Code"  width="400"/>
+
+Visual Studio Code (también llamado VS Code) es un editor de código fuente desarrollado por Microsoft para Windows, Linux, macOS y Web. Incluye soporte para la depuración, control integrado de Git, resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código. También es personalizable, por lo que los usuarios pueden cambiar el tema del editor, los atajos de teclado y las preferencias. Es gratuito y de código abierto, aunque la descarga oficial está bajo software privativo e incluye características personalizadas por Microsoft.
+
+#### Android Studio
+
+<img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/e8438767-e0da-478a-99d4-d7dd95847bce" alt="Android Studio"  width="400"/>
+
+
+Android Studio es el entorno de desarrollo integrado oficial para la plataforma Android. Fue anunciado el 16 de mayo de 2013 en la conferencia Google I/O, y reemplazó a Eclipse como el IDE oficial para el desarrollo de aplicaciones para Android. La primera versión estable fue publicada en diciembre de 2014.
+
+Está basado en el software IntelliJ IDEA de JetBrains y ha sido publicado de forma gratuita a través de la Licencia Apache 2.0. Está disponible para las plataformas GNU/Linux, macOS, Microsoft Windows y Chrome OS. Ha sido diseñado específicamente para el desarrollo de Android.
+
+Desde el 7 de mayo de 2019, Kotlin es el lenguaje preferido de Google para el desarrollo de aplicaciones de Android. Aun así, Android Studio admite otros lenguajes de programación, como Java y C ++.
+
+
+#### Google SDK de Cloud Shell
+
+<img src="https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/77dc6179-60b0-46da-a1d4-ea2f1d3cbc73" alt="Google CLI"  width="400"/>
+
+Crea y administra recursos y servicios de Google Cloud directamente en la línea de comandos o mediante secuencias de comandos con la Google Cloud CLI. Gracias a una amplia compatibilidad con la plataforma y cobertura de servicio, podrás realizar tareas comunes en la plataforma con mayor rapidez y controlar tus recursos en la nube a gran escala.
+
+Algunas Caracteristicas:
+* Organiza los recursos de Google Cloud de forma detallada y a gran escala
+* Emuladores locales para acelerar el desarrollo de software
+* Instaladores multiplataforma o ejecutarse en Cloud Shell basado en la Web
+* Implementa aplicaciones en App Engine o Cloud Functions
+* Texto de ayuda incorporado y documentación web integral
+
+
+
+
 
