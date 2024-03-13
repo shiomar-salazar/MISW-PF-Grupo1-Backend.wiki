@@ -42,6 +42,37 @@ https://marvelapp.com/prototype/6gac06c
 
 | Pantalla Inicial | Evento de Transicion | Resultado | Observaciones |
 |------------------|----------------------|-----------|---------------|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Inicio de Sesion. | Click en Boton de Inicio de Sesion. | Ingreso a la aplicacion y visualizacion de pantalla de Home. | Se requiere una contraseña previamente registrada en la plataforma web. |
+| Pantalla de Home. | Click en Boton de Registar en la seccion de Alimentacion. | Despliegue de la Pantalla para el Registro de Alimentacion del Dia. |  |
+| Pantalla de Alimentacion del Dia | Click en Boton de Registrar. | Guardado de la informacion de la alimentacion del usuario para dicho dia. | La informacion debe ser completamente llenada. |
+| Pantalla de Home. | Click en Boton de Registar en la seccion de Entrenamiento. | Despliegue de la sub-pantalla de entrenamiento del dia. |  |
+| Sub-pantalla de entrenamiento del dia. | Click en el Boton de Monitorear. | Despliegue de Sub-pantalla de Monitoreo de Entrenamiento. |  |
+| Sub-pantalla de Monitoreo de Entrenamiento. | Hacer click en el boton de Empezar.  | Inicio de Temporizador de Entrenamiento con los botones de Alerta y Detener.|  Solo posible para usuarios del plan premium intermedio de pago mensual. |
+| Sub-pantalla de Monitoreo de Entrenamiento. | Hacer click en el Boton de Alerta. | Despliegue de pantalla de Alerta de emergencia enviada. | Solo posible para usuarios del plan premium intermedio de pago mensual. |
+| Pantalla de Alerta de emergencia. | Hacer click en boton de regresar. | Regreso a pantalla de Home. | Solo posible para usuarios del plan premium intermedio de pago mensual. |
+| Sub-pantalla de Monitoreo de Entrenamiento. | Hacer Click en el boton de detener. | Despliegue de Pantalla de Registro de Resultado. | Solo posible para usuarios del plan premium intermedio de pago mensual. |
+|Sub-pantalla de entrenamiento del dia.  | Hacer click en el boton de Ingresar Resultado. | Despliegue de Pantalla de Registro de Resultado. |  |
+| Pantalla de Registro de Resultado | Hacer Click en el Boton de Registrar. | Guardado de la informacion del entrenamiento del usuario para dicho dia. |  La informacion debe ser completamente llenada. |
+| Pantalla de Home. | Click en Boton de Cancelar en la seccion de Entrenamiento. | Actualizacion del Plan de entrenamiento para consderar un dia de Descanso. |  |
+| Pantalla de Home. | Hacer click en las flechas de la seccion de Eventos Cerca de ti. | Actualizacion de las sugerencias de eventos segun la region del usuario. |  |
+| Pantalla de Home. | Hacer click en el Boton de Ver Mas de la seccion de Eventos Cerca. | Despliegue de listado de eventos en la region del usuario. |  |
+| Pantalla de Listados de Sugerencias | Hacer Click en el menu desplegable de Ciudad. | Cambio de Eventos con Localizacion por ciudad y moneda.  |  |
+| Pantalla de Listados de Sugerencias | Hacer Click en el boton de Ver Mas de un evento. | Despliegue de Pantalla de Detalle de Evento. |  |
+| Pantalla de Detalle de Evento. | Hacer click en Boton de Registrarse. | El usuario se registra al evento seleccionado y se despliega pantalla de Home. | Solo posible para usuarios del plan premium de pago Anual. |
+| Pantalla de Home. | Hacer click en las flechas de la seccion de Mis Proximos Eventos. | Actualizacion de los eventos registrados del usuario. | Solo posible para usuarios del plan premium de pago Anual. |
+| Pantalla de Home. | Hacer click en el Boton de Ver mas de la seccion de Mis Proximos Eventos. | Despliegue de la Pantalla de Mis Eventos. | Solo posible para usuarios del plan premium de pago Anual. |
+| Pantalla de Mis Eventos. | Hacer Click en el Boton de Ver mas de un evento. | Despliegue de Pantalla de Detalle de Evento. | Solo posible para usuarios del plan premium de pago Anual. |
+| Pantalla de Home. | Hacer Click en el Boton de Ver mas de la seccion de Plan de Entrenamiento. | Despliegue de Pantalla de Plan de Entrenamiento. |  |
+| Pantalla de Plan de Entrenamiento. | Hacer Click en boton de Editar. | Despliegue de Pantalla de Editar Plan de Entrenamiento. |  |
+| Pantalla de Editar Plan de Entrenamiento. | Hacer Click en Boton de Guardar. | Actualizacion de Plan de Entrenamiento. | La informacion debe ser completamente llenada. |
+| Pantalla de Home. | Hacer Click en el Boton de Ver mas de la seccion de Plan de Alimentacion. | Despliegue de Pantalla de Plan de Alimentacion. |  |
+| Pantalla de Plan de Alimentacion. | Hacer Click en boton de Editar. | Despliegue de Pantalla de Editar Plan de Alimentacion. |  |
+| Pantalla de Editar Plan de Alimentacion. | Hacer Click en Boton de Guardar. | Actualizacion de Plan de Alimentacion. | La informacion debe ser completamente llenada. |
+| Pantalla de Home. | Hacer click en el Boton de Perfil. | Despliegue de Pantalla de Perfil de Usuario. |  |
+| Pantalla de Perfil de Usuario. | Click en la Bandera de U.S.A. | Despliegue de la pantalla de Perfil de usuario en Ingles. |  |
+| Pantalla de Perfil de usuario en Ingles. |  Click en la Bandera de "Español". | Despliegue de la pantalla de Perfil de usuario en Español. |  |
+| Pantalla de Perfil de Usuario. | Hacer Click en el Boton de Mejorar a Premium. | Despliegue de Pantalla de Mejorar Plan. |  |
+| Pantalla de Mejorar Plan. | Click en el boton de Mejorar a Plan Premium Mensual. | Actualizacion del Perfil de Usuario con el nuevo plan. | Pantalla unicamente de desarrollo. |
+| Pantalla de Mejorar Plan. | Click en el boton de Mejorar a Plan Premium Anual. | Actualizacion del Perfil de Usuario con el nuevo plan. | Pantalla unicamente de desarrollo. |
+| Pantalla de Mejorar Plan. | Click en el boton de Mejorar a Plan Gratuito. | Actualizacion del Perfil de Usuario con el nuevo plan. | Pantalla unicamente de desarrollo. |
+| Pantalla de Perfil de Usuario. | Click en el Boton de Cerrar Sesion. | Cierre de Sesion y regreso a Pantalla de Inicio de Sesion.  |  |
