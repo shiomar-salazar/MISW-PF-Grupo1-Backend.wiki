@@ -49,5 +49,6 @@ MISW4501-2024-11-Grupo 1
 * ### [MockUp de Navegacion - Movil](Mockup_Movil)
 * ### [MockUp de Navegacion - Web](Mockup_Web)
 * ### [Lecciones Aprendidas](LeccionesAprendidas)
+* ### [Plan de Trabajo Proyecto Final II](Plan-trabajo-PF2)
 * ### [Backlog Detallado Sprint 1](BacklogS1)
 * ### [Video Showcase Final](Showcase)
