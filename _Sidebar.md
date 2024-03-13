@@ -41,6 +41,13 @@ MISW4501-2024-11-Grupo 1
 * ### [Backlog Detallado Sprint 1](BacklogS1)
 -------------
 ## Entregables de la Semana 8
-* ### [Backlog Detallado Sprint 1](BacklogS1)
+* ### [Vision de Arquitectura](VisionArq)
+* ### [Modelo Vista Funcional](MVFuncional)
+* ### [Modelo Vista de Despliegue](MVDespliegue)
+* ### [Modelo Vista de Informacion](MVInformacion)
+* ### [Modelo Vista de Concurrencia](MVConcurrencia)
+* ### [MockUp de Navegacion - Movil](Mockup_Movil)
+* ### [MockUp de Navegacion - Web](Mockup_Web)
 * ### [Lecciones Aprendidas](LeccionesAprendidas)
+* ### [Backlog Detallado Sprint 1](BacklogS1)
 * ### [Video Showcase Final](Showcase)
