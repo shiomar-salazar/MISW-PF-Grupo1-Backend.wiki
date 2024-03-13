@@ -38,3 +38,10 @@ https://marvelapp.com/prototype/6gac06c
 | Hombre 23 años, Estudiante, Actividad Fisica Alta | Aplicacion ligera y con navegacion sencilla. Apariencia limpia y directo para su uso. | No muy especializada y funcionalidades ofrecidas muy limitadas. |
 | Mujer 62 años, Jubilada, Actividad Fisica Baja | Aplicacion facil de navegar con botones grandes y textos legibles. | Falta de color y diseño muy aburrido. |
 
+### Guia de Navegacion para usuarios
+
+| Pantalla Inicial | Evento de Transicion | Resultado | Observaciones |
+|------------------|----------------------|-----------|---------------|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
