@@ -54,7 +54,7 @@ SportApp es una empresa que desea incursionar en el mercado con una solución te
 
 ### Modelo de contexto
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/9f94e0bb-e9a1-40d7-ba4a-48b0f1ca8cb6)
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/1549fa8e-396b-46d1-89a2-7597f21155b4)
 
 ### Modelo de dominio
 
