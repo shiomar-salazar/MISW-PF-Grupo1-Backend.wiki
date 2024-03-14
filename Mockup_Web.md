@@ -45,6 +45,13 @@
 
 | Pantalla Inicial | Evento de Transicion | Resultado | Observaciones |
 |------------------|----------------------|-----------|---------------|
+|Inicio de Sesión |Click en el botón iniciar sesion  |Ingreso correctamente a la aplicacion |Se requiere un usuario que sea valido en la aplicacion previamente creado.  |
+|Inicio de Sesión  |Click en botón registrar usuario  |Se visualiza el formulario de registrio de usuario.  |  |
+|Registro de Usuario  |Click en Botón Guardar  | Se registra correctamente el usuario y  vuelve a la pantalla de inicio de sesión. |Se deben ingresar los datos correctamente.  |
+|Home  |Click en Botón ver Planes  | Se muestran el plan alimenticio y plan de entrenamiento del usuario | Debe tener un plan asignado de alimetacion y entrenamiento. |
+|Planes Alimetacion/Entrenamiento  |Click Botón Home  | Regresa al Home |  |
+|Home  |Click en Botón de sevicios en el menu.  |se muestra la pantallla de registrar servicios  |  |
+|Registro Servicios  |Click en botón guardar  |Se regresa al Home  |Debe ingresar los datos correctamente para que el registro sea exitoso.  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
