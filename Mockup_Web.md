@@ -52,6 +52,6 @@
 |Planes Alimetacion/Entrenamiento  |Click Botón Home  | Regresa al Home |  |
 |Home  |Click en Botón de sevicios en el menu.  |se muestra la pantallla de registrar servicios  |  |
 |Registro Servicios  |Click en botón guardar  |Se regresa al Home  |Debe ingresar los datos correctamente para que el registro sea exitoso.  |
-|  |  |  |  |
+|Home  |Iniciar Home - Cargar Eventos Cercanos  |Se muestra el listado de los eventos disponibles  |  |
 |  |  |  |  |
 |  |  |  |  |
