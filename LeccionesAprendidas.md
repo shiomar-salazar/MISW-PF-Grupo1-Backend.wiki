@@ -24,3 +24,7 @@
 * Uso de herramientas de edicion colaborativa.
 * Necesidad de mas de una reunion semanal de todo el equipo.
 * Consideracion de la carga de trabajo para evitar desperdiciar esfuerzos en actividades no requeridas.
+
+## Tablero de Retrospectiva
+
+https://miro.com/app/board/uXjVNg4oF8M=/
