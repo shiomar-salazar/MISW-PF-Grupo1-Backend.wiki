@@ -25,3 +25,5 @@
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
 ***
 #### MockUp de Interfaz Grafica
+
+![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/110913673/426803f5-9802-45ac-8478-2a986d36ec9a)
