@@ -5,9 +5,9 @@
 
 [Enlace para ver mejor el diagrama](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/ETkT8tObBplBidJAATXjk6oBCY0uZ9yOvMn-Dw6s3WMntQ?email=jm.carrillo%40uniandes.edu.co&e=aUgpTc)
 
-### Subarq
+### Subarquitecturas - Microservicios
 ![Diagrama Funcional_C C_subarquitecturas](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/ec693681-02a3-4674-9f8f-9f65b1a8ebe5)
-uitecturas
+
 
 [Enlace para ver mejor el diagrama](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/ESgDVmlJG_FMoFjmtlCgyZMBQ2bsaHFXX3l4zdPMqSUPAg?email=jm.carrillo%40uniandes.edu.co&e=K09Bvx)
 
