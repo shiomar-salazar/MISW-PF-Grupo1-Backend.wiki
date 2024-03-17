@@ -11,9 +11,10 @@
 #### Digrama General de la Aplicacion
 > En el siguiente diagrama se han omitido algunas transiciones "hacia atras" con la intencion de se vean los flujos mas significatios, la navegacion mas real se ve en el enlace de la seccion anterior.
 
-![image](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/65821560/f11891d9-1d40-4687-a694-ca1a90c292f9)
+![Navegacion Web Sportapp](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111403006/0fe51195-cbe8-41c5-a819-9d7e81f6352a)
 
-[Haga Click para ver la Imagen mas grande](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EUDqyPr-arRGkp71DBtw0uoBtRS5JmNOAfRPgtAWjcvT2g?e=yQPoh6)
+
+[Haga Click para ver la Imagen mas grande](https://uniandes-my.sharepoint.com/:i:/g/personal/s_salazarc_uniandes_edu_co/EWhxTS_sDqFIuygEYUr5FpQBb62lYS8JBOQiDSOuIks5BQ?email=jm.carrillo%40uniandes.edu.co&e=oLNbx2)
 
 #### Nomenclatura del Prototipo
 
