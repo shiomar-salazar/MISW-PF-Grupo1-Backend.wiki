@@ -27,4 +27,6 @@
 
 ## Tablero de Retrospectiva
 
+![LeccionesAprendidas_PF1](https://github.com/shiomar-salazar/MISW4501-2024-Grupo1/assets/111320185/07b44c15-d84f-4b53-ba5d-403cf2de3343)
+
 https://miro.com/app/board/uXjVNg4oF8M=/
