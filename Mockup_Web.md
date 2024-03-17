@@ -55,4 +55,3 @@
 |Registro Servicios  |Click en botón guardar  |Se regresa al Home  |Debe ingresar los datos correctamente para que el registro sea exitoso.  |
 |Home  |Iniciar Home - Cargar Eventos Cercanos  |Se muestra el listado de los eventos disponibles  |  |
 |Home  |Registro Entrenamiento  |Se carga pantalla que permita realizar el registro de un entrenamiento  |En caso de tener algun incidente se puede  crear una alarma  |
-|  |  |  |  |
