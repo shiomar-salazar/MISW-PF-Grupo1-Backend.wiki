@@ -22,3 +22,4 @@ https://uniandes.voicethread.com/share/27275185/
 https://uniandes.voicethread.com/share/27348821/
 
 ### Semana 8
+https://uniandes.voicethread.com/share/27558688/
