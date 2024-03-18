@@ -1,4 +1,4 @@
-Bienvenido a la wiki de MISW4501-2024-11
+Bienvenido a la wiki del Grupo 1 de la Materia de Proyecto Final MISW4501-2024-11 y MISW4502-2024-12
 
 # Integrantes de Grupo 1:
 
