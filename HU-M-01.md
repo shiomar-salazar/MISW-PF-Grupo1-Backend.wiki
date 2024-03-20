@@ -47,10 +47,6 @@ Para estas pruebas se hará uso de la herramienta Espresso como se menciona en l
 Se implementarán las pruebas automatizadas positivas que permitirán verificar el correcto funcionamiento del sistema ante entradas de datos validas, con el objetivo de asegurar que el sistema cumple con los requisitos solicitados, detectar errores en las funcionalidades y mejorar la calidad del mismo.
 Para estas pruebas se hará uso de la herramienta _Espresso_ como se menciona en la estrategia de pruebas y se realizará el caso de prueba que consiste en la verificación del sistema ante el envio de datos válidos.
 
-##### Pruebas de internacionalización
-Se implementarán las pruebas de internacionalización que buscan verificar la adaptabilidad y el comportamiento correcto de la aplicación bajo diferentes idiomas. 
-Para estas pruebas se hará uso del framework _ITDroid_, que como se menciona en la estrategia de pruebas nos permite detectar errores de internacionalización.
-
 ##### Pruebas de reconocimiento
 Se implementarán las pruebas de reconocimiento haciendo uso de _Firebase Test lab_ que nos permitirá tener un benchmark del progreso de la aplicación en temas como:
 * Análisis de Accesibilidad
