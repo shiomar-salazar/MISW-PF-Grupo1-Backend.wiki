@@ -50,7 +50,7 @@ Se implementarán las pruebas unitarias que permitirán garantizar la calidad de
 		</tr>
 		<tr>
 			<td>Headers</td>
-			<td>TOKEN</td>
+			<td>'Authorization': 'Bearer ' + token</td>
 		</tr>
 		<tr>
 			<td>Request</td>
