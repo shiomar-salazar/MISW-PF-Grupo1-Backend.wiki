@@ -12,10 +12,12 @@
 | | El servicio debe recibir el numero minimo de participantes del servicio ofrecido por el usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el numero maximo de participantes del servicio ofrecido por el usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el lugar del servicio ofrecido por el usuario previamente validado desde la capa de interfaz grafica. |
+| | En caso de que la operacion sea exitosa, el servicio debe responder con un HTTP Codigo 200. |
+| | En caso de que la información recibida este incompleta o no cumpla con el formato indicado, el servicio debe responder con un HTTP Codigo 400. |
 | | En caso de que la peticion venga sin el token de Autorizacion JWT, el servicio debe responder con un HTTP Codigo 401. |
 | | En caso de que la peticion venga de un usuario tipo Cliente, el servicio debe responder con un HTTP Codigo 403. |
-| | En caso de que la Informacion recibida este incompleta, el servicio debe responder con un HTTP Codigo 400. |
-| | En caso de que la Operacion sea exitosa, el servicio debe responder con un HTTP Codigo 200. |
+| | En caso de que se envie la misma información de nombre del servicio, fecha y id_usuario de un servicio ya registrado, el servicio debe responder con un HTTP Codigo 409. |
+| | En caso de que el servicio falle por un error interno, el servicio debe responder con un HTTP Codigo 500. |
 | | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
