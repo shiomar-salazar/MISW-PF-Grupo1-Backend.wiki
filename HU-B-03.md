@@ -13,7 +13,7 @@
 | | El servicio debe recibir el numero maximo de participantes del servicio ofrecido por el usuario previamente validado desde la capa de interfaz grafica. |
 | | El servicio debe recibir el lugar del servicio ofrecido por el usuario previamente validado desde la capa de interfaz grafica. |
 | | En caso de que la peticion venga sin el token de Autorizacion JWT, el servicio debe responder con un HTTP Codigo 401. |
-| | En caso de que la peticion venga de un usuario tipo Cliente, el servicio debe responder con un HTTP Codigo 406. |
+| | En caso de que la peticion venga de un usuario tipo Cliente, el servicio debe responder con un HTTP Codigo 403. |
 | | En caso de que la Informacion recibida este incompleta, el servicio debe responder con un HTTP Codigo 400. |
 | | En caso de que la Operacion sea exitosa, el servicio debe responder con un HTTP Codigo 200. |
 | | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
@@ -35,3 +35,107 @@ Se implementarán las pruebas unitarias que permitirán garantizar la calidad de
 ***
 #### MockUp de Interfaz Grafica
 > Dado a este es un servicio de Backend que no esta en contacto con el usuario no posee una interfaz de usuario, por esta razon la seccion esta vacia.
+
+#### Ejemplo de Request y Response del servicio
+
+<table>
+	<tbody>
+		<tr>
+			<td>Endpoint</td>
+			<td>{{HOST_SERVICIOS}}/servicios</td>
+		</tr>
+		<tr>
+			<td>Método HTTP</td>
+			<td>POST</td>
+		</tr>
+		<tr>
+			<td>Headers</td>
+			<td>TOKEN</td>
+		</tr>
+		<tr>
+			<td>Request</td>
+			<td>
+				<pre>
+					{
+						"nombre": "Carrera los Andes",
+						"descripcion": "Carrera benefica a favor de los niños de cancer, se iniciara en el Parque Campella atravesando diversas calles",
+						"frecuencia": "5",
+						"costo": "25000 COP",
+						"numero_minimo_participantes": 20,
+						"numero_maximo_participantes": 60,
+						"lugar": "El Salitre",
+						"fecha": "2024-03-27 08:00:00",
+						"id_usuario": "d0d85122-eafd-11ee-a951-0242ac120002"
+					}
+					</pre>
+			</td>
+		</tr>
+		<tr>
+			<td>Response</td>
+			<td>
+				<pre>Servicio registrado exitosamente</pre>
+				<pre>HTTP ResponseCode: 200</pre>
+				<pre>
+					{
+						"costo": "25000 COP",
+						"descripcion": "Carrera benefica a favor de los niños de cancer, se iniciara en el Parque Campella atravesando diversas calles",
+						"estado": "ACT",
+						"fecha": "2024-03-27 08:00:00",
+						"frecuencia": "5",
+						"id": "350c7228-8eab-4db8-8220-90deaece0867",
+						"id_usuario": "d0d85122-eafd-11ee-a951-0242ac120002",
+						"lugar": "El Salitre",
+						"nombre": "Carrera los Andes",
+						"numero_maximo_participantes": 60,
+						"numero_minimo_participantes": 20
+					}
+					</pre>
+			</td>
+			<td>
+				<pre>Párametros de entrada invalidos</pre>
+				<pre>HTTP ResponseCode: 400</pre>
+				<pre>
+					{
+						"msg": "Párametros de entrada invalidos, por favor revise los logs."
+					}
+				</pre>
+			</td>
+			<td>
+				<pre>Token no suministrado</pre>
+				<pre>HTTP ResponseCode: 401</pre>
+				<pre>
+					{
+						"msg": "El token es obligatorio, por favor valide e intente nuevamente."
+					}
+				</pre>
+			</td>
+			<td>
+				<pre>No esta autorizado</pre>
+				<pre>HTTP ResponseCode: 403</pre>
+				<pre>
+					{
+						"msg": "No esta autorizado para ralizar esta operación, por favor valide con el administrador del sistema."
+					}
+				</pre>
+			</td>
+			<td>
+				<pre>El Servicio ingresado ya se encuentra registrado</pre>
+				<pre>HTTP ResponseCode: 409</pre>
+				<pre>
+					{
+						"msg": "El Servicio ingresado ya se encuentra registrado, por favor valide e intente nuevamente."
+					}
+				</pre>
+			</td>
+			<td>
+				<pre>Error interno</pre>
+				<pre>HTTP ResponseCode: 500</pre>
+				<pre>
+					{
+						"msg": "Error interno, por favor revise los logs."
+					}
+				</pre>
+			</td>
+		</tr>
+	</tbody>
+</table>
