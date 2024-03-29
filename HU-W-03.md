@@ -5,18 +5,18 @@
 | Descripción | **Como** Usuario de SportApp que ofrece servicios profesionales **quiero** registrar mi servicio de forma fácil y eficiente **Para** poder llegar a más clientes potenciales y que estos contraten mis servicios. |
 | Puntos      | 3 |
 |Criterios de aceptación |* La pagina debe ser responsive |
-| | * La pantalla de registro de servicios cuenta con varios campos que se deben diligenciar para que el registro sea exitoso. |
-| | * El campo "Nombre del servicio" es obligatorio y debe tener mínimo 10 carácteres. |
-| | * El campo "Descripción del servicio" es obligatorio y debe tener mínimo 12 carácteres. |
-| | * El campo "Costo del servicio" es obligatorio y debe tener mínimo 8 carácteres. |
-| | * El campo "Lugar" es obligatorio y debe tener mínimo 8 carácteres. |
-| | * El campo "Fecha del servicio" es obligatorio y debe tener el formato "DD/MM/AAAA". |
-| | * El campo "Hora del servicio" es obligatorio y debe tener el formato "HH:MM [AM/PM]". |
-| | * El campo "Número mínimo de participanes" es obligatorio. |
-| | * El campo "Número máximo de participanes" es obligatorio. |
-| | * El campo "Frecuencia del servicio" y debe tener mínimo 6 carácteres. |
-| | * El botón "Registrar" solo se debe habilitar si todas la validaciones de los campos estan correctas. |
-| | * Si el proceso de registro del servicio fue exitoso se debe mostrar una notificacion mostrando que el registro fue exitoso. En caso de que el proceso sea fallido tambien se debe mostar una notificacion mostrando que el registro no pudo ser realizado.|
+| | La pantalla de registro de servicios cuenta con varios campos que se deben diligenciar para que el registro sea exitoso. |
+| | El campo "Nombre del servicio" es obligatorio y debe tener mínimo 10 carácteres. |
+| | El campo "Descripción del servicio" es obligatorio y debe tener mínimo 12 carácteres. |
+| | El campo "Costo del servicio" es obligatorio y debe tener mínimo 8 carácteres. |
+| | El campo "Lugar" es obligatorio y debe tener mínimo 8 carácteres. |
+| | El campo "Fecha del servicio" es obligatorio y debe tener el formato "DD/MM/AAAA". |
+| | El campo "Hora del servicio" es obligatorio y debe tener el formato "HH:MM [AM/PM]". |
+| | El campo "Número mínimo de participanes" es obligatorio. |
+| | El campo "Número máximo de participanes" es obligatorio. |
+| | El campo "Frecuencia del servicio" y debe tener mínimo 6 carácteres. |
+| | El botón "Registrar" solo se debe habilitar si todas la validaciones de los campos estan correctas. |
+| | Si el proceso de registro del servicio fue exitoso se debe mostrar una notificacion mostrando que el registro fue exitoso. En caso de que el proceso sea fallido tambien se debe mostar una notificacion mostrando que el registro no pudo ser realizado.|
 
 ***
 #### Actividades
