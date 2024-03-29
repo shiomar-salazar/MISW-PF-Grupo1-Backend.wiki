@@ -2,7 +2,7 @@
 | ID          | HU-B-03 |
 |-------------|------|
 | Nombre      | Registro de Servicio Backend |
-| Descripción | **Como** adminsitrador de SportApp **quiero** que la aplicacion pueda registrar un servicio profesional como prestador de servicios **Para** permitir a otros usuario poder tener un seguimiento a sus entrenamientos, salud o alimentación.  |
+| Descripción | **Como** Usuario de SportApp que ofrece servicios profesionales **quiero** que la aplicacion me permita realizar el registro de un servicio de forma fácil y eficiente **Para** poder llegar a más clientes potenciales y que estos contraten mis servicios.  |
 | Puntos      | 2 |
 |Criterios de aceptación | El servicio solo debe estar disponible para los usuarios tipo Proveedor |
 | | El servicio debe recibir el ID del usuario previamente validado desde la capa de interfaz grafica. |
