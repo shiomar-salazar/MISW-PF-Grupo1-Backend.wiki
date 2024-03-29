@@ -16,7 +16,7 @@
 | | El campo "Número máximo de participanes" es obligatorio. |
 | | El campo "Frecuencia del servicio" y debe tener mínimo 6 carácteres. |
 | | El botón "Registrar" solo se debe habilitar si todas la validaciones de los campos estan correctas. |
-| | Si el proceso de registro del servicio fue exitoso se debe mostrar una notificacion mostrando que el registro fue exitoso. En caso de que el proceso sea fallido tambien se debe mostar una notificacion mostrando que el registro no pudo ser realizado.|
+| | Si el proceso de registro del servicio fue exitoso se debe mostrar una notificacion mostrando que el registro fue exitoso. En caso de que el proceso sea fallido tambien se debe mostar una notificacion mostrando que el registro no se pudo realizar.|
 
 ***
 #### Actividades
