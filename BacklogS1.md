@@ -12,7 +12,7 @@
 | [HU-B-02](HU-B-02) | Registro de Usuario Backend         | 2 | 2 |
 | [HU-B-03](HU-B-03) | Registro de Servicio Backend        | 2 | 2 |
 | [HU-B-04](HU-B-04) | Crear Plan de Entrenamiento Backend | 2 | 2 |
-| | **Total**                                         | **26** | **30** |
+| | **Total**                                         | **26** | **32** |
 
 ## Enlace al tablero de trabajo:
 https://github.com/users/shiomar-salazar/projects/6/views/2
