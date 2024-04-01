@@ -8,7 +8,7 @@
 
 ## Evidencias de DevOps
 
-## Enlace al Tablero de Trabajo
+### Enlace al Tablero de Trabajo
 https://github.com/users/shiomar-salazar/projects/6/views/2
 #### Tareas por Integrantes:
 * Haiber Humberto Galindo Sánchez 
@@ -23,7 +23,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
   * 3 Historias de Usuario
   * Hisoria de Avance de CI/CD Movil
 
-## Evidencias de Integracion Continua
+### Evidencias de Integracion Continua
 
 #### Plataforma Movil
 
@@ -31,7 +31,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 #### Backend de la Plataforma
 
-## Evidencias de Despliegue Continuo
+### Evidencias de Despliegue Continuo
 
 #### Plataforma Movil
 
@@ -39,15 +39,20 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 #### Backend de la Plataforma
 
-## Evidencias de Commits por Integrante
-
-## Ejecucion de Plan de Pruebas 
+### Evidencias de Commits por Integrante
 #### Plataforma Movil
 
 #### Plataforma Web
 
 #### Backend de la Plataforma
 
-## Revision Automatica de Codigo
+### Ejecucion de Plan de Pruebas 
+#### Plataforma Movil
+
+#### Plataforma Web
+
+#### Backend de la Plataforma
+
+### Revision Automatica de Codigo
 #### Plataforma Movil
 
