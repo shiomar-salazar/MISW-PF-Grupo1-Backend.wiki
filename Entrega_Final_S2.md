@@ -8,7 +8,7 @@
 
 ## Release Burndown Chart
 
-## Code Coverage Chart
+## Code Coverage
 #### Plataforma Movil
 
 #### Plataforma Web
