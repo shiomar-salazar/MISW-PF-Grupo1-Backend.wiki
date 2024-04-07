@@ -177,6 +177,7 @@ Evidencia de Cloud Run
 https://github.com/shiomar-salazar/MISW-PF-Grupo1-Movil/blob/main/README.md#flujo-de-trabajo
 
 #### Plataforma Web
+https://github.com/shiomar-salazar/MISW-PF-Grupo1-Web/blob/main/README.md
 
 #### Backend de la Plataforma
 https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/blob/main/README.md
