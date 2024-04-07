@@ -90,6 +90,37 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 #### Backend de la Plataforma
 
+En el Backend de SportApp tenemos actualmente 1 repositorio para los 4 microservicios,  como estrategia de despliegue continuo se configuro una rama por cada microservicio  la cual cuenta con el trigger para activar el proceso de compilacion y deploy, las ramas son las siguientes:
+
+* feature_gestor_usuarios
+* feature_gestor_plan_nutricional
+* feature_gestor_entrenamientos
+* feature_gestor_servicios
+
+A continuación se muestran las evidencias del proceso de despliegue de cada microservicio.
+
+##### Gestor Usuarios
+Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-usuarios**
+Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-usuarios**
+
+Evidencia de Cloud Build
+<img width="1425" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/f173acd7-eb40-4bf7-885d-94a2217e3078">
+
+Evidencia de Cloud Run
+<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/59b45567-c91d-4439-9bf7-48ca58e02b75">
+
+##### Gestor Servicios
+Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-servicios**
+Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-servicios**
+
+Evidencia de Cloud Build
+<img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/2b205a2a-564c-413a-b93e-68a343981c7d">
+
+
+Evidencia de Cloud Run
+<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/17ab9dab-636b-442b-bd50-21637379e30c">
+
+
 ### Evidencias de Commits por Integrante
 #### Plataforma Movil
 
