@@ -169,6 +169,11 @@ Evidencia de Cloud Run
 
 #### Plataforma Web
 
+* Pruebas Unitarias y Cobertura
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/5b39e1c1-7681-4485-8b2b-61f83d622655)
+
+
 #### Backend de la Plataforma
 
 ### Flujo de trabajo y estrategia de versionamiento
