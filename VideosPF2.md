@@ -1,6 +1,7 @@
 # Videos de Evidencia por Semana Proyecto Final 2
 
 ### Semana 1
+https://uniandes.voicethread.com/share/27894558/
 
 ### Semana 2
 
