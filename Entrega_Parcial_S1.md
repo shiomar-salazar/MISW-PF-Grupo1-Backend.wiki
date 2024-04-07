@@ -103,3 +103,12 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 #### Plataforma Web
 
 #### Backend de la Plataforma
+
+### Flujo de trabajo y estrategia de versionamiento
+> Los flujos de Trabajo y versionamiento se pueden ver en los Readme de Cada Repositorio
+#### Plataforma Movil
+https://github.com/shiomar-salazar/MISW-PF-Grupo1-Movil/blob/main/README.md#flujo-de-trabajo
+
+#### Plataforma Web
+
+#### Backend de la Plataforma
