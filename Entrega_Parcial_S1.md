@@ -2,9 +2,15 @@
 
 ## Burndown Chart
 
+![2024-04-07_12h05_41](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/c6ee4b7d-9983-445f-9b00-1e1c1ee5f627)
+
 ## Velocity Chart
 
+![2024-04-07_12h05_56](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d71c3a29-670b-48c8-a2e1-3e865f8fd70e)
+
 ## Value Chart
+
+![2024-04-07_12h07_56](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/68e0cd31-af3f-4d71-b7b1-bb3619c9a1ee)
 
 ## Evidencias de DevOps
 
