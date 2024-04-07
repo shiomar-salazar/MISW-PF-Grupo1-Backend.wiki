@@ -26,6 +26,14 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 ### Evidencias de Integracion Continua
 
 #### Plataforma Movil
+#### Registro de Ejecuciones en GitHub Actions
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/45d5a0fc-dc7a-4712-86d7-74ba8607c08c)
+
+#### Evidencia de Integracion Continua antes merge en PR
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/e13b90dc-c0ee-462f-ae0f-abdbe3289dc8)
+
+#### Pasos de Integracion Continua
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/ff4c664c-628f-423f-8372-e99879e394fa)
 
 #### Plataforma Web
 ##### Ejecución exitosa de pruebas unitarias y cobertura
@@ -51,6 +59,15 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 #### Plataforma Movil
 
+#### Evidencia de Despliegue Continuo antes merge en PR
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/e13b90dc-c0ee-462f-ae0f-abdbe3289dc8)
+
+#### Pasos de Despliegue Continuo
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/fc50aef8-3e47-48ea-8df6-56c6b5f765b3)
+
+#### Resultado de Despliegue Continuo
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d62a62ee-897a-4472-a213-ae7de1a68e54)
+
 #### Plataforma Web
 
 ##### Despliegue de la aplicación en Cloud Run
@@ -63,6 +80,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 ### Evidencias de Commits por Integrante
 #### Plataforma Movil
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/0ddf0a82-c324-49e8-832f-1bceb2d95455)
 
 #### Plataforma Web
 
@@ -70,11 +88,12 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 ### Ejecucion de Plan de Pruebas 
 #### Plataforma Movil
+* Pruebas Unitarias
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/c301024b-d5c0-4bf2-9a39-debf41aa2509)
+
+* Pruebas de Integracion (Intrumentacion)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d4fdb119-c399-4266-a228-17b724096df8)
 
 #### Plataforma Web
 
 #### Backend de la Plataforma
-
-### Revision Automatica de Codigo
-#### Plataforma Movil
-
