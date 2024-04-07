@@ -100,8 +100,8 @@ En el Backend de SportApp tenemos actualmente 1 repositorio para los 4 microserv
 A continuación se muestran las evidencias del proceso de despliegue de cada microservicio.
 
 ##### Gestor Usuarios
-Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-usuarios**
-Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-usuarios**
+* Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-usuarios**
+* Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-usuarios**
 
 Evidencia de Cloud Build
 <img width="1425" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/f173acd7-eb40-4bf7-885d-94a2217e3078">
@@ -110,8 +110,8 @@ Evidencia de Cloud Run
 <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/59b45567-c91d-4439-9bf7-48ca58e02b75">
 
 ##### Gestor Servicios
-Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-servicios**
-Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-servicios**
+* Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-servicios**
+* Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-servicios**
 
 Evidencia de Cloud Build
 <img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/2b205a2a-564c-413a-b93e-68a343981c7d">
@@ -119,6 +119,31 @@ Evidencia de Cloud Build
 
 Evidencia de Cloud Run
 <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/17ab9dab-636b-442b-bd50-21637379e30c">
+
+##### Gestor Plan Nutricional
+* Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-plan-nutricional**
+* Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-plan-nutricional**
+
+Evidencia de Cloud Build
+
+<img width="1424" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/870fde86-c0f1-4dcc-b4d7-8c2a97634c57">
+
+
+Evidencia de Cloud Run
+<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/6a74858b-672e-4f32-89ef-decf8b3bc476">
+
+
+##### Gestor Plan Entrenamientos
+* Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-entrenamientos**
+* Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-entrenamientos**
+
+Evidencia de Cloud Build
+
+<img width="1425" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/3710031f-21d1-4faa-828a-e44ac3a7c73f">
+
+
+Evidencia de Cloud Run
+<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/137dde31-eb8d-44f4-b29c-0166cbdfcaf0">
 
 
 ### Evidencias de Commits por Integrante
