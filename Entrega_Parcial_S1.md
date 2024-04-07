@@ -63,16 +63,16 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 
 #### Backend de la Plataforma
-#### Gestor Usuarios
+* Gestor Usuarios
 <img width="1425" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/80e9467d-85a1-453d-885f-5f241376a01f">
 
-#### Gestor Servicios
+* Gestor Servicios
 <img width="1424" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/565d278c-10f8-456a-a885-8a42ce1e56df">
 
-#### Gestor Plan Nutricional
+* Gestor Plan Nutricional
 <img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/2a0318f4-7bdc-4593-8922-ce59c8efc242">
 
-#### Gestor Plan Entrenamientos
+* Gestor Plan Entrenamientos
 <img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7ad7a4c7-727f-481b-8821-a93cb17e55b1">
 
 
@@ -103,7 +103,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 #### Backend de la Plataforma
 
 
-##### Gestor Usuarios
+* Gestor Usuarios
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-usuarios**
 * Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-usuarios**
 
@@ -113,7 +113,7 @@ Evidencia de Cloud Build
 Evidencia de Cloud Run
 <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/59b45567-c91d-4439-9bf7-48ca58e02b75">
 
-##### Gestor Servicios
+* Gestor Servicios
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-servicios**
 * Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-servicios**
 
@@ -124,7 +124,7 @@ Evidencia de Cloud Build
 Evidencia de Cloud Run
 <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/17ab9dab-636b-442b-bd50-21637379e30c">
 
-##### Gestor Plan Nutricional
+* Gestor Plan Nutricional
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-plan-nutricional**
 * Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-plan-nutricional**
 
@@ -137,7 +137,7 @@ Evidencia de Cloud Run
 <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/6a74858b-672e-4f32-89ef-decf8b3bc476">
 
 
-##### Gestor Plan Entrenamientos
+* Gestor Plan Entrenamientos
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-entrenamientos**
 * Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-entrenamientos**
 
