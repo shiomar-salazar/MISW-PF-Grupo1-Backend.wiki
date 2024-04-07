@@ -26,29 +26,32 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 ### Evidencias de Integracion Continua
 
 #### Plataforma Movil
-#### Registro de Ejecuciones en GitHub Actions
+* Registro de Ejecuciones en GitHub Actions
+
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/45d5a0fc-dc7a-4712-86d7-74ba8607c08c)
 
-#### Evidencia de Integracion Continua antes merge en PR
+* Evidencia de Integracion Continua antes merge en PR
+
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/e13b90dc-c0ee-462f-ae0f-abdbe3289dc8)
 
-#### Pasos de Integracion Continua
+* Pasos de Integracion Continua
+
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/ff4c664c-628f-423f-8372-e99879e394fa)
 
 #### Plataforma Web
-##### Ejecución exitosa de pruebas unitarias y cobertura
+* Ejecución exitosa de pruebas unitarias y cobertura
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/c5a1ddc2-46c9-42f4-a686-2312481f7bce)
 
-##### Ejecución exitosa de pruebas de E2E
+* Ejecución exitosa de pruebas de E2E
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/389ed585-c0d5-4269-9ee4-c025ad531776)
 
-##### Construcción de la imagen de la aplicación
+* Construcción de la imagen de la aplicación
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/0a1ce86f-c671-4398-89cf-aab500cb39c8)
 
-##### Publicación de la imagen en Artifact Registry
+* Publicación de la imagen en Artifact Registry
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/2067e98a-ea94-4d36-b20a-621a5d049f88)
 
@@ -59,24 +62,27 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 #### Plataforma Movil
 
-#### Evidencia de Despliegue Continuo antes merge en PR
+* Evidencia de Despliegue Continuo antes merge en PR
+
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/e13b90dc-c0ee-462f-ae0f-abdbe3289dc8)
 
-#### Pasos de Despliegue Continuo
+* Pasos de Despliegue Continuo
+
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/fc50aef8-3e47-48ea-8df6-56c6b5f765b3)
 
-#### Resultado de Despliegue Continuo
+* Resultado de Despliegue Continuo
+
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d62a62ee-897a-4472-a213-ae7de1a68e54)
 
 #### Plataforma Web
 
-##### Despliegue de la aplicación en Cloud Run
+* Despliegue de la aplicación en Cloud Run
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/085d49d0-fd38-4854-8697-07fa495f5ab3)
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/5e96ab82-dc89-4d9d-9e08-7d6e13e960ae)
 
-#### Backend de la Plataforma
+* Backend de la Plataforma
 
 ### Evidencias de Commits por Integrante
 #### Plataforma Movil
