@@ -63,6 +63,18 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 
 #### Backend de la Plataforma
+#### Gestor Usuarios
+<img width="1425" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/80e9467d-85a1-453d-885f-5f241376a01f">
+
+#### Gestor Servicios
+<img width="1424" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/565d278c-10f8-456a-a885-8a42ce1e56df">
+
+#### Gestor Plan Nutricional
+<img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/2a0318f4-7bdc-4593-8922-ce59c8efc242">
+
+#### Gestor Plan Entrenamientos
+<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7ad7a4c7-727f-481b-8821-a93cb17e55b1">
+
 
 ### Evidencias de Despliegue Continuo
 
@@ -90,14 +102,6 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 #### Backend de la Plataforma
 
-En el Backend de SportApp tenemos actualmente 1 repositorio para los 4 microservicios,  como estrategia de despliegue continuo se configuro una rama por cada microservicio  la cual cuenta con el trigger para activar el proceso de compilacion y deploy, las ramas son las siguientes:
-
-* feature_gestor_usuarios
-* feature_gestor_plan_nutricional
-* feature_gestor_entrenamientos
-* feature_gestor_servicios
-
-A continuación se muestran las evidencias del proceso de despliegue de cada microservicio.
 
 ##### Gestor Usuarios
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-usuarios**
