@@ -7,7 +7,7 @@ Proyecto Final MISW4501 y MISW4502 Grupo 1 (Backend)
 
 ---
 ## Entregables Proyecto Final 2
-* #### [Listado de Videos de Evidencia](VideosPF2)
+* ### [Listado de Videos de Evidencia](VideosPF2)
 ## Sprint 1
 * ### [Backlog Detallado Sprint 1](BacklogS1)
 * ### [Entrega Parcial](Entrega_Parcial_S1)
