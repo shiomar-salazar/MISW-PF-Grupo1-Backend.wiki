@@ -103,7 +103,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 #### Backend de la Plataforma
 
 
-* Gestor Usuarios
+* **Gestor Usuarios**
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-usuarios**
 * Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-usuarios**
 
@@ -113,7 +113,7 @@ Evidencia de Cloud Build
 Evidencia de Cloud Run
 <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/59b45567-c91d-4439-9bf7-48ca58e02b75">
 
-* Gestor Servicios
+* **Gestor Servicios**
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-servicios**
 * Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-servicios**
 
@@ -124,7 +124,7 @@ Evidencia de Cloud Build
 Evidencia de Cloud Run
 <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/17ab9dab-636b-442b-bd50-21637379e30c">
 
-* Gestor Plan Nutricional
+* **Gestor Plan Nutricional**
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-plan-nutricional**
 * Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-plan-nutricional**
 
@@ -137,7 +137,7 @@ Evidencia de Cloud Run
 <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/6a74858b-672e-4f32-89ef-decf8b3bc476">
 
 
-* Gestor Plan Entrenamientos
+* **Gestor Plan Entrenamientos**
 * Utiliza el triguer de cloud Build **misw-pf-grupo1-backend-gestor-entrenamientos**
 * Utiliza el serviciode cloud Run **misw-pf-grupo1-backend-gestor-entrenamientos**
 
@@ -191,7 +191,7 @@ Evidencia de Cloud Run
 https://github.com/shiomar-salazar/MISW-PF-Grupo1-Movil/blob/main/README.md#flujo-de-trabajo
 
 #### Plataforma Web
-https://github.com/shiomar-salazar/MISW-PF-Grupo1-Web/blob/main/README.md#flujo-de-integracion-y-despliegue-continuo
+https://github.com/shiomar-salazar/MISW-PF-Grupo1-Web/blob/main/README.md#flujo-de-trabajo
 
 #### Backend de la Plataforma
 https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/blob/main/README.md#flujo-de-trabajo
