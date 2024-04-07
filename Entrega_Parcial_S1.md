@@ -19,10 +19,10 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 #### Tareas por Integrantes:
 * Haiber Humberto Galindo Sánchez 
   * 3 Historias de Usuario
-  * Historia de Avance de CI/CD Backend
+  * Historia de Avance de CI/CD Web
 * John Guzmán 
   * 2 Historias de Usuario
-  * Historia de Avance de CI/CD Web
+  * Historia de Avance de CI/CD Backend
 * Jorge M. Carrillo 
   * 2 Historias de Usuario
 * Shiomar Salazar Castillo
