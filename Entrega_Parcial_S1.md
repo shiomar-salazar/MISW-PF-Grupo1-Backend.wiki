@@ -173,6 +173,9 @@ Evidencia de Cloud Run
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/5b39e1c1-7681-4485-8b2b-61f83d622655)
 
+* Pruebas E2E
+
+![Pruebas_E2E](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/f7f63597-c65a-49a9-9ccb-ab55bcf35016)
 
 #### Backend de la Plataforma
 
