@@ -82,7 +82,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/5e96ab82-dc89-4d9d-9e08-7d6e13e960ae)
 
-* Backend de la Plataforma
+#### Backend de la Plataforma
 
 ### Evidencias de Commits por Integrante
 #### Plataforma Movil
