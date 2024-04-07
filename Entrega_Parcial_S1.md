@@ -179,6 +179,8 @@ Evidencia de Cloud Run
 
 #### Backend de la Plataforma
 
+> Al momento de hacer esta entrega no se tienen las pruebas Unitarias correspondiente del Backend del sistema, las evidencias de las pruebas de esta parte del proyecto se veran en la entrega final del Sprint 1 y en entregas posteriores.
+
 ### Flujo de trabajo y estrategia de versionamiento
 > Los flujos de Trabajo y versionamiento se pueden ver en los Readme de Cada Repositorio
 #### Plataforma Movil
