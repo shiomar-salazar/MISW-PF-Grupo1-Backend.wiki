@@ -102,3 +102,9 @@ Los canales de comunicación que se utilizaran son:
             <td align="justify">Canal utilizado para grabar las sustentaciones de la semana.</td>
         </tr> 
     </table>
+
+### Enlace a Repositorio de Web:
+https://github.com/shiomar-salazar/MISW-PF-Grupo1-Web
+
+### Enlace a Repositorio de Movil:
+https://github.com/shiomar-salazar/MISW-PF-Grupo1-Movil
