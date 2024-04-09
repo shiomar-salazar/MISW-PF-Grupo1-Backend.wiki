@@ -44,7 +44,7 @@ Se implementarán las pruebas unitarias que permitirán garantizar la calidad de
 	<tbody>
 		<tr>
 			<td>Endpoint</td>
-			<td>{{HOST_SERVICIOS}}/servicios</td>
+			<td>https://misw-pf-grupo1-backend-gestor-servicios-klme3r4qta-uc.a.run.app/servicios</td>
 		</tr>
 		<tr>
 			<td>Método HTTP</td>
