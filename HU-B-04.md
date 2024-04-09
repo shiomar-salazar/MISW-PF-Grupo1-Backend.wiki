@@ -110,19 +110,19 @@ HTTP ResponseCode: 401
 	"msg": "El token es obligatorio, por favor valide e intente nuevamente."
 }
 ----------------------------------------------------------------------------------------------------------------------------------------
-Token no suministrado
+No autorizado
 HTTP ResponseCode: 401
 {
 	"msg": "El token proporcionado no es valido o esta vencido, por favor valide e intente nuevamente."
 }
 ----------------------------------------------------------------------------------------------------------------------------------------
-No autorizado
+No tiene permisos para realizar la operación
 HTTP ResponseCode: 403
 {
 	"msg": "No esta autorizado para ralizar esta operación, por favor valide con el administrador del sistema."
 }
 ----------------------------------------------------------------------------------------------------------------------------------------
-Error interno
+Error consumiendo el servicio de gestor de usuarios
 HTTP ResponseCode: 500
 {
 	"msg": "Error al consumir servicio externo, por favor revise los logs."
