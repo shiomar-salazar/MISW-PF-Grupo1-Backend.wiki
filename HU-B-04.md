@@ -40,7 +40,7 @@ Se implementarán las pruebas unitarias que permitirán garantizar la calidad de
 	<tbody>
 		<tr>
 			<td>Endpoint</td>
-			<td>{{HOST_ENTRENAMIENTOS}}/entrenamientos/plan-entrenamiento/crear</td>
+			<td>https://misw-pf-grupo1-backend-gestor-entrenamientos-klme3r4qta-uc.a.run.app/entrenamientos/plan-entrenamiento</td>
 		</tr>
 		<tr>
 			<td>Método HTTP</td>
