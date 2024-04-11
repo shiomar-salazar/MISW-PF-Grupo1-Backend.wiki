@@ -4,20 +4,20 @@
 | Nombre      | Homepage (Calendario) Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de visualizar mi homepage desde la aplicación móvil, con el calendario de entrenamientos y alimentación **Para** poder acceder de forma sencilla a mi plan de entrenamiento y seguir mi plan de alimentación de forma conveniente |
 | Puntos      | 3 |
-|Criterios de aceptación | |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|Criterios de aceptación | La pantalla de home debe ser accesible despues de un login exitoso. |
+| | La pantalla de Home debe tener un saludo con el nombre del Uusario que se autentico. |
+| | La pantalla de Home debe tener una seccion para el entrenamiento del dia. |
+| | La pantalla de Home debe tener una seccion para la alimentacion del dia. |
+| | La pantalla de Home debe tener una seccion para los eventos cercanos a la region del usuario. |
+| | La seccion de eventos cercanos debe permitir la funcionalidad de ver un mini detalle de al menos 4 eventos diferentes. |
+| | La seccion de Eventos cercanos debe tener un boton que permita navegar al listado de todos los eventos de la zona. |
+| | La pantalla de Home debe tener una seccion para los eventos registrados del usuario. |
+| | La seccion de eventos registrados debe permitir la funcionalidad de ver un mini detalle de al menos 4 eventos diferentes. |
+| | La seccion de Eventos registrados debe tener un boton que permita navegar al listado de todos los eventos de la zona. |
+| | La seccion de Eventos registrados solo debe estar disponibles para usuarios del Plan Premium anual. |
+| | La pantalla de Home debe tener una seccion para la visualizacion y la creacion de Planes de Entrenamiento. |
+| | La pantalla de Home debe tener una seccion para la visualizacion y la creacion de Planes de Alimentacion. |
+| | La pantalla de home debe tener una seccion para poder visualizar el perfil del usuario. |
 ***
 #### Actividades
 - [ ] Creacion de la interfaz de usuario en la aplicación móvil para la homepage.
