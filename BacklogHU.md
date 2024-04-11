@@ -11,7 +11,7 @@
 | [HU-M-07](HU-M-07) | Ver Eventos Registrados             | 3 | 3 |
 | [HU-M-08](HU-M-08) | Listado de Sugerencias Movil        | 2 | 2 |
 | [HU-M-09](HU-M-09) | Crear Plan de Alimentacion Movil    | 3 | 3 |
-| [HU-M-11](HU‐M‐10) | Resultados de Alimentacion Movil    | 2 | 2 |
+| [HU-M-10](HU‐M‐10) | Resultados de Alimentacion Movil    | 2 | 2 |
 | [HU-W-01](HU-W-01) | Inicio de Sesion Web                | 3 | 3 |
 | [HU-W-02](HU-W-02) | Registro de Usuario Web             | 3 | 6 |
 | [HU-W-03](HU-W-03) | Registro de Servicio Web            | 3 | 6 |
