@@ -18,9 +18,9 @@
 
 ***
 #### Actividades
-- [ ] Creacion del serivicio de creacion de plan de entrenamiento.
-- [ ] Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
-- [ ] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
+- [x] Creacion del serivicio de creacion de plan de entrenamiento.
+- [x] Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
+- [x] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
 ***
 #### Pruebas a Realizar
 **Pruebas Unitarias**
