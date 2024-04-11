@@ -4,7 +4,7 @@
 |-------------|-----------------------------|------------------|-----------------|
 | [HU-M-03](HU-M-03) | Homepage (Calendario) Movil         | 3 | 3 |
 | [HU-M-04](HU-M-04) | Registro de Sesion Deportiva Movil  | 3 | 3 |
-| [HU-M-11](HU‐M‐10) | Resultados de Alimentacion Movil    | 2 | 2 |
+| [HU-M-10](HU‐M‐10) | Resultados de Alimentacion Movil    | 2 | 2 |
 | [HU-W-04](HU-W-04) | Crear Plan de Entrenamiento Web     | 3 | 3 |
 | [HU-W-05](HU-W-05) | Homepage (Calendario) Web           | 3 | 3 |
 | [HU-W-11](HU‐W‐11) | Resultados de Alimentacion Web      | 2 | 2 |
