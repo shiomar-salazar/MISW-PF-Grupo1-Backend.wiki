@@ -21,9 +21,9 @@
 | | De manera transitoria y hasta que esta Historia de Usuario este terminada, el servicio debe responder HTTP Codigo 501. |
 ***
 #### Actividades
-- [ ] Creacion del serivicio de Registro de Servicio.
-- [ ] Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
-- [ ] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
+- [x] Creacion del serivicio de Registro de Servicio.
+- [x] Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
+- [x] Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio.
 ***
 #### Pruebas a Realizar
 **Pruebas Unitarias**
