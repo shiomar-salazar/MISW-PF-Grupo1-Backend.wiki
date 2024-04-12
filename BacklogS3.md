@@ -11,9 +11,9 @@
 | [HU-W-08](HU-W-08) | Ver Eventos Registrados             | 3 | 3 |
 | [HU-W-09](HU-W-09) | Listado de Sugerencias Web          | 2 | 2 |
 | [HU-W-10](HU-W-10) | Crear Plan de Alimentacion Web      | 3 | 3 |
-| [HU-B-08](HU‐B‐08) | Resultados de Entrenamiento Backend | 2 | 2 |
 | [HU-B-09](HU‐B‐09) | Listado de Sugerencias Backend      | 2 | 2 |
-| [HU-B-10](HU‐B‐10) | Crear Plan de Alimentacion Backend  | 2 | 2 |
+| [HU-B-07](HU‐B‐07) | Generar Alerta/Notificacion Backend | 3 | 3 |
+| [HU-B-06](HU-B-06) | Agendar Servicio Backend            | 2 | 2 |
 | [HU-D-01](HU‐D‐01) | Pipeline de CI/CD Movil             | 5 | 5 |
 | [HU-D-02](HU‐D‐02) | Pipeline de CI/CD Web               | 5 | 5 |
 | | **Total**                                         | **43** | **43** |
