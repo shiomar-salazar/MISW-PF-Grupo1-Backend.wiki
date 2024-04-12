@@ -16,7 +16,7 @@
 | | El campo de retroalimentacion debe ser un menu desplegable con diferentes opciones de retroalimentacion del ejercicio.  |
 | | La pantalla de Registro de Entrenamiento debe contener un campo debe tener un boton de registrar. |
 | | El boton de registrar debe enviar la solicitud al API de Backend para guardar este resultado. |
-| | La comunicacion con el API backend debe ser Asincrona. |
+| | La comunicacion con el API backend debe ser sincrona. |
 | | En caso de error se debe desplegar un mensaje que diga error intente de nuevo. |
 | | En caso de Exito se debe desplegar un mensajes que diga Operacion Exitosa. |
 | | La pantalla de Registro de Entrenamiento debe contener un boton de cancelar que nos debe llevar al menu de Home. |
