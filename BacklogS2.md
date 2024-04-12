@@ -14,5 +14,7 @@
 | [HU-B-10](HU‐B‐10) | Crear Plan de Alimentacion Backend  | 2 | 2 |
 | | **Total**                                         | **24** | **24** |
 
+> Durante el Desarrollo del Sprint 1, el equipo determino que el uso de peticiones desde la Aplicacion Movil hasta el backed de forma asincrona representa mucho riesgo a la estabilidad de la misma, es por esto se a partir de ahora todas las peticiones de Movil a Backend seran realizadas de forma sincrona, requiriendo retrabajar parte de la entrega del sprint 1.
+
 ## Enlace al tablero de trabajo:
 https://github.com/users/shiomar-salazar/projects/6/views/3
