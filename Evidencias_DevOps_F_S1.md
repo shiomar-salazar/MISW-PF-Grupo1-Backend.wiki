@@ -22,13 +22,12 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 ### Plataforma Web
 
-
 ### Backend de la Plataforma
-
 
 ## Evidencias de Commits por Integrante
 ### Plataforma Movil
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/956bbf04-33bb-448e-98df-2120c8b578a0)
 
 #### Plataforma Web
 
@@ -38,6 +37,22 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 ## Ejecucion de Plan de Pruebas 
 ### Plataforma Movil
+#### Pruebas Unitarias.
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/eda5e511-8e96-4312-9fe4-a342cc864f8a)
+
+#### Pruebas de Integracion (Instrumentacion).
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/8253bd00-2088-481d-8f19-52b2fb629628)
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/63383c25-dd67-4377-8ec7-e9da050638fb)
+
+
+#### Pruebas de Exploracion Automatizadas.
+
+[Reporte](https://console.firebase.google.com/u/1/project/proyecto2-grupo1/testlab/histories/bh.b489b81ff47c68ea/matrices/6234928470721082386/executions/bs.973d4fcf07bc1a49?hl=es-419)
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/c5c0cd73-7900-49d7-8b97-e85d2018af03)
 
 
 ### Plataforma Web
