@@ -15,7 +15,7 @@
 | | El campo de ml de Agua debe acpetar unicamente valores numericos. |
 | | La pantalla de Resultados de Alimentacion debe tener un boton de Registrar. |
 | | El boton de registrar debe hacer el llamada al API de backend para guardar la informacion registrada. |
-| | La llamada al Backend debe hacerse de forma Asincrona. |
+| | La llamada al Backend debe hacerse de forma sincrona. |
 | | En caso de error en la comununicacion con el Backend, se debe desplegar un mensaje de error. |
 | | En caso de que la comunicacion con el Backend sea exitosa, se debe desplegar un mensaje de Operacion Exitosa. |
 | | La pantalla de Resultados de Alimentacion debe tener un boton de Cancelar. |
