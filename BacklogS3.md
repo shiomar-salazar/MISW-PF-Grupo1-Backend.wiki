@@ -8,7 +8,7 @@
 | [HU-M-08](HU-M-08) | Listado de Sugerencias Movil        | 2 | 2 |
 | [HU-W-06](HU-W-06) | Agendar Servicio Web                | 3 | 3 |
 | [HU-W-07](HU-W-07) | Generar Alerta/Notificacion Web     | 3 | 3 |
-| [HU-W-08](HU-W-08) | Ver Eventos Registrados             | 3 | 3 |
+| [HU-W-08](HU-W-08) | Ver Eventos Registrados Web         | 3 | 3 |
 | [HU-W-09](HU-W-09) | Listado de Sugerencias Web          | 2 | 2 |
 | [HU-W-10](HU-W-10) | Crear Plan de Alimentacion Web      | 3 | 3 |
 | [HU-B-09](HU‐B‐09) | Listado de Sugerencias Backend      | 2 | 2 |
