@@ -14,9 +14,7 @@
 | [HU-B-09](HU‐B‐09) | Listado de Sugerencias Backend      | 2 | 2 |
 | [HU-B-07](HU‐B‐07) | Generar Alerta/Notificacion Backend | 3 | 3 |
 | [HU-B-06](HU-B-06) | Agendar Servicio Backend            | 2 | 2 |
-| [HU-D-01](HU‐D‐01) | Pipeline de CI/CD Movil             | 5 | 5 |
-| [HU-D-02](HU‐D‐02) | Pipeline de CI/CD Web               | 5 | 5 |
-| | **Total**                                         | **44** | **44** |
+| | **Total**                                         | **34** | **34** |
 
 ## Enlace al tablero de trabajo:
 https://github.com/users/shiomar-salazar/projects/6/views/4
