@@ -1,4 +1,6 @@
 # Retrospectiva de Final de Sprint - Sprint 1
+https://miro.com/app/board/uXjVKUhdWqA=/?share_link_id=969806169365
+
 ## Diagrama Estrella
 
 ## Resumen de la Retrospectiva
