@@ -26,7 +26,21 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 #### Evidencia de Pasos de Integragracion Continua
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/25756528-043c-4fca-9427-373f2c97905e)
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/dbf20f28-d526-41a6-8a06-4324146017aa)
+
+#### Evidencia de Pasos de Despliegue Continuo
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/be1ca071-8024-4f54-9fba-c7e077a792ac)
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/3763254f-fbff-45b2-944c-2711f2f90d7a)
+
+#### Resultado Final del Pipeline de CI/CD
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/4f7860fe-23d9-474a-bffe-bdf4c06a7f77)
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/f9e6b9dd-064d-4c2c-aa21-8458547dd9ac)
 
 ### Plataforma Web
 
@@ -38,11 +52,6 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/956bbf04-33bb-448e-98df-2120c8b578a0)
 
 #### Plataforma Web
-
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/25756528-043c-4fca-9427-373f2c97905e)
-
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/dbf20f28-d526-41a6-8a06-4324146017aa)
-
 
 
 #### Backend de la Plataforma
