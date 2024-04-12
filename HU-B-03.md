@@ -62,13 +62,25 @@ Se implementarán las pruebas unitarias que permitirán garantizar la calidad de
 {
     "nombre": "Carrera los Andes",
     "descripcion": "Carrera benefica a favor de los niños de cancer, se iniciara en el Parque Campella atravesando diversas calles",
-    "frecuencia": "5",
+    "frecuencia": "Mensual",
     "costo": "25000 COP",
-    "numero_minimo_participantes": 20,
-    "numero_maximo_participantes": 60,
-    "lugar": "El Salitre",
-    "fecha": "2024-03-27 08:00:00",
-    "id_usuario": "d0d85122-eafd-11ee-a951-0242ac120002"
+    "numero_minimo_participantes": 1,
+    "numero_maximo_participantes": 10,
+    "lugar": "Bogotá - El Salitre",
+    "fecha": "2024-04-13",
+    "id_usuario": "fc51d940-f755-11ee-bea5-2528b3b3fb6c",
+    "horario": [
+        "8:00:00 a. m.",
+        "9:00:00 a. m.",
+        "10:00:00 a. m.",
+        "11:00:00 a. m.",
+        "12:00:00 p. m.",
+        "1:00:00 p. m.",
+        "2:00:00 p. m.",
+        "3:00:00 p. m.",
+        "4:00:00 p. m.",
+        "5:00:00 p. m."
+    ]
 }
                 </code>
 				</pre>
@@ -85,14 +97,26 @@ HTTP ResponseCode: 200
     "costo": "25000 COP",
     "descripcion": "Carrera benefica a favor de los niños de cancer, se iniciara en el Parque Campella atravesando diversas calles",
     "estado": "ACT",
-    "fecha": "2024-03-27 08:00:00",
-    "frecuencia": "5",
-    "id": "350c7228-8eab-4db8-8220-90deaece0867",
-    "id_usuario": "d0d85122-eafd-11ee-a951-0242ac120002",
-    "lugar": "El Salitre",
+    "fecha": "2024-04-13 00:00:00",
+    "frecuencia": "Mensual",
+    "horario": [
+        "8:00:00 a. m.",
+        "9:00:00 a. m.",
+        "10:00:00 a. m.",
+        "11:00:00 a. m.",
+        "12:00:00 p. m.",
+        "1:00:00 p. m.",
+        "2:00:00 p. m.",
+        "3:00:00 p. m.",
+        "4:00:00 p. m.",
+        "5:00:00 p. m."
+    ],
+    "id": "fdc00d92-edf2-4ac4-9a4a-f4e1c09f4612",
+    "id_usuario": "fc51d940-f755-11ee-bea5-2528b3b3fb6c",
+    "lugar": "Bogotá - El Salitre",
     "nombre": "Carrera los Andes",
-    "numero_maximo_participantes": 60,
-    "numero_minimo_participantes": 20
+    "numero_maximo_participantes": 10,
+    "numero_minimo_participantes": 1
 }
 ----------------------------------------------------------------------------------------------------------------------------------------
 Párametros de entrada invalidos
