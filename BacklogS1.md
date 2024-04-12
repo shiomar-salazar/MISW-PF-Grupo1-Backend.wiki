@@ -14,5 +14,12 @@
 | [HU-B-04](HU-B-04) | Crear Plan de Entrenamiento Backend | 2 | 2 |
 | | **Total**                                         | **26** | **32** |
 
+> El equipo decididio trae dos HU del Sprint 3 dado a que tuvimos 2 semanas de avance antes de iniciar oficialmente el Sprint 1
+
+| Codigo      | Nombre de HU                | Puntos Asignados | Puntos de Valor |
+|-------------|-----------------------------|------------------|-----------------|
+| [HU-D-01](HU‐D‐01) | Pipeline de CI/CD Movil             | 5 | 5 |
+| [HU-D-02](HU‐D‐02) | Pipeline de CI/CD Web               | 5 | 5 |
+
 ## Enlace al tablero de trabajo:
 https://github.com/users/shiomar-salazar/projects/6/views/2
