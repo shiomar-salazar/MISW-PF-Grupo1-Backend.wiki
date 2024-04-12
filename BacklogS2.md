@@ -12,7 +12,7 @@
 | [HU-B-08](HU‐B‐08) | Resultados de Entrenamiento Backend | 2 | 2 |
 | [HU-B-11](HU‐B‐11) | Resultados  de Alimentacion Backend | 2 | 2 |
 | [HU-B-10](HU‐B‐10) | Crear Plan de Alimentacion Backend  | 2 | 2 |
-| | **Total**                                         | **25** | **25** |
+| | **Total**                                         | **24** | **24** |
 
 ## Enlace al tablero de trabajo:
 https://github.com/users/shiomar-salazar/projects/6/views/3
