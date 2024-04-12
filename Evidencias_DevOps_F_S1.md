@@ -20,6 +20,14 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 ### Plataforma Movil
 
+#### Evidencia de Ejecucion de Flujos Automatizados de CI/CD
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/641d19f8-5120-4b1a-bac6-34b640c81fb1)
+
+#### Evidencia de Pasos de Integragracion Continua
+
+
+
 ### Plataforma Web
 
 ### Backend de la Plataforma
@@ -30,6 +38,11 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/956bbf04-33bb-448e-98df-2120c8b578a0)
 
 #### Plataforma Web
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/25756528-043c-4fca-9427-373f2c97905e)
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/dbf20f28-d526-41a6-8a06-4324146017aa)
+
 
 
 #### Backend de la Plataforma
