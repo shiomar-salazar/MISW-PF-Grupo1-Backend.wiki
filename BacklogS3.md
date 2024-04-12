@@ -16,7 +16,7 @@
 | [HU-B-06](HU-B-06) | Agendar Servicio Backend            | 2 | 2 |
 | [HU-D-01](HU‐D‐01) | Pipeline de CI/CD Movil             | 5 | 5 |
 | [HU-D-02](HU‐D‐02) | Pipeline de CI/CD Web               | 5 | 5 |
-| | **Total**                                         | **43** | **43** |
+| | **Total**                                         | **44** | **44** |
 
 ## Enlace al tablero de trabajo:
 https://github.com/users/shiomar-salazar/projects/6/views/4
