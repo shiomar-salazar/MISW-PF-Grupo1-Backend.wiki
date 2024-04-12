@@ -12,7 +12,7 @@ Proyecto Final MISW4501 y MISW4502 Grupo 1 (Backend)
 * ### [Backlog Detallado Sprint 1](BacklogS1)
 * ### [Entrega Parcial](Entrega_Parcial_S1)
 * ### Entrega Final
-  * [Graficas de Avance](Graficas_F_S1)
+  * [Graficas de Cierre](Graficas_F_S1)
   * [Evidencias de DevOps](Evidencias_DevOps_F_S1)
   * [Code Coverage](Code_coverage_F_S1)
   * [Retrospectiva](Retro_F_S1)
