@@ -3,7 +3,9 @@
 ### Semana 1
 https://uniandes.voicethread.com/share/27894558/
 
-### Semana 2
+### Semana 2 (Evidencias)
+
+### Semana 2 (Demos)
 
 ### Semana 3
 
