@@ -41,11 +41,7 @@ Se implementarán las pruebas unitarias que permitirán garantizar la calidad de
 | ID          | HU-B-02 |
 |-------------|------|
 | Enpoint      | https://misw-pf-grupo1-backend-gestor-usuarios-klme3r4qta-uc.a.run.app/usuarios/login |
-|Request      | |
-| Response      ||
-| Validacion de Datos      | `{`
-    `"msg": "Contrasena Invalido"`
-`}`|
-| Validacion de Datos      | `{`
-    `"msg": "Email Invalido"`
-`}`|
+| Request      | <img width="1254" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/6e01f529-b280-4a56-9258-3ac7c6132e53">|
+| Response      | <img width="1258" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/50cc2198-a645-4ef1-bb15-fddceb92304d">|
+| Validación de Datos      | <img width="1251" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/48690f17-35dd-449c-a8cf-6e96cb52b711">|
+| Validación de Datos      | <img width="1251" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/11aa3411-5971-4826-8123-2917e462bd22">|
