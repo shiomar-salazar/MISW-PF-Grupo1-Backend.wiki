@@ -19,4 +19,7 @@
 
 > Se puede observar como de los 94 PHU planeados, despues del Sprint 1 nos quedan 61.
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/4f6abd49-4f75-4353-a270-437b6aa79108)
+
+
 
