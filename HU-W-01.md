@@ -70,9 +70,6 @@ Se implementarán las pruebas de exploración sistemática de interfaz gráfica 
 
 | ID          | HU-W-01 |
 |-------------|------|
-| Validación de email      | 
-<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/160c2b0b-116e-446c-8514-59dc25874fcd">n |
-| Validacion de Password | 
-<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/187a8a94-fc66-4cc0-bb63-edf0d78c3abb">|
-| Login Exitoso      | 
-<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/4b8595a0-ac9f-4bc9-8f36-ad1439b448e5">|
+| Validación de email | <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/160c2b0b-116e-446c-8514-59dc25874fcd">n |
+| Validacion de Password | <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/187a8a94-fc66-4cc0-bb63-edf0d78c3abb">|
+| Login Exitoso      | <img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/4b8595a0-ac9f-4bc9-8f36-ad1439b448e5">|
