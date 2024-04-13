@@ -35,3 +35,35 @@ Se implementarán las pruebas unitarias que permitirán garantizar la calidad de
 ***
 #### MockUp de Interfaz Grafica
 > Dado a este es un servicio de Backend que no esta en contacto con el usuario no posee una interfaz de usuario, por esta razon la seccion esta vacia.
+
+### Ejemplo de Request y Response
+
+| ID          | HU-B-02 |
+|-------------|------|
+| Enpoint      | https://misw-pf-grupo1-backend-gestor-usuarios-klme3r4qta-uc.a.run.app/usuarios/login |
+|Request      | ```curl --location 'https://misw-pf-grupo1-backend-gestor-usuarios-klme3r4qta-uc.a.run.app/usuarios/login' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcxMjExMTgyNSwianRpIjoiNGI3MWRiZmYtZDI2Mi00NDM1LWFkN2UtYzYxNTA0MmM4OTYzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjEyMzQ1NiIsIm5iZiI6MTcxMjExMTgyNSwiY3NyZiI6IjhlZDFkMmY2LWYxMGMtNDM4MC1hNGIyLTViYmRkMzRkNmNiNSIsImV4cCI6MTcxMjExMjcyNX0._9CxephHukeMKcAkKC-ZJrUZs4c6VOk2n2W-3fUgV6g' \
+--data-raw '{
+    "email":"asd@asd.com",
+    "password":"123456"
+}' ´´´|
+
+| Response      |``` {
+    "id": "af7dca12-f93e-11ee-b8c3-0f3a9d39012b",
+    "nombres": "Prueba",
+    "tipo_plan": "Basico",
+    "tipo_usuario": "Deportista",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZF91c3VhcmlvIjoiYWY3ZGNhMTItZjkzZS0xMWVlLWI4YzMtMGYzYTlkMzkwMTJiIiwiZXhwIjoxNzEyOTgyNzQzfQ.yOvBgKpLHphy7qeZRH4bQNOkDswkSnaurpsxTIMhiPM"
+}´´´|
+| Validacion de Datos      | ```{
+    "msg": "Contrasena Invalido"
+}´´´ 
+
+```{
+    "msg": "Email Invalido"
+}´´´
+
+
+
+|
