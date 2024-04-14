@@ -25,7 +25,7 @@ Evidencia Coverage
 
 Evidencia Coverage
 
-<img width="823" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/b721f4a4-1ada-4791-b93e-ca52e5979039">
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/45ea37f0-56d5-4863-a0fd-ca27592c7e6f)
 
 * Gestor Plan Nutricional
 
