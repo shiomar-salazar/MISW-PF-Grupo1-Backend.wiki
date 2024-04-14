@@ -6,6 +6,7 @@ https://uniandes.voicethread.com/share/27894558/
 ### Semana 2 (Evidencias)
 
 ### Semana 2 (Demos)
+https://uniandes.voicethread.com/share/27925953/
 
 ### Semana 3 
 
