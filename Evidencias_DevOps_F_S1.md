@@ -113,7 +113,7 @@ Evidencia CI/CD
 * > **Service** misw-pf-grupo1-backend-gestor-entrenamientos
 
 Evidencia Coverage
-<img width="823" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/b721f4a4-1ada-4791-b93e-ca52e5979039">
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/c363abe4-f8fe-406a-afca-4609a0e26fb6)
 
 
 Evidencia CI/CD
