@@ -37,3 +37,4 @@ Se deben implememntar pruebas que permitan validar el comportamiento del sistema
 Se debe permitir que se realice el flujo completo de la funcionalidad que para este escenario, consta de ingresar a la pantalla principal de la aplicacion, seleccionar la opción de registro de entrenamiento, realizar la creación del plan de entrenamiento, guardar los cambios y volver al home.
 
 #### MockUp de Interfaz Grafica
+![plan_entrenamiento](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/e1d85fea-12e2-4245-8a19-024819382ed2)
