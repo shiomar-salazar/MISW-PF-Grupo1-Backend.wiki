@@ -6,6 +6,8 @@
 
 ## Plataforma Web
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/27da466b-590b-4ccc-8f61-cf1c22a3caad)
+
 ## Backend de la Plataforma
 * Gestor Usuarios
 
