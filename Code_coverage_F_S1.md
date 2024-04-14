@@ -17,7 +17,7 @@ Evidencia Coverage
 * Gestor Servicios
 
 Evidencia Coverage
-<img width="759" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/4fd1eded-fafc-4616-8ffb-a741093d85c2">
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/4ff58ec2-efe1-4961-b0a4-24d19e182c38)
 
 
 * Gestor Plan Entrenamiento
