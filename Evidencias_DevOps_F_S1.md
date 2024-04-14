@@ -46,7 +46,11 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 #### Evidencia de Eventos de CI/CD
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/9cf8cf79-c619-41db-b6c8-2dc7511c1b3b)
+
+
 #### Pasos de CI/CD
+
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/bd39794c-c5ef-40ed-97d7-4c825c306a23)
 
 ### Backend de la Plataforma
