@@ -45,30 +45,28 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 ### Plataforma Web
 
 ### Backend de la Plataforma
-* Gestor Usuarios
+#### Gestor Usuarios
 * > **Trigger** misw-pf-grupo1-backend-gestor-usuarios
 * > **Service** misw-pf-grupo1-backend-gestor-usuarios
 
 Evidencia CI/CD
 <img width="1428" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/cbaf389e-31b6-4c39-abc2-c0dc58a7a2fc">
 
-
-
-* Gestor Servicios
+#### Gestor Servicios
 * > **Trigger** misw-pf-grupo1-backend-gestor-servicios
 * > **Service** misw-pf-grupo1-backend-gestor-servicios
 
 Evidencia CI/CD
 <img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/ba13f3f1-a0c3-4a5e-a058-e3d06b411639">
 
-* Gestor Plan Entrenamiento
+#### Gestor Plan Entrenamiento
 * > **Trigger** misw-pf-grupo1-backend-gestor-entrenamientos
 * > **Service** misw-pf-grupo1-backend-gestor-entrenamientos
 
 Evidencia CI/CD
 <img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7fd00352-3cb8-40cf-b991-1e02fd039afc">
 
-* Gestor Plan Nutricional
+#### Gestor Plan Nutricional
 * > **Trigger** misw-pf-grupo1-backend-gestor-plan-nutricional
 * > **Service** misw-pf-grupo1-backend-gestor-plan-nutricional
 
@@ -107,9 +105,24 @@ Evidencia CI/CD
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/c5c0cd73-7900-49d7-8b97-e85d2018af03)
 
 ### Plataforma Web
+#### Pruebas Unitarias
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/a95d9288-6836-4afc-815f-47023949d646)
+
+#### Pruebas E2E
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/51cdb528-83e7-49f0-a0d4-c51e38c0b22c)
 
 ### Backend de la Plataforma
+#### Pruebas Unitarias
+* Gestor Usuarios
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/a14b2c0c-8c60-4031-a8b2-ccfcf224b9c3)
+
+* Gestor Servicios
+
+* Gestor de Plan Nutricional
+
+* Gestor de Plan Entrenamiento
 
 
 ## Flujo de trabajo y estrategia de versionamiento
