@@ -123,7 +123,7 @@ Evidencia CI/CD
 * Gestor de Plan Nutricional
 
 * Gestor de Plan Entrenamiento
-
+N/A
 
 ## Flujo de trabajo y estrategia de versionamiento
 > Los flujos de Trabajo y versionamiento se pueden ver en los Readme de Cada Repositorio
