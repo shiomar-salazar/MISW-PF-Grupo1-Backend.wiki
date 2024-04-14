@@ -24,5 +24,15 @@
 - Creacion de pruebas Unitarias que prueben el correcto funcionaiento del servicio.
 - Creacion de pruebas Unitarias que prueben el el correcto manejo de errores y condiciones limites del servicio. 
 ***
+
+#### Pruebas a Realizar
+**Pruebas Unitarias**
+
+Se implementarán las pruebas unitarias que permitirán garantizar la calidad de las funcionalidades que hacen parte del backend de Resultados de Entrenamiento. Estas pruebas harán parte del código de la aplicación y se lanzarán de forma automatizada a través el pipeline de despliegue que contendrá todos los pasos para ejecutar la pruebas haciendo uso de los frameworks de Pytest:
+
+* Correcto Funcionamiento
+* Manejo de errores
+* Validacion de Token de Autorizacion.
+
 #### MockUp de Interfaz Grafica
 > Dado a este es un servicio de Backend que no esta en contacto con el usuario no posee una interfaz de usuario, por esta razon la seccion esta vacia.
