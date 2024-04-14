@@ -116,14 +116,20 @@ Evidencia CI/CD
 ### Backend de la Plataforma
 #### Pruebas Unitarias
 * Gestor Usuarios
+
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/a14b2c0c-8c60-4031-a8b2-ccfcf224b9c3)
 
 * Gestor Servicios
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/3756a7bb-8510-4bb6-a422-e6e1bb77516d)
+
 * Gestor de Plan Nutricional
 
-* Gestor de Plan Entrenamiento
 N/A
+
+* Gestor de Plan Entrenamiento
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/9e8c32ce-374c-4262-b315-ae1e05d21e94)
 
 ## Flujo de trabajo y estrategia de versionamiento
 > Los flujos de Trabajo y versionamiento se pueden ver en los Readme de Cada Repositorio
