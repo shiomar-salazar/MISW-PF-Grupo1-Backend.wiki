@@ -1,7 +1,8 @@
 # Retrospectiva de Final de Sprint - Sprint 1
-https://miro.com/app/board/uXjVKUhdWqA=/?share_link_id=969806169365
 
 ## Diagrama Estrella
+![PF2_Sprint1_Retro](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/da5f54fe-8a6f-4df2-80de-ef5c2eb6ded4)
+
 
 ## Resumen de la Retrospectiva
 | Pregunta                                      | Respuesta Unificada como Equipo |
