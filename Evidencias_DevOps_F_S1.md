@@ -100,7 +100,8 @@ Evidencia CI/CD
 * > **Service** misw-pf-grupo1-backend-gestor-servicios
 
 Evidencia Coverage
-<img width="759" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/4fd1eded-fafc-4616-8ffb-a741093d85c2">
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/fe5ddd98-85a4-49d4-a87d-de97f4b5d394)
+
 
 
 Evidencia CI/CD
