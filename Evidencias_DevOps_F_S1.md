@@ -55,6 +55,8 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 
 #### Backend de la Plataforma
+> Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada.
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/19a40fe3-069a-4176-a063-61ed14a60df5)
 
 
 ## Ejecucion de Plan de Pruebas 
@@ -76,9 +78,8 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/c5c0cd73-7900-49d7-8b97-e85d2018af03)
 
-
 ### Plataforma Web
-
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/33dc0e6b-1c62-43a5-86ed-a18ed4dc8811)
 
 
 ### Backend de la Plataforma
@@ -119,8 +120,6 @@ Evidencia Coverage
 Evidencia CI/CD
 <img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7fd00352-3cb8-40cf-b991-1e02fd039afc">
 
-
-
 * Gestor Plan Nutricional
 * > **Trigger** misw-pf-grupo1-backend-gestor-plan-nutricional
 * > **Service** misw-pf-grupo1-backend-gestor-plan-nutricional
@@ -130,7 +129,6 @@ N/A
 
 Evidencia CI/CD
 <img width="1424" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/b45c38d3-6b42-4b65-aae2-d93f2bad2a51">
-
 
 
 ## Flujo de trabajo y estrategia de versionamiento
