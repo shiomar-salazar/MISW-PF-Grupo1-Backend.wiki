@@ -79,7 +79,6 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/c5c0cd73-7900-49d7-8b97-e85d2018af03)
 
 ### Plataforma Web
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/33dc0e6b-1c62-43a5-86ed-a18ed4dc8811)
 
 
 ### Backend de la Plataforma
