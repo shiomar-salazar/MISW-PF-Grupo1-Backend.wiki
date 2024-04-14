@@ -88,9 +88,6 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 * > **Trigger** misw-pf-grupo1-backend-gestor-usuarios
 * > **Service** misw-pf-grupo1-backend-gestor-usuarios
 
-Evidencia Coverage
-<img width="824" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/034738dc-af19-4d8b-996b-9d4fd46c691c">
-
 Evidencia CI/CD
 <img width="1428" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/cbaf389e-31b6-4c39-abc2-c0dc58a7a2fc">
 
@@ -100,11 +97,6 @@ Evidencia CI/CD
 * > **Trigger** misw-pf-grupo1-backend-gestor-servicios
 * > **Service** misw-pf-grupo1-backend-gestor-servicios
 
-Evidencia Coverage
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/fe5ddd98-85a4-49d4-a87d-de97f4b5d394)
-
-
-
 Evidencia CI/CD
 <img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/ba13f3f1-a0c3-4a5e-a058-e3d06b411639">
 
@@ -113,9 +105,6 @@ Evidencia CI/CD
 * > **Trigger** misw-pf-grupo1-backend-gestor-entrenamientos
 * > **Service** misw-pf-grupo1-backend-gestor-entrenamientos
 
-Evidencia Coverage
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/c363abe4-f8fe-406a-afca-4609a0e26fb6)
-
 
 Evidencia CI/CD
 <img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7fd00352-3cb8-40cf-b991-1e02fd039afc">
@@ -123,9 +112,6 @@ Evidencia CI/CD
 * Gestor Plan Nutricional
 * > **Trigger** misw-pf-grupo1-backend-gestor-plan-nutricional
 * > **Service** misw-pf-grupo1-backend-gestor-plan-nutricional
-
-Evidencia Coverage
-N/A
 
 Evidencia CI/CD
 <img width="1424" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/b45c38d3-6b42-4b65-aae2-d93f2bad2a51">
