@@ -45,6 +45,35 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 ### Plataforma Web
 
 ### Backend de la Plataforma
+* Gestor Usuarios
+* > **Trigger** misw-pf-grupo1-backend-gestor-usuarios
+* > **Service** misw-pf-grupo1-backend-gestor-usuarios
+
+Evidencia CI/CD
+<img width="1428" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/cbaf389e-31b6-4c39-abc2-c0dc58a7a2fc">
+
+
+
+* Gestor Servicios
+* > **Trigger** misw-pf-grupo1-backend-gestor-servicios
+* > **Service** misw-pf-grupo1-backend-gestor-servicios
+
+Evidencia CI/CD
+<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/ba13f3f1-a0c3-4a5e-a058-e3d06b411639">
+
+* Gestor Plan Entrenamiento
+* > **Trigger** misw-pf-grupo1-backend-gestor-entrenamientos
+* > **Service** misw-pf-grupo1-backend-gestor-entrenamientos
+
+Evidencia CI/CD
+<img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7fd00352-3cb8-40cf-b991-1e02fd039afc">
+
+* Gestor Plan Nutricional
+* > **Trigger** misw-pf-grupo1-backend-gestor-plan-nutricional
+* > **Service** misw-pf-grupo1-backend-gestor-plan-nutricional
+
+Evidencia CI/CD
+<img width="1424" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/b45c38d3-6b42-4b65-aae2-d93f2bad2a51">
 
 ## Evidencias de Commits por Integrante
 ### Plataforma Movil
@@ -57,7 +86,6 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 #### Backend de la Plataforma
 > Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada.
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/19a40fe3-069a-4176-a063-61ed14a60df5)
-
 
 ## Ejecucion de Plan de Pruebas 
 ### Plataforma Movil
@@ -82,38 +110,6 @@ https://github.com/users/shiomar-salazar/projects/6/views/2
 
 
 ### Backend de la Plataforma
-
-* Gestor Usuarios
-* > **Trigger** misw-pf-grupo1-backend-gestor-usuarios
-* > **Service** misw-pf-grupo1-backend-gestor-usuarios
-
-Evidencia CI/CD
-<img width="1428" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/cbaf389e-31b6-4c39-abc2-c0dc58a7a2fc">
-
-
-
-* Gestor Servicios
-* > **Trigger** misw-pf-grupo1-backend-gestor-servicios
-* > **Service** misw-pf-grupo1-backend-gestor-servicios
-
-Evidencia CI/CD
-<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/ba13f3f1-a0c3-4a5e-a058-e3d06b411639">
-
-
-* Gestor Plan Entrenamiento
-* > **Trigger** misw-pf-grupo1-backend-gestor-entrenamientos
-* > **Service** misw-pf-grupo1-backend-gestor-entrenamientos
-
-
-Evidencia CI/CD
-<img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7fd00352-3cb8-40cf-b991-1e02fd039afc">
-
-* Gestor Plan Nutricional
-* > **Trigger** misw-pf-grupo1-backend-gestor-plan-nutricional
-* > **Service** misw-pf-grupo1-backend-gestor-plan-nutricional
-
-Evidencia CI/CD
-<img width="1424" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/b45c38d3-6b42-4b65-aae2-d93f2bad2a51">
 
 
 ## Flujo de trabajo y estrategia de versionamiento
