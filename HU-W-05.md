@@ -16,5 +16,19 @@
 - [ ] Integracion de API del Servicio Backend con Interfaz Grafica de plataforma web.
 - [ ] Creacion de pruebas E2E para la validacion del flujo correcto de trabajo.
 ***
+
+**Pruebas a Realizar**
+* Pruebas unitarias automatizadas
+Se deben implementar pruebas unitarias automatizadas que seran ejecutadas por el pipeline de intgeracion continua cuando se genere algun proceso de despliegue.
+
+Se debe probar carga de la pagina
+Se debe probar que se cargue la tabla con la informacion de la semana
+Se deben implememntar pruebas que permitan validar el comportamiento del sistema ante servicios no disponibles
+
+
+**Pruebas E2E**
+
+Se debe permitir que se realice el flujo completo de la funcionalidad que para este escenario, consta de Hacer Login en el Sistema e ingresar al Home, cuando se ingresa al Home se debe cargar la informacion de los planes para la semana.
+
 #### MockUp de Interfaz Grafica
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/b9bfc75f-2b98-4894-bad6-b84c99c357fe)
