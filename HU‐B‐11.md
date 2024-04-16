@@ -24,3 +24,95 @@
 ***
 #### MockUp de Interfaz Grafica
 > Dado a este es un servicio de Backend que no está en contacto con el usuario no posee una interfaz de usuario, por esta razón la sección esta vacía.
+
+#### Ejemplo de Request y Response del servicio
+
+<table>
+	<tbody>
+		<tr>
+			<td>Endpoint</td>
+			<td>https://misw-pf-grupo1-backend-gestor-plan-nutricional-klme3r4qta-uc.a.run.app/nutricion/resultados-alimentacion</td>
+		</tr>
+		<tr>
+			<td>Método HTTP</td>
+			<td>POST</td>
+		</tr>
+		<tr>
+			<td>Headers</td>
+			<td>'Authorization': 'Bearer ' + token</td>
+		</tr>
+		<tr>
+			<td>Request</td>
+			<td>
+				<pre>
+					<code>
+{
+    "calorias_1": "200",
+    "calorias_2": "500",
+    "calorias_3": "250",
+    "ml_agua": "200",
+    "fecha": "2024-04-01",
+    "id_usuario": "d0d85122-eafd-11ee-a951-0242ac120002"
+}
+                </code>
+				</pre>
+			</td>
+		</tr>
+		<tr>
+			<td>Response</td>
+			<td>
+				<pre>
+					<code>
+Resultados de alimentación registrados exitosamente
+HTTP ResponseCode: 200
+{
+    "calorias_1": 200,
+    "calorias_2": 500,
+    "calorias_3": 250,
+    "fecha": "2024-04-01",
+    "id": "8bb0cd15-e7ee-472e-bd24-e3468f5b7159",
+    "id_usuario": "d0d85122-eafd-11ee-a951-0242ac120002",
+    "ml_agua": 200
+}
+----------------------------------------------------------------------------------------------------------------------------------------
+Párametros de entrada invalidos
+HTTP ResponseCode: 400
+{
+    "msg": "Párametros de entrada invalidos, por favor revise los logs."
+}
+----------------------------------------------------------------------------------------------------------------------------------------
+Token no suministrado
+HTTP ResponseCode: 401
+{
+	"msg": "El token es obligatorio, por favor valide e intente nuevamente."
+}
+----------------------------------------------------------------------------------------------------------------------------------------
+No autorizado
+HTTP ResponseCode: 401
+{
+	"msg": "El token proporcionado no es valido o esta vencido, por favor valide e intente nuevamente."
+}
+----------------------------------------------------------------------------------------------------------------------------------------
+No tiene permisos para realizar la operación
+HTTP ResponseCode: 403
+{
+	"msg": "No esta autorizado para ralizar esta operación, por favor valide con el administrador del sistema."
+}
+----------------------------------------------------------------------------------------------------------------------------------------
+Error consumiendo el servicio de gestor de usuarios
+HTTP ResponseCode: 500
+{
+	"msg": "Error al consumir servicio externo, por favor revise los logs."
+}
+----------------------------------------------------------------------------------------------------------------------------------------
+Error interno
+HTTP ResponseCode: 500
+{
+	"msg": "Error interno, por favor revise los logs."
+}
+                </code>
+				</pre>
+			</td>
+		</tr>
+	</tbody>
+</table>
