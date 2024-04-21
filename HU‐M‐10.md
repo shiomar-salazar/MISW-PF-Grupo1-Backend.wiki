@@ -3,7 +3,7 @@
 |-------------|------|
 | Nombre      | Resultados de Alimentacion Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** poder visualizar los resultados de los dias de alimentacion **Para** poder hacer seguimiento e ir mejorando mi estado de salud |
-| Puntos      | 3 |
+| Puntos      | 2 |
 |Criterios de aceptación | La pantalla de Resultados de Alimentacion debe tener un Texto no editable con el Objetivo de Calorias del dia segun el Plan de Alimentacion creado. |
 | | La pantalla de Resultados de Alimentacion debe contener un campo Comida 1. |
 | | El campo de Comida 1 debe acpetar unicamente valores numericos. |
