@@ -14,6 +14,18 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
   * 3 Historias de Usuario
   * 1 Historia de Usuario arrastrada del Sprint 1
 
+## Evidencias de Commits por Integrante
+### Plataforma Movil
+
+
+
+#### Plataforma Web
+
+
+#### Backend de la Plataforma
+> Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada.
+
+
 ## Ejecucion de Plan de Pruebas 
 ### Plataforma Movil
 #### Pruebas Unitarias.
