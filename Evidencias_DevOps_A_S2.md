@@ -50,6 +50,8 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 ### Backend de la Plataforma
 
 #### Pruebas Unitarias Gestor Usuarios
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/554f797f-dddb-4e8d-bd46-a435369246e1)
+
 
 #### Pruebas Unitarias Gestor Servicios
 
