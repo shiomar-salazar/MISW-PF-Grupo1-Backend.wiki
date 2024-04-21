@@ -3,7 +3,7 @@
 |-------------|------|
 | Nombre      | Resultados de Alimentación Web |
 | Descripción | **Como** Usuario de SportApp **quiero** poder tener un reporte de los resultados de mi día de alimentación **Para** poder ver mi progreso y solicitar mejoras o ajustes al plan actual|
-| Puntos      | 3 |
+| Puntos      | 2 |
 |Criterios de aceptación | La pantalla de Resultados de Alimentación de tener un texto informativo no editable, que permita visualizar las calorías registradas del día según el plan de alimentación creado. |
 | | La pantalla de Resultados de Alimentación debe contener un campo Comida 1. |
 | | El campo de Comida 1 debe aceptar únicamente valores numéricos. |
