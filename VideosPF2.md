@@ -10,6 +10,7 @@ https://uniandes.voicethread.com/share/27926455/
 https://uniandes.voicethread.com/share/27925953/
 
 ### Semana 3 
+https://uniandes.voicethread.com/share/28074627/
 
 ### Semana 4 (Evidencias)
 
