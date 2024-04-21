@@ -31,7 +31,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 
 
 ## Flujo de trabajo y estrategia de versionamiento
-> Los flujos de Trabajo y versionamiento se pueden ver en los Readme de Cada Repositorio
+> Los Flujos de Trabajo y Versionamiento se pueden ver en los Readme de cada Repositorio.
 ### Plataforma Movil
 https://github.com/shiomar-salazar/MISW-PF-Grupo1-Movil/blob/main/README.md#flujo-de-trabajo
 
