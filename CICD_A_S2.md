@@ -1,4 +1,4 @@
-# Evidencias de Integracion Continua y Despliegue Continuo - Avance - Sprint 2
+# EParametrizacion de Integracion Continua y Despliegue Continuo - Avance - Sprint 2
 
 ## Plataforma Movil
 ### Evidencia de Ejecucion de Flujos Automatizados de CI/CD
