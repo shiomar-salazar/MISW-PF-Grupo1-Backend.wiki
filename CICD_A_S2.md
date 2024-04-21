@@ -20,7 +20,7 @@
 
 ### Pasos de CI/CD
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/2ff0d864-de10-45d3-8437-03c21a85c947)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/50c045d1-7545-4ee2-a2c9-7f9e479a3c3d)
 
 ## Backend de la Plataforma
 
