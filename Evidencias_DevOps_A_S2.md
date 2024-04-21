@@ -23,7 +23,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 
 
 #### Backend de la Plataforma
-> Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada.
+> Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada uno.
 
 
 ## Ejecucion de Plan de Pruebas 
