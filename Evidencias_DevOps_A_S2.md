@@ -50,6 +50,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 ### Backend de la Plataforma
 #### Pruebas Unitarias
 
+![backend unit tests](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/fe31de6a-52c8-42df-8623-1cb786cb0871)
 
 ## Flujo de trabajo y estrategia de versionamiento
 > Los Flujos de Trabajo y Versionamiento se pueden ver en los Readme de cada Repositorio.
