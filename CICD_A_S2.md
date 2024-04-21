@@ -1,35 +1,35 @@
-## Evidencias de Integracion Continua y Despliegue Continuo - Avance - Sprint 2
+# Evidencias de Integracion Continua y Despliegue Continuo - Avance - Sprint 2
 
-### Plataforma Movil
-# Evidencia de Ejecucion de Flujos Automatizados de CI/CD
-
-
-#### Evidencia de Pasos de Integragracion Continua
+## Plataforma Movil
+### Evidencia de Ejecucion de Flujos Automatizados de CI/CD
 
 
-
-#### Evidencia de Pasos de Despliegue Continuo
+### Evidencia de Pasos de Integragracion Continua
 
 
 
-#### Resultado Final del Pipeline de CI/CD
-
-
-### Plataforma Web
-#### Evidencia de Eventos de CI/CD
-
-
-#### Pasos de CI/CD
+### Evidencia de Pasos de Despliegue Continuo
 
 
 
-### Backend de la Plataforma
-#### Gestor Usuarios
-
-#### Gestor Servicios
+### Resultado Final del Pipeline de CI/CD
 
 
-#### Gestor Plan Entrenamiento
+## Plataforma Web
+### Evidencia de Eventos de CI/CD
 
 
-#### Gestor Plan Nutricional
+### Pasos de CI/CD
+
+
+
+## Backend de la Plataforma
+### Gestor Usuarios
+
+### Gestor Servicios
+
+
+### Gestor Plan Entrenamiento
+
+
+### Gestor Plan Nutricional
