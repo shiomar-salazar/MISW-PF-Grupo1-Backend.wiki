@@ -32,8 +32,11 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 ### Plataforma Movil
 #### Pruebas Unitarias.
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/e5e09486-0c24-48f5-b2e2-b3db973d0c69)
+
 #### Pruebas de Integracion (Instrumentacion).
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/88a5d28f-ee81-45cc-96ce-e22787d9dce3)
 
 ### Plataforma Web
 #### Pruebas Unitarias
