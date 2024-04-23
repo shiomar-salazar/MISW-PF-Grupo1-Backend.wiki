@@ -4,7 +4,7 @@
 | Nombre      | Registro de Servicio |
 | Descripción | **Como** Usuario de SportApp que ofrece servicios profesionales **quiero** registrar mi servicio de forma fácil y eficiente **Para** poder llegar a más clientes potenciales y que estos contraten mis servicios. |
 | Puntos      | 3 |
-|Criterios de aceptación |* La pagina debe ser responsive |
+|Criterios de aceptación |La página debe ser responsive |
 | | La pantalla de registro de servicios cuenta con varios campos que se deben diligenciar para que el registro sea exitoso. |
 | | El campo "Nombre del servicio" es obligatorio y debe tener mínimo 10 carácteres. |
 | | El campo "Descripción del servicio" es obligatorio y debe tener mínimo 12 carácteres. |
