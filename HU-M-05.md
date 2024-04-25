@@ -7,6 +7,7 @@
 |Criterios de aceptación | La funcionalidad de Agendar Servicio es accesible desde la pantalla de Detalle de Evento/Servicio.|
 | | Al hacer click en agendar servicio se debe enviar la peticion al backend para que el usuario quede registrado como participante del Eveneto/Servicio. |
 | | Los eventos registrados se pueden verificar desde la pantalla de Eventos Registrados. |
+| | Esta funcionalidad solo esta permitida para usuarios de Plan Premium Anual. |
 
 ***
 #### Actividades
