@@ -1,4 +1,4 @@
-# Evidencias de DevOps - Avance - Sprint 2
+# Evidencias de DevOps - Final - Sprint 2
 
 ## Enlace al Tablero de Trabajo
 https://github.com/users/shiomar-salazar/projects/6/views/3
