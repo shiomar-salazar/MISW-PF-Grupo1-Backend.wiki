@@ -4,20 +4,10 @@
 | Nombre      | Agendar Servicio Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz de agendar servicios complementarios (acompañamiento durante los entrenamientos, mantenimiento de implementos deportivos, transporte a eventos, suministro alimenticio, entre otros) desde la aplicación móvil **Para** mejorar mi experiencia deportiva y facilitar mi participación en eventos |
 | Puntos      | 3 |
-|Criterios de aceptación | |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|Criterios de aceptación | La funcionalidad de Agendar Servicio es accesible desde la pantalla de Detalle de Evento/Servicio.|
+| | Al hacer click en agendar servicio se debe enviar la peticion al backend para que el usuario quede registrado como participante del Eveneto/Servicio. |
+| | Los eventos registrados se pueden verificar desde la pantalla de Eventos Registrados. |
+
 ***
 #### Actividades
 - [ ] Creacion de la interfaz de usuario en la aplicación móvil para el agendamiento de servicios complementarios.
