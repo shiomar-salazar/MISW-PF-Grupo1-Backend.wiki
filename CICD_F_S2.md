@@ -13,6 +13,10 @@
 ### Resultado Final del Pipeline de CI/CD
 
 
+
+### Release desplegado
+
+
 ## Plataforma Web
 ### Evidencia de Eventos de CI/CD
 
