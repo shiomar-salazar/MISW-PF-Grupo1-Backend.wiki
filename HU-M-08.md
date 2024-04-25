@@ -4,20 +4,14 @@
 | Nombre      | Listado de Sugerencias Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz visualizar desde la aplicación móvil, un listado de sugerencias de eventos deportivos cercanos a mi ubicación geográfica **Para** poder participar en los eventos que se ajusten a mis intereses y a mi ubicación |
 | Puntos      | 2 |
-|Criterios de aceptación | |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|Criterios de aceptación | La pantalla de Listado de Sugerencias debe ser accesible desde el Homepage |
+| | La pantalla de Listado de Sugerencias debe tener una lista de todos los evenetos y servicios futuros en la zona del usuario. |
+| | La pantalla de Listado de Sugerencias debe tener un elemento por cada evento/servicio con su informacion basica. |
+| | La pantalla de Listado de Sugerencias debe tener un boton por cada evento/servicio para poder consultar todos los detalles del mismo. |
+| | La pantalla de Detalle de Evento o Servicio debe contener toda la informacion del mismo (Nombre, fecha, hora, organizador, costo, descripcion). |
+| | La pantalla de Detalle de Evento o Servicio debe tener un boton que regrese a la ventana de Listado de Sugerencias. |
+| | Si el usuario es del plan premium (pago anual) se habilitar un boton que permita registrarse al evento desde la pantalla de Detalle de Evento o Servicio. |
+
 ***
 #### Actividades
 - [ ] Creacion de la interfaz de usuario en la aplicación móvil para la visualización de sugerencias de eventos deportivos cercanos a mi ubicación geográfica.
