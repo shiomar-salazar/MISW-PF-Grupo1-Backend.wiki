@@ -4,20 +4,11 @@
 | Nombre      | Generar Alerta/Notificacion Movil |
 | Descripción | **Como** Usuario de SportApp **quiero** ser capaz generar una alerta de accidente desde la aplicación móvil o enviar una notificacion de forma masiva en caso de sufrir algún percance durante mis actividades deportivas **Para** poder recibir un asistencia oportuna. |
 | Puntos      | 5 |
-|Criterios de aceptación | |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
-| |  |
+|Criterios de aceptación | Esta funcionalidad solo esta disponible en planes intermedio (pago mensual) y premium (pago anual).|
+| | La funcionalidad de Alerta debe ser accesible desde la pantalla de Monitoreo deL Entrenamiento. |
+| | Al hacer click en boton de alerta se debe enviar una solicitud al backend con la informacion del usuario y su posicion en longitud y latitud. |
+| | Al hacer click en boton de alerta se debe hacer una transicion a una pantalla que muestre los datos de ubicacion del usuario (Latitud y Longitud). |
+
 ***
 #### Actividades
 - [ ] Creacion de la interfaz de usuario en la aplicación móvil para la generación de alertas de accidente.
