@@ -5,6 +5,7 @@
 | Descripción | **Como** Usuario de SportApp **quiero** poder visualizar eventos y servicios en donde me he registrado **Para** poder hacer seguimiento de los eventos y poder consultar sus detalles. |
 | Puntos      | 3 |
 |Criterios de aceptación | La aplicacion debe tener una pantalla que muestre un resumen de todos los eventos registrados del usuario. |
+| | La pantalla de Listado de Eventos registrados debe ser accesible desde el Homepage. |
 | | La pantalla de Listado de Eventos registrados debe tener un boton que permita desplegar los detalles del eveneto registrado. |
 | | La pantalla de detalle de evento registrado debe incluir datos como Nombre del evento, Costo, fecha y lugar, descripcion. |
 | | La pantalla de detalle de evento registrado debe tener un boton de regresar para regresarse al listado de evenetos registrados. |
