@@ -16,6 +16,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 
 ## Evidencias de Commits por Integrante
 ### Plataforma Movil
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/9faf0032-53a5-473f-a8fe-aa70a457bd8b)
 
 
 #### Plataforma Web
@@ -28,17 +29,24 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 
 ## Ejecucion de Plan de Pruebas 
 ### Plataforma Movil
+> A raiz de unos cambios en el servicio de Firebase, en esta iteracion no se pudieron correr las pruebas de el servicio del Proveedor de Nube, esto se considerara entregable para el final del 3er Sprint.
 #### Pruebas Unitarias.
+> Se aumenta de 21 a 27 pruebas unitarias 
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/518f516b-077b-4d60-8b6c-13ad8cc2d0d3)
 
 
 #### Pruebas de Integracion (Instrumentacion).
+> Se aumentan de 20 a 28 pruebas de integracios
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/6a1eb51d-24a2-4ec9-bd77-dc2e064a906d)
 
 ### Plataforma Web
 #### Pruebas Unitarias
 
 
 #### Pruebas E2E
+
 
 
 ### Backend de la Plataforma
