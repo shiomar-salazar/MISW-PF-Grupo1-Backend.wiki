@@ -32,3 +32,15 @@ Se debe permitir que se realice el flujo completo de la funcionalidad que para e
 
 #### MockUp de Interfaz Grafica
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/b9bfc75f-2b98-4894-bad6-b84c99c357fe)
+
+
+#### Evidencias de Pruebas en Interfaz Gráfica
+
+| ID          | HU-W-05 |
+|-------------|------|
+| Login de la aplicacion | 
+<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/733dbe57-9cee-4141-ba55-ac8441ad44a8">
+<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/a9caec81-a8ee-4679-8b99-9790d07814d7"> |
+| Se muestran los planes del usuario | 
+<img width="1680" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/0e4b9879-a977-4f56-ba4f-7a346d2fbf46">|
+|       | |
