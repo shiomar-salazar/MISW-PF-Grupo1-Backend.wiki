@@ -21,3 +21,12 @@
 ***
 #### MockUp de Interfaz Grafica
 > Dado a este es un servicio de Backend que no esta en contacto con el usuario no posee una interfaz de usuario, por esta razon la seccion esta vacia.
+
+
+
+#### Evidencias de Pruebas
+
+| ID          | HU-B-10 |
+|-------------|------|
+| Prueba Exitosa     |  <img width="1301" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/3305b120-57d4-410b-8451-0f05395368f3">|
+| Prueba Error     |  <img width="1301" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/924cdbcd-63eb-408e-a769-ce56dc3f3995">|
