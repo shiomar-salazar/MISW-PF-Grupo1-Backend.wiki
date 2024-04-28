@@ -27,9 +27,8 @@
 
 ## Backend de la Plataforma
 
-### Evidencia Despliegues realizados
-
 ### Gestor Usuarios
+### Evidencia Despliegues realizados
 
 * **Trigger** misw-pf-grupo1-backend-gestor-usuarios
 * **Service** misw-pf-grupo1-backend-gestor-usuarios
@@ -40,6 +39,7 @@
 ![despliegue_gestor_usuarios](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/50d68d61-d938-42d9-a799-17c01b91c272)
 
 ### Gestor Servicios
+### Evidencia Despliegues realizados
 
 * **Trigger** misw-pf-grupo1-backend-gestor-servicios
 * **Service** misw-pf-grupo1-backend-gestor-servicios
@@ -51,6 +51,7 @@
 
 
 ### Gestor Consultas
+### Evidencia Despliegues realizados
 
 * **Trigger** misw-pf-grupo1-backend-gestor-consultas
 * **Service** misw-pf-grupo1-backend-gestor-consultas
@@ -61,6 +62,7 @@
 ![despliegue_gestor_consultas](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/8ac85f3a-7ab7-470e-8497-8be36b34c9bc)
 
 ### Gestor Plan Entrenamiento
+### Evidencia Despliegues realizados
 
 * **Trigger** misw-pf-grupo1-backend-gestor-entrenamientos
 * **Service** misw-pf-grupo1-backend-gestor-entrenamientos
@@ -71,6 +73,7 @@
 ![despliegue_gestor_entrenamientos](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/acdaa5fa-9c33-4d47-8e19-bd52ff9dfe80)
 
 ### Gestor Plan Nutricional
+### Evidencia Despliegues realizados
 
 * **Trigger** misw-pf-grupo1-backend-gestor-plan-nutricional
 * **Service** misw-pf-grupo1-backend-gestor-plan-nutricional
