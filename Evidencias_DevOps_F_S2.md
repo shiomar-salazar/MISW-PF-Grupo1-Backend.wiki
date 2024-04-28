@@ -19,7 +19,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/9faf0032-53a5-473f-a8fe-aa70a457bd8b)
 
 #### Plataforma Web
-
+> Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada uno.
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/6af96a8b-44d4-4f7f-adfa-2126bd3484bf)
 
 #### Backend de la Plataforma
