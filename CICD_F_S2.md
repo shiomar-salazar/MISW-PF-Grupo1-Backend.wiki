@@ -32,12 +32,23 @@
 * **Trigger** misw-pf-grupo1-backend-gestor-usuarios
 * **Service** misw-pf-grupo1-backend-gestor-usuarios
 
+<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/d1fd1eb5-ecc7-4672-aca2-c39dd87548e0">
+
 
 ### Gestor Servicios
 
 * **Trigger** misw-pf-grupo1-backend-gestor-servicios
 * **Service** misw-pf-grupo1-backend-gestor-servicios
 
+<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/57b61381-6e97-44c8-a291-2d5ba953aede">
+
+
+### Gestor Consultas
+
+* **Trigger** misw-pf-grupo1-backend-gestor-consultas
+* **Service** misw-pf-grupo1-backend-gestor-consultas
+
+<img width="1425" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/52fa29c3-396b-42d8-88aa-91f86582649b">
 
 
 ### Gestor Plan Entrenamiento
@@ -45,6 +56,7 @@
 * **Trigger** misw-pf-grupo1-backend-gestor-entrenamientos
 * **Service** misw-pf-grupo1-backend-gestor-entrenamientos
 
+<img width="1425" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/5313d9bc-5530-4b81-9e74-57cb769e1cb3">
 
 
 ### Gestor Plan Nutricional
@@ -52,3 +64,4 @@
 * **Trigger** misw-pf-grupo1-backend-gestor-plan-nutricional
 * **Service** misw-pf-grupo1-backend-gestor-plan-nutricional
 
+<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/6ef5f6c9-090a-4e28-a76d-48b441138496">
