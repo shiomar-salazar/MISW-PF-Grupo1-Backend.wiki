@@ -24,6 +24,7 @@
 
 ### Gestor Plan Entrenamiento
 
+<img width="857" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/65232f8a-6a53-497f-ac45-04ce648a4f3d">
 
 
 ### Gestor Plan Nutricional
