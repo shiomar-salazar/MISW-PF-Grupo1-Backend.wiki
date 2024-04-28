@@ -10,4 +10,4 @@
 |-----------------------------------------------|---------------------------------|
 | Que salio bien en el Sprint  ?                | Se termino la entrega con todas las HU implementadas incluida una HU que venia atrasada del Sprint 1. |
 | Que no salio bien en el Sprint ?              | Muchos cambios en el Proveedor de Nube (GCP) que ocaciono retrabajos en Pipelines y no permitio las pruebas moviles en el Servicio de Firebase. |
-| Como se puede mejorar en el siguiente Sprint? | Estar mas involucrados en als noticias y foros del Proveedor de Nube para evitar tener estos contratiempos a la hora de las entregas (atender a los cambios de manera mas oportuna). |
+| Como se puede mejorar en el siguiente Sprint? | Estar mas involucrados en las noticias y foros del Proveedor de Nube para evitar tener estos contratiempos a la hora de las entregas (atender a los cambios de manera mas oportuna). |
