@@ -27,5 +27,6 @@
 
 
 ### Gestor Plan Nutricional
+<img width="865" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/742ce6eb-5f0c-47bd-bae3-e4b7bce86934">
 
 
