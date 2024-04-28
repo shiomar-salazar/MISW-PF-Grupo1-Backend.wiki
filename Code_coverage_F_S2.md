@@ -12,10 +12,12 @@
 
 ## Backend de la Plataforma
 ### Gestor Usuarios
+<img width="724" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7f21d15d-d8c9-4524-9324-d3be43f3c6a6">
 
 
 ### Gestor Servicios
 
+### Gestor Consultas
 
 
 
