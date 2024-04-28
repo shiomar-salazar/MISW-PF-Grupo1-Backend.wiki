@@ -61,6 +61,8 @@ https://github.com/users/shiomar-salazar/projects/6/views/3
 
 #### Pruebas Unitarias Gestor Consultas
 
+![gestor_consulta_coverage](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/03efea1e-0459-4af2-ab26-409399721079)
+
 #### Pruebas Unitarias Plan Entrenamientos
 
 <img width="1220" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/bf149a5e-f5a1-45ab-bcc1-e293e8ec311b">
