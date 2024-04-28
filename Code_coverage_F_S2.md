@@ -5,15 +5,14 @@
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/a5933724-19b1-4f7e-af8a-85beca53875d)
 
-
-
 ## Plataforma Web
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/a8cb9dbd-7afd-470a-9a24-14660d90f689)
 
 ## Backend de la Plataforma
 ### Gestor Usuarios
-<img width="724" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7f21d15d-d8c9-4524-9324-d3be43f3c6a6">
 
+<img width="724" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/7f21d15d-d8c9-4524-9324-d3be43f3c6a6">
 
 ### Gestor Servicios
 <img width="689" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/c2ab11c9-319d-4998-8078-29db04d1ea03">
