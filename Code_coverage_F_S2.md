@@ -19,6 +19,7 @@
 
 ### Gestor Consultas
 
+![gestor_consulta_coverage](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/5b8d4701-2ee9-45e8-909d-fc6b936c530a)
 
 
 ### Gestor Plan Entrenamiento
