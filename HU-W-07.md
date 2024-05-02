@@ -5,11 +5,15 @@
 | Descripción | **Como** Proveedor de servicios de SportApp **quiero** ser capaz de enviar notificaciones masivas de mis eventos y/o servicios **Para** que todos los usuarios registrados a ellos puedan ser notificados e informados, y así tener una mayor afluencia de usuarios. |
 | Puntos      | 5 |
 |Criterios de aceptación | La página debe ser responsive |
-| | Se debe visualizar un botón “Alarma” en la ventana de registro de entrenamiento.  |
-| | El botón “Alarma” debe tener un tamaño que sea fácil de identificar y sea llamativo. |
-| | Una vez se dé clic sobre el botón “Alarma” se debe visualizar una notificación informando que el envio de la alarma fue exitoso.  |
-| |  Debe llegarle un correo a los contactos de emergencia registrados del usuario con el asunto “SportApp Notificación de Alerta”, y la siguiente información: usuario, longitud, latitud y descripción del mensaje. |
-| | En caso de que el proceso falle tambien se debe mostrar una notificación informando que el envio de la alarma no se pudo realizar. |
+| | Solo un usuario con rol Proveedor puede visualizar esta página. |
+| | El patrón de interfaz de usuario que se debe utilizar para visualizar el listado de eventos/servicios y el detalle de cada uno, es el patrón de Maestro Detalle. |
+| | Se debe visualizar el listado de eventos/servicios (nombre, fecha y hora) en la parte izquierda de la página. |
+| | El listado debe estar ordenado por la fecha próxima a cumplirse, en donde los que está por cumplirse o vencerse están en la parte superior del listado. |
+| | Una vez se dé clic sobre el evento/servicio se debe visualizar el detalle del evento/servicio (nombre, fecha, hora, costo, organizador, zona y descripción, usuarios registrados). |
+| | El detalle del evento/servicio debe visualizarse en la parte derecha de la página. |
+| | Dentro del detalle se debe visualizar una tabla de usuarios registrados (nombre y correo electronico). |
+| | Dentro del detalle se debe visualizar un botón llamado "Enviar notificación masiva", que al darle clic debera consumir el API de notificación masiva. |
+| | Si el proceso de notificación masiva fue exitoso, se debe visualizar una notificacion informando que el registro fue exitoso. En caso de que el proceso sea fallido tambien se debe visualizar una notificacion informando que la notificación masiva no se pudo realizar.|
 
 ***
 #### Actividades
