@@ -19,4 +19,5 @@
 ***
 #### MockUp de Interfaz Grafica
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/24f797b4-53b1-41cf-8637-95786d98cd8b)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/66ae117b-e465-432c-848a-3ea15dd6cd04)
+
