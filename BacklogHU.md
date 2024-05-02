@@ -29,7 +29,7 @@
 | [HU-B-04](HU-B-04) | Crear Plan de Entrenamiento Backend | 2 | 2 |
 | [HU-B-05](HU-B-05) | Servicio de Consultas Backend       | 2 | 2 |
 | [HU-B-06](HU-B-06) | Agendar Servicio Backend            | 2 | 2 |
-| [HU-B-07](HU‐B‐07) | Generar Alerta/Notificacion Movil   | 3 | 3 |
+| [HU-B-07](HU‐B‐07) | Generar Alerta/Notificacion Backend | 3 | 3 |
 | [HU-B-08](HU‐B‐08) | Resultados de Entrenamiento Backend | 2 | 2 |
 | [HU-B-09](HU‐B‐09) | Listado de Sugerencias Backend      | 2 | 2 |
 | [HU-B-10](HU‐B‐10) | Crear Plan de Alimentacion Backend  | 2 | 2 |
