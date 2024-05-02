@@ -57,7 +57,7 @@
 			<td>
 				<pre>
 					<code>
-Servicio registrado exitosamente
+Envio de notificación de alarma exitoso
 HTTP ResponseCode: 200
 {
     "descripcion": "Prueba desde el API",
@@ -147,7 +147,7 @@ HTTP ResponseCode: 500
 			<td>
 				<pre>
 					<code>
-Servicio registrado exitosamente
+Envio de notificación masiva exitosa
 HTTP ResponseCode: 200
 {
     "descripcion": "Carrera benefica a favor de los niños de cancer, se iniciara en el Parque Campella atravesando diversas calles. La hora de inicio es a las 8:00 a.m, no faltes, te esperamos.",
