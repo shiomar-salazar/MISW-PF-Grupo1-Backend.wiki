@@ -2,7 +2,7 @@
 | ID          | HU-W-07 |
 |-------------|------|
 | Nombre      | Generar Alerta/Notificacion Web |
-| Descripción | **Como** Usuario de SportApp **quiero** ser capaz generar una alerta de accidente desde la aplicación Web o enviar una notificación de forma masiva en caso de sufrir algún percance durante mis actividades deportivas **Para** poder recibir un asistencia oportuna. |
+| Descripción | **Como** Proveedor de servicios de SportApp **quiero** ser capaz de enviar notificaciones masivas de mis eventos y/o servicios **Para** que todos los usuarios registrados a ellos puedan ser notificados e informados, y así tener una mayor afluencia de usuarios. |
 | Puntos      | 5 |
 |Criterios de aceptación | La página debe ser responsive |
 | | Se debe visualizar un botón “Alarma” en la ventana de registro de entrenamiento.  |
