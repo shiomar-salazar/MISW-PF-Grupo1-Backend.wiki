@@ -7,7 +7,7 @@
 | [HU-M-03](HU-M-03) | Homepage (Calendario) Movil         | 3 | 3 |
 | [HU-M-04](HU-M-04) | Registro de Sesion Deportiva Movil  | 3 | 3 |
 | [HU-M-05](HU-M-05) | Agendar Servicio Movil              | 3 | 3 |
-| [HU-M-06](HU-M-06) | Generar Alerta/Notificacion Movil   | 5 | 5 |
+| [HU-M-06](HU-M-06) | Generar Alerta/Notificacion Movil   | 3 | 3 |
 | [HU-M-07](HU-M-07) | Ver Eventos Registrados             | 3 | 3 |
 | [HU-M-08](HU-M-08) | Listado de Sugerencias Movil        | 2 | 2 |
 | [HU-M-09](HU-M-09) | Crear Plan de Alimentacion Movil    | 3 | 3 |
@@ -18,7 +18,7 @@
 | [HU-W-04](HU-W-04) | Crear Plan de Entrenamiento Web     | 3 | 3 |
 | [HU-W-05](HU-W-05) | Homepage (Calendario) Web           | 3 | 3 |
 | [HU-W-06](HU-W-06) | Agendar Servicio Web                | 3 | 3 |
-| [HU-W-07](HU-W-07) | Generar Alerta/Notificacion Movil   | 3 | 3 |
+| [HU-W-07](HU-W-07) | Generar Alerta/Notificacion Movil   | 5 | 5 |
 | [HU-W-08](HU-W-08) | Ver Eventos Registrados             | 3 | 3 |
 | [HU-W-09](HU-W-09) | Listado de Sugerencias Web          | 2 | 2 |
 | [HU-W-10](HU-W-10) | Crear Plan de Alimentacion Web      | 3 | 3 |
