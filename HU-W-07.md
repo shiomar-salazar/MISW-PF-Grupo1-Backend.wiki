@@ -11,7 +11,7 @@
 | | El listado debe estar ordenado por la fecha próxima a cumplirse, en donde los que está por cumplirse o vencerse están en la parte superior del listado. |
 | | Una vez se dé clic sobre el evento/servicio se debe visualizar el detalle del evento/servicio (nombre, fecha, hora, costo, organizador, zona y descripción, usuarios registrados). |
 | | El detalle del evento/servicio debe visualizarse en la parte derecha de la página. |
-| | Dentro del detalle se debe visualizar una tabla de usuarios registrados (nombre y correo electronico). |
+| | Dentro del detalle se debe visualizar una tabla de usuarios registrados (usuario registrado y correo electronico). |
 | | Dentro del detalle se debe visualizar un botón llamado "Enviar notificación masiva", que al darle clic debera consumir el API de notificación masiva. |
 | | Si el proceso de notificación masiva fue exitoso, se debe visualizar un mensaje informando que el envio de la notificación fue exitoso. En caso de que el proceso sea fallido tambien se debe visualizar un mensaje informando que la notificación masiva no se pudo realizar.|
 
