@@ -12,7 +12,7 @@
 | | Una vez se dé clic sobre el evento/servicio se debe visualizar el detalle del evento/servicio (nombre, fecha, hora, costo, organizador, zona y descripción, usuarios registrados). |
 | | El detalle del evento/servicio debe visualizarse en la parte derecha de la página. |
 | | Dentro del detalle se debe visualizar una tabla de usuarios registrados (usuario registrado y correo electronico). |
-| | Dentro del detalle se debe visualizar el campo editable "Descripción" en el cual el proveedor ingresará el mensaje que quiere enviar. |
+| | Dentro del detalle se debe visualizar el campo editable "Mensaje" en el cual el proveedor ingresará el texto que quiere enviar a los usuarios. |
 | | Dentro del detalle se debe visualizar un botón llamado "Enviar notificación masiva", que al darle clic debera consumir el API de notificación masiva. |
 | | Si el proceso de notificación masiva fue exitoso, se debe visualizar un mensaje informando que el envio de la notificación fue exitoso. En caso de que el proceso sea fallido tambien se debe visualizar un mensaje informando que la notificación masiva no se pudo realizar.|
 
@@ -24,4 +24,5 @@
 ***
 #### MockUp de Interfaz Grafica
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/a494a54b-fe50-43c4-9bb1-8b60f7e7a93f)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/1a35faa3-6271-4b3e-9961-f2a2bcdb01ea)
+
