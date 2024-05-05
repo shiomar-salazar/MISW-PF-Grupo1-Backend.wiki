@@ -2,14 +2,15 @@
 
 ## Burndown Chart
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/ec133e2a-9ddd-4d8e-b4c5-44586121bccb)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/e25176b8-fe14-423e-9daa-cc550bafb598)
 
 ## Velocity Chart
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/db493cc1-aa9a-4779-8a6e-79231805ee00)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d31bb8b2-1221-4a74-b051-f15317e243db)
 
 ## Value Chart
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/de43a05c-44c3-4764-a29d-3a73a7e5b9d4)
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/2b623365-b788-4358-8f91-8c1fee8c149d)
 
 
 
