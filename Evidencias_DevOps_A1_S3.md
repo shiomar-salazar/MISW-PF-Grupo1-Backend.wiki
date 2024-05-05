@@ -61,6 +61,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 <img width="1221" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/34bcebe1-d966-4e98-981e-4d1053a36ca2">
 
 #### Pruebas Unitarias Gestor Consultas
+![gestor_consultas_cobertura](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/8fae1f97-042e-40d2-8534-d37e691964f4)
 
 ## Flujo de trabajo y estrategia de versionamiento
 > Los Flujos de Trabajo y Versionamiento se pueden ver en los Readme de cada Repositorio.
