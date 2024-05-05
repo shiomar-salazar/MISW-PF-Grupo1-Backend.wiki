@@ -5,7 +5,7 @@ La intencion de esta seccion es exponer los casos o flujos de pruebas integrales
 
 ## Escenarios de Pruebas
 
-### 1. Creacion de Perfil y Visualiazacion del mismo.
+### 1. Creacion de Perfil y Visualizacion del mismo.
 #### Descripcion
 Con este flujo se espera comprobar el funcionamiento del registro de usuario nuevo en la paltaforma web para su posterior ingreso a la plataforma con la Aplicacion Movil.
 
