@@ -24,7 +24,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 ### Backend de la Plataforma
 > Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada uno.
 
-
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/fd883cf2-b424-4f7b-9a96-84b756453da8)
 
 ## Ejecucion de Plan de Pruebas 
 ### Plataforma Movil
