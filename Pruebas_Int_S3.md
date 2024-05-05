@@ -1,0 +1,73 @@
+# Pruebas Integrales Sprint 3
+
+## Descripcion
+La intencion de esta seccion es exponer los casos o flujos de pruebas integrales en donde se probaran de forma manual el proyecto como un todo, teniendo pasos en la Aplicacion Movil, Web y Backend.
+
+## Escenarios de Pruebas
+
+### 1. Creacion de Perfil y Visualiazacion del mismo.
+#### Descripcion
+Con este flujo se espera comprobar el funcionamiento del registro de usuario nuevo en la paltaforma web para su posterior ingreso a la plataforma con la Aplicacion Movil.
+
+#### Pasos
+1. Crear Perfil en aplicacion Web
+2. Esperar la confirmacion de Creacion Exitoso.
+3. Hacer Login en la Aplicacion Movil con los datos creados previamente.
+4. Navegar a la ventana de Perfil.
+5. Comprobar los datos ingresados en el Paso 1.
+
+### 2. Creacion de Evento y Registro por parte de los Usuarios.
+#### Descripcion
+Con este flujo se espera poder dar de alta un nuevo servicio en la aplicacion Web y que un usuario en desde la aplicacion movil pueda agendar/reservar su lugar en dicho evento.
+
+#### Pasos
+1. Creacion de Nuevo evento desde una cuenta del tipo Proveedor.
+2. Esperar la confirmacion de Creacion Exitosa.
+3. Hacer Login en la Aplicacion Movil con un Usuario tipo Cliente.
+4. Navegar hasta el detalle del evento previamente creado.
+5. Hacer click en agendar dicho evento.
+6. Comprobar que el usuario cliente este registrado en dicho evento.
+
+### 3. Creacion de Plan de Entrenamiento y Registro de Resultado del mismo.
+#### Descripcion
+Con la este flujo se espera poder registrar un resultado de entrenamiento desde la aplicacion Web basado en un plan de entrenamiento creado desde la aplicacion Movil.
+
+#### Pasos
+1. Creacion de un  nuevo plan de Entrenamiento en la Aplicacion Movil.
+2. Confirmacion de que el nuevo plan ha sido creado.
+3. Login en la aplicacion Web con el mismo usuario usado previamente.
+4. Registro de resultado de entrenamiento.
+5. Visualizacion de dicho resultado en la Aplicacion Movil.
+
+### 4. Registro de Servicio y Envio de Notificacion Masiva.
+#### Descripcion
+La intencion de este flujo es comprobar que las notificiaciones masivas enviadas por parte del Proveedor de Servicios solo llegan hasta que un cliente se registra al evento.
+
+#### Pasos
+1. Creacion de un nuevo evento usando un usuario de tipo Proveedor desde la Aplicacion Web.
+2. Envio de notificacion Masiva a los participantes de dicho evento.
+3. Verificacion que usuario tipo cliente no haya recibido dicha notificacion.
+4. Registro de Usuario tipo Cliente al evento previamente creado.
+5. Envio de notificacion Masiva a los participantes de dicho evento.
+6. Verificacion que usuario tipo cliente si haya recibido dicha notificacion.
+
+## Resultados de la Prueba
+### 1. Creacion de Perfil y Visualiazacion del mismo.
+#### Resultado General
+
+#### Evidencia
+
+### 2. Creacion de Evento y Registro por parte de los Usuarios.
+#### Resultado General
+
+#### Evidencia
+
+### 3. Creacion de Plan de Entrenamiento y Registro de Resultado del mismo.
+#### Resultado General
+
+#### Evidencia
+
+### 4. Registro de Servicio y Envio de Notificacion Masiva.
+#### Resultado General
+
+#### Evidencia
