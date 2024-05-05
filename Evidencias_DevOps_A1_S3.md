@@ -19,6 +19,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 
 ### Plataforma Web
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/77561c00-29a3-48b5-89a1-8727f5eb2b72)
 
 ### Backend de la Plataforma
 > Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada uno.
@@ -33,13 +34,14 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 #### Pruebas de Integracion (Instrumentacion).
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/eebdd617-573a-4c6d-ae11-99ba1dadff5e)
 
-
 ### Plataforma Web
 #### Pruebas Unitarias
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/3646c5c2-7517-48af-babf-d4f3c0c14040)
 
 #### Pruebas E2E
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/432abfff-ddbd-4299-8b89-10936cc04f21)
 
 ### Backend de la Plataforma
 
