@@ -1,4 +1,4 @@
-# Parametrizacion de Integracion Continua y Despliegue Continuo - Avance - Sprint 2
+# Parametrizacion de Integracion Continua y Despliegue Continuo - Avance 1 - Sprint 3
 
 ## Plataforma Movil
 ### Evidencia de Ejecucion de Flujos Automatizados de CI/CD
