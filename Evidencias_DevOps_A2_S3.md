@@ -41,6 +41,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 
 #### Pruebas E2E
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/848fa15e-ca77-4d72-9c98-86fd156bfd60)
 
 ### Backend de la Plataforma
 
