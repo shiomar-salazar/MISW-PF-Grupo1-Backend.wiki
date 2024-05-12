@@ -44,7 +44,7 @@ Proyecto Final MISW4501 y MISW4502 Grupo 1 (Backend)
     * [Parametrizacion CI/CD](CICD_A2_S3)
     * [Pruebas Integrales](Pruebas_Int_S3)
     * [Evidencias de Internacionalizacion](internacionalizacion)
-    * [Analisis de Riesgo del Pryecto](Riesgos_proyecto)
+    * [Analisis de Riesgo del Proyecto](Riesgos_proyecto)
 
 ## Semana 8
 
