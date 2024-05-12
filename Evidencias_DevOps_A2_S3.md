@@ -48,14 +48,17 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 ### Backend de la Plataforma
 
 #### Pruebas Unitarias Gestor Usuarios
+<img width="1218" alt="gestor usuarios" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/ed57549d-9c5a-495e-8743-852c8ee03e53">
 
 #### Pruebas Unitarias Gestor Servicios
 
 
 #### Pruebas Unitarias Plan Entrenamientos
+<img width="1217" alt="gestor plan entrenamientos" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/53a5436e-ac16-4b02-abb9-57618206606c">
 
 
 #### Pruebas Unitarias Plan Nutricional
+<img width="1221" alt="gestor plan nutricional" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/a0a7d388-6d40-425f-97b0-8439c520b037">
 
 #### Pruebas Unitarias Gestor Consultas
 ![gestor_consulta](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/f6958e31-2c26-4a38-95ee-1f7bb3830973)
