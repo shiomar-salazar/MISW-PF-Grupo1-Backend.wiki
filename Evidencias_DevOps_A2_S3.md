@@ -58,6 +58,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 #### Pruebas Unitarias Plan Nutricional
 
 #### Pruebas Unitarias Gestor Consultas
+![gestor_consulta](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/f6958e31-2c26-4a38-95ee-1f7bb3830973)
 
 ## Flujo de trabajo y estrategia de versionamiento
 > Los Flujos de Trabajo y Versionamiento se pueden ver en los Readme de cada Repositorio.
