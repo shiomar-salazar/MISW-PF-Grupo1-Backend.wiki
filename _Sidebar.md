@@ -38,6 +38,13 @@ Proyecto Final MISW4501 y MISW4502 Grupo 1 (Backend)
   * [Evidencias de DevOps](Evidencias_DevOps_A1_S3)
     * [Parametrizacion CI/CD](CICD_A1_S3)
     * [Pruebas Integrales](Pruebas_Int_S3)
+* ### Entrega Parcial 2
+  * [Graficas de Avance](Graficas_A2_S3)
+  * [Evidencias de DevOps](Evidencias_DevOps_A2_S3)
+    * [Parametrizacion CI/CD](CICD_A2_S3)
+    * [Pruebas Integrales](Pruebas_Int_S3)
+    * [Evidencias de Internacionalizacion](internacionalizacion)
+    * [Analisis de Riesgo del Pryecto](Riesgos_proyecto)
 
 ## Semana 8
 
