@@ -51,6 +51,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 <img width="1218" alt="gestor usuarios" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/ed57549d-9c5a-495e-8743-852c8ee03e53">
 
 #### Pruebas Unitarias Gestor Servicios
+<img width="1202" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/afad269f-42a3-496b-9254-4868cef74ab6">
 
 
 #### Pruebas Unitarias Plan Entrenamientos
