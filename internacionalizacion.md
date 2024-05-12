@@ -20,9 +20,9 @@
 
 | Condicion de Usabilidad | Pantalla | Justificacion |
 |-------------------------|----------|---------------|
-| Accesibilidad | Pantalla de Detalles de Eventos | En esta pantalla se espera poner los textos de accesibilidad para el uso de lectores de pantalla y asi poder apoyar el registro de servicios de los usuarios. |
+| Accesibilidad | Pantalla de Registro de Eventos | En esta pantalla se espera poner los textos de accesibilidad para el uso de lectores de pantalla y asi poder apoyar el agendamiento de un servicio o evento a los usuarios. |
 | Localizacion | Pantalla de Sugerencias | En esta pantalla solo se esperan desplegar sugerencias de servicios que estan localizados en la cercania de los usuarios. |
-| Internacionalizacion | Pantalla de registro de Usuario | En esta pantalla se desea poner una opcion para poder cambiar el idioma de la aplicacion para poder ayudar a las personas a comprender los concepto en el idioma que se les facilite. |
+| Internacionalizacion | Pantalla de registro de Usuario, Login, registrar servicio y ver eventos registrados web | En esta pantalla se desea poner una opcion para poder cambiar el idioma de la aplicacion para poder ayudar a las personas a comprender los concepto en el idioma que se les facilite. |
 
 ### Evidencias:
 
