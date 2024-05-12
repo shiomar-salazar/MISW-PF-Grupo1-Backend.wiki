@@ -36,6 +36,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 ### Plataforma Web
 #### Pruebas Unitarias
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/f2a6a31a-8a7e-4eef-8c28-32202a808971)
 
 #### Pruebas E2E
 
