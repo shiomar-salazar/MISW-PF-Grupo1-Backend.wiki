@@ -16,9 +16,11 @@
 ## Plataforma Web
 ### Evidencia de Eventos de CI/CD
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/52dd2a95-fb41-47a3-a311-1fcbb5924f08)
 
 ### Pasos de CI/CD
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/0a825523-ca16-4239-8bd0-58aa88df6663)
 
 ## Backend de la Plataforma
 
