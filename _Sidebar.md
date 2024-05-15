@@ -45,6 +45,17 @@ Proyecto Final MISW4501 y MISW4502 Grupo 1 (Backend)
     * [Pruebas Integrales](Pruebas_Int_S3)
     * [Evidencias de Internacionalizacion](internacionalizacion)
     * [Analisis de Riesgo del Proyecto](Riesgos_proyecto)
+* ### Entrega Final
+  * [Graficas de Cierre](Graficas_F_S3)
+  * [Evidencias de DevOps](Evidencias_DevOps_F_S3)
+    * [Parametrizacion CI/CD](CICD_F_S3)
+  * [Pruebas Integrales](Pruebas_Int_S3)
+  * Evidencias de Usabilidad
+    * [Evidencias de Internacionalizacion](internacionalizacion)
+    * [Pruebas de Accesibilidad](accesibilidad)
+  * [Analisis de Riesgo del Proyecto](Riesgos_proyecto)
+  * [Code Coverage](Code_coverage_F_S3)
+  * [Retrospectiva](Retro_F_S3)
 
 ## Semana 8
 
