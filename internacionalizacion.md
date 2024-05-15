@@ -11,8 +11,18 @@
 | Internacionalizacion | Pantalla de Perfil de Usuario | En esta pantalla se desea poner una opcion para poder cambiar el idioma de la aplicacion para poder ayudar a las personas a comprender los concepto en el idioma que se les facilite. |
 
 ### Evidencias:
+#### Cambios de Idioma Español-Ingles-Frances:
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d4d7d45e-f33a-4987-a5d0-45d05bf7fa06)
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b7db1112-b34c-4cac-a7e0-23b518818cec)
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/39ee4423-9b69-4982-be8c-9e6c16bbcf27)
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/3c95e787-84e1-4441-8299-4e20fe76cd39)
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/48b4dd34-235c-4cca-a328-79ce05fdb817)
+
+#### Prueba de Accesibilidad
 
 
 ## Aplicacion Web
