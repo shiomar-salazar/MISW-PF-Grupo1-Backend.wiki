@@ -16,6 +16,10 @@
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b7db1112-b34c-4cac-a7e0-23b518818cec)
 
+![2024-05-15_17h48_06](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/7003fc85-27ee-42f7-900a-2a5f98afbba5)
+![2024-05-15_17h49_22](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/ff30e05f-0fbc-4fe8-b227-4a1255c757f4)
+![2024-05-15_17h50_26](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/bf77fe1c-2e8c-4db2-8da7-662b9fd785ba)
+
 
 
 #### Prueba de Accesibilidad
@@ -27,8 +31,8 @@
 - Analisis Dinamico (App: Accessibility Test)
 > Una sugerencia de accesibilidad que depende de la barra de accion que no se puede editar.
 
-
 ![2024-05-16_11h34_06](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/55430170-633b-4e6b-aab0-f334bb523eac)
+![2024-05-16_11h32_14](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/71eb063b-87f6-4ac6-acfa-eccd815d6102)
 
 
 
