@@ -13,10 +13,13 @@
 ### Evidencias:
 #### Cambios de Idioma Español-Ingles-Frances:
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d4d7d45e-f33a-4987-a5d0-45d05bf7fa06)
-
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b7db1112-b34c-4cac-a7e0-23b518818cec)
 
 
+
+![2024-05-16_11h49_18](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/e1f36551-1086-45ec-af6d-845b837de84e)
+![2024-05-16_11h50_16](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/ed1a40f9-e487-4623-858c-cf3d8a656be4)
+![2024-05-16_11h50_59](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/4b3984d9-b317-46d6-9d7c-1260c143fae4)
 
 #### Prueba de Accesibilidad
 - Analisis Estatico:
