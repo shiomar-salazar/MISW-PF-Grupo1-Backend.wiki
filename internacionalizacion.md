@@ -2,7 +2,7 @@
 
 ## Aplicacion Movil
 ### Expectactiva:
-> Para esta plataforma no se desviara de la propuesta original, ya que hay muchos cambios que no se consideraron inicialmente que son de mayot reto y prioridad que adicionar elementos de usabilidad.
+> Para esta plataforma no se desviara de la propuesta original, ya que hay muchos cambios que no se consideraron inicialmente que son de mayor reto y prioridad que adicionar elementos de usabilidad.
 
 | Condicion de Usabilidad | Pantalla | Justificacion |
 |-------------------------|----------|---------------|
@@ -16,11 +16,7 @@
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b7db1112-b34c-4cac-a7e0-23b518818cec)
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/39ee4423-9b69-4982-be8c-9e6c16bbcf27)
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/3c95e787-84e1-4441-8299-4e20fe76cd39)
-
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/48b4dd34-235c-4cca-a328-79ce05fdb817)
 
 #### Prueba de Accesibilidad
 - Analisis Estatico:
@@ -30,8 +26,12 @@
 
 - Analisis Dinamico (App: Accessibility Test)
 > Una sugerencia de accesibilidad que depende de la barra de accion que no se puede editar.
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/3a82d02c-ac69-4f11-b131-81d4f4581692)
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b31ea906-671b-4e6c-9cef-c7c2c355b6de)
+
+
+![2024-05-16_11h34_06](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/55430170-633b-4e6b-aab0-f334bb523eac)
+
+
+
 
 
 
