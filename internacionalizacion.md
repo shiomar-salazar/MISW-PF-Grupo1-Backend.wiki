@@ -43,3 +43,7 @@
 
 ### Evidencias:
 
+#### Prueba de Accesibilidad
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/63c2a530-0cdf-483b-bb35-3372f3070829)
+
