@@ -61,7 +61,7 @@
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/67b72396-6bbe-4fd4-8c13-22008fa195e4)
 
-* Pantalla ver eventos registrado
+* Pantalla ver eventos registrados
 
 > Español
 
