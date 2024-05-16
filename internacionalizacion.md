@@ -23,6 +23,10 @@
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/48b4dd34-235c-4cca-a328-79ce05fdb817)
 
 #### Prueba de Accesibilidad
+- Analisis Estatico:
+> Sin errores de Accessibilidad
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/7c1ec9d4-13f6-4b58-9335-0b015763080f)
 
 
 ## Aplicacion Web
