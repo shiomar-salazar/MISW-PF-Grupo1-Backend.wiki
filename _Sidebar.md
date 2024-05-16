@@ -56,4 +56,6 @@ Proyecto Final MISW4501 y MISW4502 Grupo 1 (Backend)
   * [Retrospectiva](Retro_F_S3)
 
 ## Semana 8
+* [Video Final](Video_F)
+
 
