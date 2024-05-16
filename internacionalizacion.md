@@ -29,6 +29,11 @@
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/7c1ec9d4-13f6-4b58-9335-0b015763080f)
 
 - Analisis Dinamico (App: Accessibility Test)
+> Una sugerencia de accesibilidad que depende de la barra de accion que no se puede editar.
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/3a82d02c-ac69-4f11-b131-81d4f4581692)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b31ea906-671b-4e6c-9cef-c7c2c355b6de)
+
+
 
 
 
