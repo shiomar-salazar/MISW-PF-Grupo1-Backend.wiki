@@ -49,4 +49,24 @@
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/07b89c98-8663-4d92-89eb-690d419d28d9)
 
+#### Cambios de Idioma Español-Ingles:
 
+* Pantalla Registrar Servicio
+
+> Español
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/8b74eb8a-4840-4b37-966b-c91a6bafe96b)
+
+> Ingles
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/67b72396-6bbe-4fd4-8c13-22008fa195e4)
+
+* Pantalla ver eventos registrado
+
+> Español
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/fd08b085-e259-45a9-a4b2-c440eddc848c)
+
+> Ingles
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/8a37cee9-e0a1-49c8-a1ce-d95c52de2fdb)
