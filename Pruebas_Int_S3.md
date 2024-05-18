@@ -28,6 +28,9 @@ Con este flujo se espera poder dar de alta un nuevo servicio en la aplicacion We
 5. Hacer click en agendar dicho evento.
 6. Comprobar que el usuario cliente este registrado en dicho evento.
 
+#### Evidencia
+[Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EXuQGvW789lIhaknIXAis5MBAw9ZSAQXFeqieUus8bhGZQ?e=UIWZKu)
+
 ### 3. Creacion de Plan de Entrenamiento y Registro de Resultado del mismo.
 #### Descripcion
 Con la este flujo se espera poder registrar un resultado de entrenamiento desde la aplicacion Web basado en un plan de entrenamiento creado desde la aplicacion Movil.
