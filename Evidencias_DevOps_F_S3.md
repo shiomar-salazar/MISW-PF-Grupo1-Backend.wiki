@@ -50,6 +50,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 
 #### Pruebas Unitarias Plan Entrenamientos
 
+<img width="1231" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/df682336-e47f-4492-9ab5-3d41e420c860">
 
 #### Pruebas Unitarias Plan Nutricional
 
