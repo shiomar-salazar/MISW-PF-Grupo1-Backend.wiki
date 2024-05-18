@@ -35,6 +35,12 @@
 
 #### Localizacion:
 
+![2024-05-18_17h14_14](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/94c94898-b093-4583-bbb0-e1c7c440dade)
+![2024-05-18_17h14_52](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/a91b680d-e0ef-494a-9f63-98e51c2265e6)
+![2024-05-18_17h15_59](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/ecf9e561-eedb-4739-9da6-d1935ac36308)
+![2024-05-18_17h16_32](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/7cbcca1f-88a2-4293-9ea6-823396803d3e)
+![2024-05-18_17h17_46](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d30ecde0-09fb-41d3-b25f-f3d97223c937)
+![2024-05-18_17h17_18](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/5cfd72c2-cb55-492f-aad7-7064d912f91b)
 
 
 
