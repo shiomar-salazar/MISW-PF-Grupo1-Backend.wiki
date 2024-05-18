@@ -22,6 +22,7 @@ https://uniandes.voicethread.com/share/28122610/
 https://uniandes.voicethread.com/share/28259778/
 
 ### Semana 6
+https://uniandes.voicethread.com/myvoice/thread/28229594
 
 ### Semana 7 (Evidencias)
 
