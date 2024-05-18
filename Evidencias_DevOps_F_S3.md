@@ -54,6 +54,8 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 
 #### Pruebas Unitarias Plan Nutricional
 
+<img width="1231" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/27922338-e710-4f50-8f9a-52526db0804b">
+
 #### Pruebas Unitarias Gestor Consultas
 
 ## Flujo de trabajo y estrategia de versionamiento
