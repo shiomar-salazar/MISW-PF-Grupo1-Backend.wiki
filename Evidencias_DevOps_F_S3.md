@@ -15,7 +15,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 ## Evidencias de Commits por Integrante
 ### Plataforma Movil
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/67d20daf-c738-4c0a-8aad-3ec06c0cd17e)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b7e70eb2-8773-4ae6-97bc-d6c71a86d9a1)
 
 ### Plataforma Web
 
