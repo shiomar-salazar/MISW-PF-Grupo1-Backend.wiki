@@ -74,7 +74,7 @@ A los usuarios registrados en la aplicación solo se les recomendará los evento
 
 #### Cambios de Idioma Español-Ingles:
 
-* Pantalla Registrar Usuario
+* Pantalla de registro de usuario
 
 > Español
 
@@ -103,13 +103,3 @@ A los usuarios registrados en la aplicación solo se les recomendará los evento
 > Ingles
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/8a37cee9-e0a1-49c8-a1ce-d95c52de2fdb)
-
-* Pantalla de registro de usuario
-
-> Español
-
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/a95fe5dd-4a5a-49a6-b6a3-75f9cec06176)
-
-> Ingles
-
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/7a8228bb-a897-4d94-8307-6fe1eaabd3d1)
