@@ -19,6 +19,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 
 ### Plataforma Web
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/9466dbe2-1755-4f06-a799-67f797d17b24)
 
 ### Backend de la Plataforma
 
@@ -35,9 +36,11 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 ### Plataforma Web
 #### Pruebas Unitarias
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/63342e1d-88fb-453d-b597-11fbc14d32f2)
 
 #### Pruebas E2E
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/72bfaa76-1ab3-4427-a34e-2ef974092385)
 
 ### Backend de la Plataforma
 
