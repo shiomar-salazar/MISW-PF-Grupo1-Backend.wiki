@@ -55,10 +55,11 @@ Con la este flujo se espera poder registrar un resultado de Alimentacion desde l
 #### Descripcion
 La intencion de este flujo es comprobar que las notificiaciones masivas enviadas por parte del Proveedor de Servicios solo llegan hasta que un cliente se registra al evento.
 #### Pasos
-1. Creacion de un nuevo servicio/evento usando un usuario de tipo Proveedor (desde la Aplicación Web).
+
+1. Creación de un nuevo servicio/evento usando un usuario de tipo Proveedor (desde la Aplicación Web).
 2. Agendamiento del evento por parte de dos usuarios de tipo cliente (desde la Aplicación Móvil).
 3. Verificación en los correos de los usuarios de tipo cliente que no han recibido ninguna notificación.
-4. Envio de notificacion Masiva a los usuarios de tipo cliente que se agendarón a dicho servicio/evento (desde la Aplicación Web).
+4. Envio de notificación Masiva a los usuarios de tipo cliente que se agendaron a dicho servicio/evento (desde la Aplicación Web).
 5. Verificación en los correos de los usuarios de tipo cliente que haya llegado la notificación masiva.
 
 #### Resultado
