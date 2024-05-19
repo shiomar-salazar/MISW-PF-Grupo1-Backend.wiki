@@ -48,9 +48,12 @@
 
 * **Trigger** misw-pf-grupo1-backend-gestor-consultas
 * **Service** misw-pf-grupo1-backend-gestor-consultas
+<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/d7a270c7-1346-4e0a-9e75-0805e8e8ad7f">
 
 
 ### Evidencia de Eventos de CI/CD
+<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/2a88d054-e420-4c41-9aa0-33f3c4cda306">
+
 
 ### Gestor Plan Entrenamiento
 ### Evidencia Despliegues realizados
