@@ -15,9 +15,10 @@ Con este flujo se espera comprobar el funcionamiento del registro de usuario nue
 4. Navegar a la ventana de Perfil.
 5. Comprobar los datos ingresados en el Paso 1.
 #### Resultado
+**Exitoso**:white_check_mark:
 
 #### Evidencia
-
+[Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EasP9mJNGU5AvSaUONPwjoYBe1S9XfzxXgTkI6OyR3fb5g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&email=jm.carrillo%40uniandes.edu.co&e=cgUIP6)
 
 
 ### 2. Creacion de Evento y Registro por parte de los Usuarios.
