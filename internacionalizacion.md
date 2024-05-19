@@ -42,9 +42,6 @@
 ![2024-05-18_17h16_32](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/2a6c91b1-ccb0-4d68-a71d-202927701cb4)
 ![2024-05-18_17h15_59](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/288f5b0b-f289-4882-9e3c-492eebdbd8f2)
 
-
-
-
 ## Aplicacion Web
 ### Expectactiva:
 
@@ -61,6 +58,19 @@
 > Se hace uso de la herramienta AXE DevTools, para realizar el análisis de accesibilidad.
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/bbdc32eb-bd35-44db-a2b5-1623b0fa9266)
+
+#### Localizacion:
+
+A los usuarios registrados en la aplicación solo se les recomendará los eventos/servicios que se encuentren en su ciudad de de residencia.
+
+> Usuario con residencia en Bogota
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/5a97decd-7a55-4a8b-badf-c77d54fb39ad)
+
+> Usuario con residencia en Medellin
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/2eeeb505-515a-41cd-95a0-f4d7b4d39a1c)
+
 
 #### Cambios de Idioma Español-Ingles:
 
