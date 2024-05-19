@@ -14,6 +14,7 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 
 ## Evidencias de Commits por Integrante
 ### Plataforma Movil
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/67d20daf-c738-4c0a-8aad-3ec06c0cd17e)
 
 
 ### Plataforma Web
@@ -26,10 +27,10 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 ## Ejecucion de Plan de Pruebas 
 ### Plataforma Movil
 #### Pruebas Unitarias.
-
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/18bfa7be-0b79-4fc7-bf92-be898a160a30)
 
 #### Pruebas de Integracion (Instrumentacion).
-
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/ed43e455-ef5e-4f0f-9477-b0878f04cd4c)
 
 ### Plataforma Web
 #### Pruebas Unitarias
