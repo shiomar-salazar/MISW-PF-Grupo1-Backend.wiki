@@ -64,6 +64,16 @@
 
 #### Cambios de Idioma Español-Ingles:
 
+* Pantalla Registrar Usuario
+
+> Español
+
+![registro_usuario_espanol](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/b282b3d1-f175-4ef4-841a-30dac6a9bf44)
+
+> Ingles
+
+![registro_usuario_ingles](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111403006/63da91a3-380a-4486-a5d4-13459164595d)
+
 * Pantalla Registrar Servicio
 
 > Español
