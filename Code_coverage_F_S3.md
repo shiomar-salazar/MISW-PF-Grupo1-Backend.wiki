@@ -2,7 +2,7 @@
 
 ## Plataforma Movil
 
-
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/899664aa-10d8-45c2-839a-976e71f1b71a)
 
 ## Plataforma Web
 
