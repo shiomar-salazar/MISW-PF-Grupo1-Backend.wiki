@@ -7,6 +7,6 @@
 ## Resumen de la Retrospectiva
 | Pregunta                                      | Respuesta Unificada como Equipo |
 |-----------------------------------------------|---------------------------------|
-| Que salio bien en el Sprint  ?                |  |
-| Que no salio bien en el Sprint ?              |  |
-| Como se puede mejorar en el siguiente Sprint? |  |
+| Que salio bien en el Sprint  ?                | Se terminaron todas las HU de usuario y las actividades en tiempo y forma. |
+| Que no salio bien en el Sprint ?              | Hubo mucho retrabajo para considerar temas de usabilidad (Internacionalizacion, Accesibilidad y Localizacion.) |
+| Como se puede mejorar en el siguiente Sprint? | Considerar temas no funcionales desde el inicio para tener cambios mas progresivos. |
