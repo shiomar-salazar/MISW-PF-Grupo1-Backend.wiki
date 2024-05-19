@@ -15,6 +15,11 @@ Con este flujo se espera comprobar el funcionamiento del registro de usuario nue
 3. Hacer Login en la Aplicacion Movil con los datos creados previamente.
 4. Navegar a la ventana de Perfil.
 5. Comprobar los datos ingresados en el Paso 1.
+#### Resultado
+
+
+#### Evidencia
+
 
 ### 2. Creacion de Evento y Registro por parte de los Usuarios.
 #### Descripcion
@@ -27,6 +32,9 @@ Con este flujo se espera poder dar de alta un nuevo servicio en la aplicacion We
 4. Navegar hasta el detalle del evento previamente creado.
 5. Hacer click en agendar dicho evento.
 6. Comprobar que el usuario cliente este registrado en dicho evento.
+#### Resultado
+
+**Exitoso**:white_check_mark:
 
 #### Evidencia
 [Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EXuQGvW789lIhaknIXAis5MBAw9ZSAQXFeqieUus8bhGZQ?e=UIWZKu)
@@ -41,6 +49,10 @@ Con la este flujo se espera poder registrar un resultado de entrenamiento desde 
 3. Login en la aplicacion Web con el mismo usuario usado previamente.
 4. Registro de resultado de entrenamiento.
 5. Visualizacion de dicho resultado en la Aplicacion Movil.
+#### Resultado
+
+
+#### Evidencia
 
 ### 4. Registro de Servicio y Envio de Notificacion Masiva.
 #### Descripcion
@@ -53,24 +65,7 @@ La intencion de este flujo es comprobar que las notificiaciones masivas enviadas
 4. Registro de Usuario tipo Cliente al evento previamente creado.
 5. Envio de notificacion Masiva a los participantes de dicho evento.
 6. Verificacion que usuario tipo cliente si haya recibido dicha notificacion.
+#### Resultado
 
-## Resultados de la Prueba
-### 1. Creacion de Perfil y Visualiazacion del mismo.
-#### Resultado General
-
-#### Evidencia
-
-### 2. Creacion de Evento y Registro por parte de los Usuarios.
-#### Resultado General
-
-#### Evidencia
-
-### 3. Creacion de Plan de Entrenamiento y Registro de Resultado del mismo.
-#### Resultado General
-
-#### Evidencia
-
-### 4. Registro de Servicio y Envio de Notificacion Masiva.
-#### Resultado General
 
 #### Evidencia
