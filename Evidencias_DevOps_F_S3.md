@@ -14,14 +14,16 @@ https://github.com/users/shiomar-salazar/projects/6/views/4
 
 ## Evidencias de Commits por Integrante
 ### Plataforma Movil
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/67d20daf-c738-4c0a-8aad-3ec06c0cd17e)
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/67d20daf-c738-4c0a-8aad-3ec06c0cd17e)
 
 ### Plataforma Web
 
 ![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/9466dbe2-1755-4f06-a799-67f797d17b24)
 
 ### Backend de la Plataforma
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/6917e723-1119-4987-9bcb-d9a1c5240161)
 
 > Hay que considerar que los compañeros Jhon Guzman y Haiber Galindo tienen 2 usuarios de Github cada uno.
 
