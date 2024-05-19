@@ -33,8 +33,8 @@ Con este flujo se espera poder dar de alta un nuevo servicio en la aplicacion We
 #### Resultado
 **Exitoso**:white_check_mark:
 #### Evidencia
-[Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EXuQGvW789lIhaknIXAis5MBAw9ZSAQXFeqieUus8bhGZQ?e=UIWZKu)
 
+[Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EXuQGvW789lIhaknIXAis5MBAw9ZSAQXFeqieUus8bhGZQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dPXc8W)
 
 ### 3. Creacion de Plan de Alimentacion y Registro de Resultado del mismo.
 #### Descripcion
@@ -48,8 +48,8 @@ Con la este flujo se espera poder registrar un resultado de Alimentacion desde l
 #### Resultado
 **Exitoso**:white_check_mark:
 #### Evidencia
-https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b161c991-7583-495f-a4b7-87558e3cf0b4
 
+[Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EUhMbYpXMLlCuwzmPyW2D1oBKYdk3LXUKVp6gl7R_wCmFw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hsGOCU)
 
 ### 4. Registro de Servicio y Envio de Notificacion Masiva.
 #### Descripcion
@@ -63,4 +63,8 @@ La intencion de este flujo es comprobar que las notificiaciones masivas enviadas
 6. Verificacion que usuario tipo cliente si haya recibido dicha notificacion.
 #### Resultado
 
+**Exitoso**:white_check_mark:
+
 #### Evidencia
+
+[Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EQyrFL47VqRPv0mUL0mXBbYBmIYDuYrb2Jliz7SB3H-v7g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=sm0yyi)
