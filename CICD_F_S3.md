@@ -60,9 +60,12 @@
 
 * **Trigger** misw-pf-grupo1-backend-gestor-entrenamientos
 * **Service** misw-pf-grupo1-backend-gestor-entrenamientos
+<img width="1427" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/6d531522-c2a2-45e5-87fb-bfe59884cede">
 
 
 ### Evidencia de Eventos de CI/CD
+<img width="1426" alt="image" src="https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/65821560/33d018c5-9a09-47ad-8034-cef58fdcbe5d">
+
 
 ### Gestor Plan Nutricional
 ### Evidencia Despliegues realizados
