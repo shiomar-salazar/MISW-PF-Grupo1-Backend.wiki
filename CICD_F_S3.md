@@ -3,13 +3,23 @@
 ## Plataforma Movil
 ### Evidencia de Ejecucion de Flujos Automatizados de CI/CD
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/081426b4-ae54-4a81-bde7-215a571ae76b)
+
 ### Evidencia de Pasos de Integracion Continua
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/d0b47659-93fc-48ab-9c70-aee0f17b6ad6)
 
 ### Evidencia de Pasos de Despliegue Continuo
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/a7765e21-8ab9-4508-ba8b-7a004fcbf090)
+
 ### Resultado Final del Pipeline de CI/CD
 
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/ac853fce-e109-4522-bc8a-ad0dc761aa26)
+
 ### Release desplegado
+
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/10ff0605-369e-4c8d-a15c-274c8f078408)
 
 ## Plataforma Web
 ### Evidencia de Eventos de CI/CD
