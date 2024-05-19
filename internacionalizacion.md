@@ -68,11 +68,11 @@
 
 > Español
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/8b74eb8a-4840-4b37-966b-c91a6bafe96b)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/c782458f-ed03-474d-88e1-7be913039ccf)
 
 > Ingles
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/67b72396-6bbe-4fd4-8c13-22008fa195e4)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/3b353cb6-f151-4860-b213-def53d5d7c81)
 
 * Pantalla ver eventos registrados
 
