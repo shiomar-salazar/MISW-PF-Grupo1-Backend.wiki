@@ -8,7 +8,6 @@ La intencion de esta seccion es exponer los casos o flujos de pruebas integrales
 ### 1. Creacion de Perfil y Visualizacion del mismo.
 #### Descripcion
 Con este flujo se espera comprobar el funcionamiento del registro de usuario nuevo en la paltaforma web para su posterior ingreso a la plataforma con la Aplicacion Movil.
-
 #### Pasos
 1. Crear Perfil en aplicacion Web
 2. Esperar la confirmacion de Creacion Exitoso.
@@ -17,14 +16,13 @@ Con este flujo se espera comprobar el funcionamiento del registro de usuario nue
 5. Comprobar los datos ingresados en el Paso 1.
 #### Resultado
 
-
 #### Evidencia
+
 
 
 ### 2. Creacion de Evento y Registro por parte de los Usuarios.
 #### Descripcion
 Con este flujo se espera poder dar de alta un nuevo servicio en la aplicacion Web y que un usuario en desde la aplicacion movil pueda agendar/reservar su lugar en dicho evento.
-
 #### Pasos
 1. Creacion de Nuevo evento desde una cuenta del tipo Proveedor.
 2. Esperar la confirmacion de Creacion Exitosa.
@@ -33,16 +31,14 @@ Con este flujo se espera poder dar de alta un nuevo servicio en la aplicacion We
 5. Hacer click en agendar dicho evento.
 6. Comprobar que el usuario cliente este registrado en dicho evento.
 #### Resultado
-
 **Exitoso**:white_check_mark:
-
 #### Evidencia
 [Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EXuQGvW789lIhaknIXAis5MBAw9ZSAQXFeqieUus8bhGZQ?e=UIWZKu)
+
 
 ### 3. Creacion de Plan de Alimentacion y Registro de Resultado del mismo.
 #### Descripcion
 Con la este flujo se espera poder registrar un resultado de Alimentacion desde la aplicacion Web basado en un plan de Alimentacion creado desde la aplicacion Movil.
-
 #### Pasos
 1. Creacion de un  nuevo plan de Alimentacion en la Aplicacion Movil.
 2. Confirmacion de que el nuevo plan ha sido creado.
@@ -50,14 +46,14 @@ Con la este flujo se espera poder registrar un resultado de Alimentacion desde l
 4. Registro de resultado de Alimentacion.
 5. Visualizacion de dicho resultado en la Aplicacion Movil.
 #### Resultado
-
-
+**Exitoso**:white_check_mark:
 #### Evidencia
+https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/111320185/b161c991-7583-495f-a4b7-87558e3cf0b4
+
 
 ### 4. Registro de Servicio y Envio de Notificacion Masiva.
 #### Descripcion
 La intencion de este flujo es comprobar que las notificiaciones masivas enviadas por parte del Proveedor de Servicios solo llegan hasta que un cliente se registra al evento.
-
 #### Pasos
 1. Creacion de un nuevo evento usando un usuario de tipo Proveedor desde la Aplicacion Web.
 2. Envio de notificacion Masiva a los participantes de dicho evento.
@@ -66,6 +62,5 @@ La intencion de este flujo es comprobar que las notificiaciones masivas enviadas
 5. Envio de notificacion Masiva a los participantes de dicho evento.
 6. Verificacion que usuario tipo cliente si haya recibido dicha notificacion.
 #### Resultado
-
 
 #### Evidencia
