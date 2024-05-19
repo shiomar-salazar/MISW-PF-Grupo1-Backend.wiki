@@ -60,7 +60,7 @@
 
 > Se hace uso de la herramienta AXE DevTools, para realizar el análisis de accesibilidad.
 
-![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/07b89c98-8663-4d92-89eb-690d419d28d9)
+![image](https://github.com/shiomar-salazar/MISW-PF-Grupo1-Backend/assets/110913673/bbdc32eb-bd35-44db-a2b5-1623b0fa9266)
 
 #### Cambios de Idioma Español-Ingles:
 
