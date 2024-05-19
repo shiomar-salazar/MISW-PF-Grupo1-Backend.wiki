@@ -39,15 +39,15 @@ Con este flujo se espera poder dar de alta un nuevo servicio en la aplicacion We
 #### Evidencia
 [Evidencia Prueba Integral](https://uniandes-my.sharepoint.com/:v:/g/personal/s_salazarc_uniandes_edu_co/EXuQGvW789lIhaknIXAis5MBAw9ZSAQXFeqieUus8bhGZQ?e=UIWZKu)
 
-### 3. Creacion de Plan de Entrenamiento y Registro de Resultado del mismo.
+### 3. Creacion de Plan de Alimentacion y Registro de Resultado del mismo.
 #### Descripcion
-Con la este flujo se espera poder registrar un resultado de entrenamiento desde la aplicacion Web basado en un plan de entrenamiento creado desde la aplicacion Movil.
+Con la este flujo se espera poder registrar un resultado de Alimentacion desde la aplicacion Web basado en un plan de Alimentacion creado desde la aplicacion Movil.
 
 #### Pasos
-1. Creacion de un  nuevo plan de Entrenamiento en la Aplicacion Movil.
+1. Creacion de un  nuevo plan de Alimentacion en la Aplicacion Movil.
 2. Confirmacion de que el nuevo plan ha sido creado.
 3. Login en la aplicacion Web con el mismo usuario usado previamente.
-4. Registro de resultado de entrenamiento.
+4. Registro de resultado de Alimentacion.
 5. Visualizacion de dicho resultado en la Aplicacion Movil.
 #### Resultado
 
